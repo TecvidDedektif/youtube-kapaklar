@@ -27,8 +27,12 @@ jobs:
               sat = ist['satirlar']; boy = ist.get('parca', 8)
               for pi in range(0, len(sat), boy):
                   grup = sat[pi:pi + boy]
-                  metin = ist['baslik'] + '\n\n' + '\n'.join(f"{x['kim']}: {x['metin']}" for x in grup)
-                  govde = {'contents': [{'parts': [{'text': metin}]}],
+                  def parca_yap(x):
+                      md = {'speaker': x['kim']}
+                      md.update(ist.get('ek_meta', {}).get(x['kim'], {}))
+                      return {'text': x['metin'], 'speechMetadata': md}
+                  parts = [parca_yap(x) for x in grup]
+                  govde = {'contents': [{'parts': parts}],
                            'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'multiSpeakerVoiceConfig': {'speakerVoiceConfigs': [
                                {'speaker': k, 'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': v}}} for k, v in ist['sesler'].items()]}}}}
                   for deneme in range(ist.get('deneme', 4)):
