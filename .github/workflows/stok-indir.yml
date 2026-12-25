@@ -14,28 +14,39 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
-          set -e
-          python3 - <<'PY'
-          import json, os, urllib.request, urllib.parse
-          key = os.environ['PIXABAY_API_KEY']
+          mkdir -p cikti
+          python3 - <<'PY' 2>&1 | tee cikti/log.txt
+          import json, os, urllib.request, urllib.parse, traceback
+          UA = {'User-Agent': 'Mozilla/5.0 (HikmetinDonusu stok-bot)'}
+          def al(url): return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120)
+          key = os.environ.get('PIXABAY_API_KEY', '')
+          print('anahtar uzunlugu', len(key))
           istek = json.load(open('stok/istek.json'))
           os.makedirs('cikti', exist_ok=True)
           rapor = []
           for it in istek['istekler']:
               ad, sorgu, adet = it['ad'], it['sorgu'], int(it.get('adet', 5))
               q = urllib.parse.urlencode({'key': key, 'q': sorgu, 'per_page': max(3, min(adet, 20)), 'safesearch': 'true', 'order': it.get('sira', 'popular'), 'video_type': 'film'})
-              veri = json.load(urllib.request.urlopen('https://pixabay.com/api/videos/?' + q))
+              try:
+                  veri = json.load(al('https://pixabay.com/api/videos/?' + q))
+              except Exception as e:
+                  print('ARAMA HATASI', ad, repr(e)); traceback.print_exc(); continue
+              print(ad, 'sonuc', veri.get('totalHits'))
               os.makedirs(f'cikti/{ad}', exist_ok=True)
               for h in veri.get('hits', [])[:adet]:
                   v = h['videos']; sec = v.get('large') if v.get('large', {}).get('url') else v['medium']
                   if sec.get('size', 0) > 90_000_000: sec = v['medium']
                   yol = f"cikti/{ad}/{h['id']}.mp4"
-                  urllib.request.urlretrieve(sec['url'], yol)
+                  try:
+                      open(yol, 'wb').write(al(sec['url']).read())
+                  except Exception as e:
+                      print('INDIRME HATASI', sec['url'][:60], repr(e)); continue
                   rapor.append({'ad': ad, 'id': h['id'], 'dosya': yol, 'sure': h['duration'], 'boyut': f"{sec['width']}x{sec['height']}", 'etiket': h['tags'], 'sayfa': h['pageURL'], 'yukleyen': h['user']})
           json.dump({'istek_no': istek.get('no'), 'klipler': rapor}, open('cikti/rapor.json', 'w'), ensure_ascii=False, indent=1)
           print(len(rapor), 'klip')
           PY
       - name: Geçici dala yükle
+        if: always()
         run: |
           git config user.name "stok-bot"; git config user.email "stok-bot@users.noreply.github.com"
           git checkout --orphan stok-gecici
