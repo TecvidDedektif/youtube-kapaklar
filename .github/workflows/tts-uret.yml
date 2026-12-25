@@ -23,6 +23,29 @@ jobs:
           ist = json.load(open('tts/istek.json'))
           modeller = ist.get('modeller', ['gemini-2.5-flash-preview-tts'])
           tamam = 0
+          if ist.get('mod') == 'diyalog':
+              sat = ist['satirlar']; boy = ist.get('parca', 8)
+              for pi in range(0, len(sat), boy):
+                  grup = sat[pi:pi + boy]
+                  metin = ist['baslik'] + '\n\n' + '\n'.join(f"{x['kim']}: {x['metin']}" for x in grup)
+                  govde = {'contents': [{'parts': [{'text': metin}]}],
+                           'generationConfig': {'responseModalities': ['AUDIO'], 'speechConfig': {'multiSpeakerVoiceConfig': {'speakerVoiceConfigs': [
+                               {'speaker': k, 'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': v}}} for k, v in ist['sesler'].items()]}}}}
+                  for deneme in range(ist.get('deneme', 4)):
+                      try:
+                          url = f"https://generativelanguage.googleapis.com/v1beta/models/{modeller[0]}:generateContent"
+                          r = urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(govde).encode(), headers={'Content-Type': 'application/json', 'x-goog-api-key': key}), timeout=300)
+                          pcm = base64.b64decode(json.load(r)['candidates'][0]['content']['parts'][0]['inlineData']['data'])
+                          with wave.open(f'cikti/p{pi // boy + 1:02d}.wav', 'wb') as w:
+                              w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
+                          print('parca', pi // boy + 1, 'satir', pi + 1, '-', pi + len(grup), 'sn', round(len(pcm) / 48000, 2)); tamam += len(grup); break
+                      except urllib.error.HTTPError as e:
+                          print('HATA parca', pi // boy + 1, e.code, e.read()[:400].decode('utf-8', 'replace').replace(chr(10), ' '))
+                      except Exception as e:
+                          print('HATA parca', pi // boy + 1, repr(e)[:200])
+                      time.sleep(15 * (deneme + 1))
+                  time.sleep(ist.get('bekle', 7))
+              ist['satirlar'] = []
           for i, s in enumerate(ist['satirlar'], 1):
               kim = s['kim']; ses = ist['sesler'][kim]; stil = ist['stiller'][kim]
               if ist.get('stil_yeri') == 'sistem':

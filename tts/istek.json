@@ -1,5 +1,5 @@
 {
- "no": 6,
+ "no": 7,
  "deneme": 1,
  "modeller": [
   "gemini-3.8-flash-tts"
@@ -23,5 +23,6 @@
    "metin": "Kibritten diyeceksin, değil mi? Ama asıl cevap çok daha eskiye gidiyor."
   }
  ],
- "stil_yeri": "sistem"
+ "mod": "diyalog",
+ "baslik": "TTS the following Turkish conversation between Elio and Cruz. Elio is a curious, excited young man who speaks fast and lively. Cruz is a warm, calm storyteller with a deep voice, like a friendly older brother."
 }
