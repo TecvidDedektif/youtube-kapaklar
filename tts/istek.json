@@ -1,17 +1,19 @@
 {
- "no": 9,
- "deneme": 1,
+ "no": 10,
+ "mod": "diyalog",
+ "parca": 8,
+ "deneme": 5,
+ "bekle": 35,
  "modeller": [
   "gemini-3.8-flash-tts"
  ],
- "bekle": 2,
  "sesler": {
   "Elio": "Elio",
   "Cruz": "Cruz"
  },
  "stiller": {
-  "Elio": "Sen Elio'sun: meraklı, heyecanlı, genç bir erkek. Sana verilen Türkçe metni hızlı ve canlı bir şekilde, gerçek bir şaşkınlıkla seslendir. Sadece metni oku.",
-  "Cruz": "Sen Cruz'sun: sıcak, sakin ve tok sesli bir anlatıcı, samimi bir abi. Sana verilen Türkçe metni akıcı bir tempoda seslendir, önemli yerlerde hafifçe yavaşla. Sadece metni oku."
+  "Elio": "",
+  "Cruz": ""
  },
  "satirlar": [
   {
@@ -20,9 +22,127 @@
   },
   {
    "kim": "Cruz",
-   "metin": "Kibritten diyeceksin, değil mi? Ama asıl cevap çok daha eskiye gidiyor."
+   "metin": "Kibritten diyeceksin, değil mi? Ama asıl cevap çok daha eskiye gidiyor. Bu ateş, yıllar önce bir ağacın yaprağına düşen güneş ışığı."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Nasıl yani? Güneş ışığı odunun içine mi girdi?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Aynen öyle. Her yaprak küçücük bir güneş fabrikası. Işığı yakalıyor, havadan karbondioksit, topraktan su alıyor ve bunlardan şeker yapıyor. Buna fotosentez diyoruz."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Peki o şeker ne oluyor?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Ağaç o şekeri birbirine bağlayıp odun yapıyor. Gövde, dallar, kökler; hepsi paketlenmiş güneş enerjisi."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Ağaç bu kadar maddeyi topraktan mı alıyor?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "İşin şaşırtıcı yanı burası. Odunun büyük kısmı topraktan değil, havadan ve sudan geliyor. Ağaç görünmeyen havayı alıp ondan koca bir gövde örüyor."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Havadan gövde mi? İnanılır gibi değil."
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Bir ağaç bunu yıllarca, sessizce yapıyor. Her yaz güneşi biriktiriyor. Yaşlı bir kütükte belki yüz yılın güneşi saklı."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Peki biz odunu yaktığımızda ne oluyor?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Fotosentezin tam tersi. Ağaç havadan karbondioksit almıştı, yanarken geri veriyor. Oksijen vermişti, yanarken geri alıyor. Sakladığı güneş de ısı ve ışık olarak geri çıkıyor."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Yani sobadaki alev aslında eski bir güneş mi?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Evet. Ateşin ışığına baktığında, yıllar önce o yaprağa düşen güneşi görüyorsun."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Abi ama bir şey var. Yeşil, ıslak odun zor yanmaz mı?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Yanmaz, içi su dolu. Ama ateşi saklayan da o yeşil ağaç. Su ile ateş aynı gövdede yan yana duruyor ve birbirine zarar vermiyor."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Bu Kur'an'da geçiyor mu?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Geçiyor. Yâsîn Sûresi'nde: \"O, sizin için yeşil ağaçtan ateş çıkarandır. Siz de ondan hemen yakıverirsiniz.\" Tefsirlerde, Arapların yeşil dalları birbirine sürterek ateş yaktığı anlatılır."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Yeşil ağaçtan ateş… Ama ateşin yanması için oksijen de lazım, değil mi?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Lazım. O oksijeni de büyük ölçüde bitkiler ve denizdeki küçük canlılar üretiyor. Havadaki oksijen biraz daha fazla olsaydı ormanlar çok daha kolay tutuşurdu, biraz daha az olsaydı ateş zor yanardı. Ölçü tam yerinde."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Bu dengeyi kim kurdu abi?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Vâkıa Sûresi aynı soruyu bize soruyor: \"Yaktığınız ateşi gördünüz mü? Onun ağacını siz mi yarattınız, yoksa yaratan biz miyiz?\""
+  },
+  {
+   "kim": "Elio",
+   "metin": "Ağacı biz yaratmadık. Güneşi de biz yakmadık."
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Bizim payımız sadece bir kibrit çakmak. Gerisi; güneş, yaprak, su, hava ve yıllar, hepsi bize hazırlanmış."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Âyetin devamında bir şey daha diyordu, değil mi?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "\"Biz onu bir ibret ve çölde yolculuk edenler için bir fayda kıldık.\" Ateş yemeğimizi pişiriyor, evimizi ısıtıyor, karanlığı aydınlatıyor. Bir de ibret var: dünyadaki bu ateşi gören, öbür ateşi de düşünsün."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Peygamberimiz ateşle ilgili bir şey söylemiş miydi?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Söylemiş: \"Bu ateş size düşmandır; uyuyacağınız zaman onu söndürün.\" Buhârî ve Müslim'de geçiyor. Yani ateş bir nimet, ama dikkat isteyen bir nimet."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Abi, Yâsîn'deki âyetin öncesinde ne anlatılıyordu?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Birisi çürümüş bir kemik getirip \"Bunu kim diriltecek?\" diye sormuştu. Cevap geldi: \"Onu ilk defa yaratan diriltecek.\" Hemen arkasından da yeşil ağaçtan ateş âyeti geliyor."
+  },
+  {
+   "kim": "Elio",
+   "metin": "Yani yeşil ağaçtan ateşi çıkaran, çürümüş kemikten de hayatı çıkarır."
+  },
+  {
+   "kim": "Cruz",
+   "metin": "İşte tefekkür bu. Bir dahaki sefere sobaya, ocağa ya da bir muma baktığında, o alevin yıllar önceki bir güneş olduğunu hatırla. Ateşi yakarken \"Bismillah\", ısınınca da \"Elhamdülillah\" de."
   }
- ],
- "mod": "diyalog",
- "baslik": "TTS the following Turkish conversation between Elio and Cruz. Elio is a curious, excited young man who speaks fast and lively. Cruz is a warm, calm storyteller with a deep voice, like a friendly older brother."
+ ]
 }
