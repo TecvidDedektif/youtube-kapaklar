@@ -1,0 +1,64 @@
+name: Seslendirme üret (Gemini TTS)
+on:
+  push:
+    branches: [main]
+    paths: ['tts/istek.json']
+permissions:
+  contents: write
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Satırları seslendir
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          set +o pipefail
+          mkdir -p cikti
+          python3 - <<'PY' 2>&1 | tee cikti/log.txt
+          import json, os, base64, time, urllib.request, urllib.error, wave
+          key = os.environ.get('GEMINI_API_KEY', '')
+          print('anahtar uzunlugu', len(key))
+          ist = json.load(open('tts/istek.json'))
+          modeller = ist.get('modeller', ['gemini-2.5-flash-preview-tts'])
+          tamam = 0
+          for i, s in enumerate(ist['satirlar'], 1):
+              kim = s['kim']; ses = ist['sesler'][kim]; stil = ist['stiller'][kim]
+              metin = f"{stil}\n\n{s['metin']}"
+              govde = {'contents': [{'parts': [{'text': metin}]}],
+                       'generationConfig': {'responseModalities': ['AUDIO'],
+                                            'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': ses}}}}}
+              ok = False
+              for deneme in range(6):
+                  for model in modeller:
+                      url = f'https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}'
+                      try:
+                          r = urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(govde).encode(), headers={'Content-Type': 'application/json'}), timeout=180)
+                          j = json.load(r)
+                          b64 = j['candidates'][0]['content']['parts'][0]['inlineData']['data']
+                          pcm = base64.b64decode(b64)
+                          with wave.open(f'cikti/{i:02d}.wav', 'wb') as w:
+                              w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
+                          print(i, kim, model, 'sn', round(len(pcm) / 48000, 2)); ok = True; break
+                      except urllib.error.HTTPError as e:
+                          print('HATA', i, model, e.code, e.read()[:200])
+                          if e.code == 404: continue
+                      except Exception as e:
+                          print('HATA', i, model, repr(e)[:200])
+                  if ok: break
+                  time.sleep(20 * (deneme + 1))
+              tamam += ok
+              time.sleep(ist.get('bekle', 7))
+          print(tamam, '/', len(ist['satirlar']), 'satir')
+          PY
+          true
+      - name: Geçici dala yükle
+        if: always()
+        run: |
+          echo "::notice::log $(grep -v '^ ' cikti/log.txt | tail -c 700 | tr '\n' ' ')"
+          git config user.name "tts-bot"; git config user.email "tts-bot@users.noreply.github.com"
+          git checkout --orphan tts-gecici
+          git rm -rq --cached . ; git add cikti
+          git commit -qm "TTS"
+          git push -f origin HEAD:refs/heads/tts-gecici > /tmp/push.txt 2>&1 || { tail -5 /tmp/push.txt | sed 's/^/::error::push /'; exit 1; }

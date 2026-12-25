@@ -1,9 +1,8 @@
-{"no": 9, "istekler": [
- {"ad": "kamp-atesi", "sorgu": "campfire night", "adet": 3},
- {"ad": "odun-yanma", "sorgu": "burning wood fire close up", "adet": 3},
- {"ad": "somine", "sorgu": "fireplace", "adet": 2},
- {"ad": "kibrit", "sorgu": "match lighting", "adet": 3},
- {"ad": "yaprak-gunes", "sorgu": "sunlight through green leaves", "adet": 3},
- {"ad": "orman-isik", "sorgu": "forest sun rays", "adet": 2},
- {"ad": "agac-yesil", "sorgu": "green tree wind", "adet": 2}
+{"no": 10, "istekler": [
+ {"ad": "col", "sorgu": "desert dunes", "adet": 2},
+ {"ad": "filiz", "sorgu": "seed sprouting timelapse", "adet": 2},
+ {"ad": "ocak-yemek", "sorgu": "cooking on fire", "adet": 2},
+ {"ad": "gunes-dogus", "sorgu": "sunrise", "adet": 2},
+ {"ad": "soba", "sorgu": "wood stove", "adet": 2},
+ {"ad": "mum", "sorgu": "candle flame dark", "adet": 2}
 ]}
