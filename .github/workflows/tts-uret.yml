@@ -44,7 +44,7 @@ jobs:
                               w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
                           print('parca', pi // boy + 1, 'satir', pi + 1, '-', pi + len(grup), 'sn', round(len(pcm) / 48000, 2)); tamam += len(grup); break
                       except urllib.error.HTTPError as e:
-                          print('HATA parca', pi // boy + 1, e.code, e.read()[:400].decode('utf-8', 'replace').replace(chr(10), ' '))
+                          print('HATA parca', pi // boy + 1, e.code, e.read()[:1500].decode('utf-8', 'replace').replace(chr(10), ' '))
                       except Exception as e:
                           print('HATA parca', pi // boy + 1, repr(e)[:200])
                       time.sleep(15 * (deneme + 1))
@@ -89,7 +89,7 @@ jobs:
         if: always()
         run: |
           echo "::notice::bas $(head -c 300 cikti/log.txt | tr '\n' ' ')"
-          echo "::notice::son $(tail -c 900 cikti/log.txt | tr '\n' ' ')"
+          echo "::notice::son $(tail -c 2000 cikti/log.txt | tr '\n' ' ')"
           git config user.name "tts-bot"; git config user.email "tts-bot@users.noreply.github.com"
           git checkout --orphan tts-gecici
           git rm -rq --cached . ; git add cikti
