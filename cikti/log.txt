@@ -1,0 +1,6 @@
+anahtar uzunlugu 53 bas AQ.
+parca 1 satir 1 - 8 sn 49.09
+parca 2 satir 9 - 16 sn 47.02
+parca 3 satir 17 - 24 sn 53.2
+parca 4 satir 25 - 32 sn 61.38
+32 / 0 satir
