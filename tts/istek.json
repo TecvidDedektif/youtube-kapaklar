@@ -1,4 +1,4 @@
-{"no": 1, "modeller": ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts"], "bekle": 2,
+{"no": 2, "deneme": 1, "modeller": ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts"], "bekle": 2,
  "sesler": {"Elio": "Puck"},
  "stiller": {"Elio": "Meraklı, heyecanlı genç bir sesle söyle:"},
  "satirlar": [{"kim": "Elio", "metin": "Abi, şu sobaya bak. Bu ateş nereden geliyor sence?"}]}
