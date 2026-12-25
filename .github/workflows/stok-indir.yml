@@ -39,7 +39,10 @@ jobs:
                   if not sec or sec.get('size', 0) > 90_000_000: sec = v.get('small') or sec
                   yol = f"cikti/{ad}/{h['id']}.mp4"
                   try:
-                      open(yol, 'wb').write(al(sec['url']).read())
+                      veri_b = al(sec['url']).read()
+                      if len(veri_b) > 95_000_000:
+                          print('BUYUK, atlandi', h['id'], len(veri_b)); continue
+                      open(yol, 'wb').write(veri_b)
                   except Exception as e:
                       print('INDIRME HATASI', sec['url'][:60], repr(e)); continue
                   rapor.append({'ad': ad, 'id': h['id'], 'dosya': yol, 'sure': h['duration'], 'boyut': f"{sec['width']}x{sec['height']}", 'etiket': h['tags'], 'sayfa': h['pageURL'], 'yukleyen': h['user']})
