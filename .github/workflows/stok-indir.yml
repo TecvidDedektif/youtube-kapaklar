@@ -50,8 +50,10 @@ jobs:
       - name: Geçici dala yükle
         if: always()
         run: |
+          echo "::notice::log $(tail -c 600 cikti/log.txt | tr '\n' ' ')"
+          echo "::notice::boyut $(du -sh cikti | cut -f1) dosya $(find cikti -type f | wc -l)"
           git config user.name "stok-bot"; git config user.email "stok-bot@users.noreply.github.com"
-          git checkout --orphan stok-gecici
+          git checkout --orphan stok-gecici 2>&1 | tail -2 | sed 's/^/::warning::checkout /'
           git rm -rq --cached . ; git add cikti
-          git commit -qm "Stok klipler"
-          git push -f origin stok-gecici
+          git commit -qm "Stok klipler" 2>&1 | tail -3 | sed 's/^/::warning::commit /'
+          git push -f origin HEAD:refs/heads/stok-gecici > /tmp/push.txt 2>&1 || { tail -5 /tmp/push.txt | sed 's/^/::error::push /'; exit 1; }
