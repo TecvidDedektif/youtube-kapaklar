@@ -1,6 +1,26 @@
-{"no": 4, "deneme": 1, "modeller": ["gemini-3.8-flash-tts"], "bekle": 2,
- "sesler": {"Elio": "Elio", "Cruz": "Cruz"},
- "stiller": {"Elio": "Meraklı, heyecanlı genç bir ses. Hızlı ve canlı konuşur, sorularında gerçek bir şaşkınlık var. Şunu söyle:",
-             "Cruz": "Sıcak, sakin ve tok bir anlatıcı. Abi gibi samimi, akıcı bir tempoda anlatır; önemli yerlerde hafifçe yavaşlar. Şunu söyle:"},
- "satirlar": [{"kim": "Elio", "metin": "Abi, şu sobaya bak. Odun yanıyor, ev ısınıyor. Bu ateş nereden geliyor sence?"},
-              {"kim": "Cruz", "metin": "Kibritten diyeceksin, değil mi? Ama asıl cevap çok daha eskiye gidiyor."}]}
+{
+ "no": 5,
+ "deneme": 1,
+ "modeller": [
+  "gemini-3.8-flash-tts"
+ ],
+ "bekle": 2,
+ "sesler": {
+  "Elio": "Elio",
+  "Cruz": "Cruz"
+ },
+ "stiller": {
+  "Elio": "Say in Turkish, in a curious, excited, lively young voice, speaking fast:",
+  "Cruz": "Say in Turkish, in a warm, calm, deep storyteller voice, like a friendly older brother, fluent pace:"
+ },
+ "satirlar": [
+  {
+   "kim": "Elio",
+   "metin": "Abi, şu sobaya bak. Odun yanıyor, ev ısınıyor. Bu ateş nereden geliyor sence?"
+  },
+  {
+   "kim": "Cruz",
+   "metin": "Kibritten diyeceksin, değil mi? Ama asıl cevap çok daha eskiye gidiyor."
+  }
+ ]
+}
