@@ -1,4 +1,6 @@
-{"no": 3, "deneme": 1, "modeller": ["gemini-3.8-flash-tts", "gemini-2.5-flash-preview-tts"], "bekle": 2,
- "sesler": {"Elio": "Puck"},
- "stiller": {"Elio": "Meraklı, heyecanlı genç bir sesle söyle:"},
- "satirlar": [{"kim": "Elio", "metin": "Abi, şu sobaya bak. Bu ateş nereden geliyor sence?"}]}
+{"no": 4, "deneme": 1, "modeller": ["gemini-3.8-flash-tts"], "bekle": 2,
+ "sesler": {"Elio": "Elio", "Cruz": "Cruz"},
+ "stiller": {"Elio": "Meraklı, heyecanlı genç bir ses. Hızlı ve canlı konuşur, sorularında gerçek bir şaşkınlık var. Şunu söyle:",
+             "Cruz": "Sıcak, sakin ve tok bir anlatıcı. Abi gibi samimi, akıcı bir tempoda anlatır; önemli yerlerde hafifçe yavaşlar. Şunu söyle:"},
+ "satirlar": [{"kim": "Elio", "metin": "Abi, şu sobaya bak. Odun yanıyor, ev ısınıyor. Bu ateş nereden geliyor sence?"},
+              {"kim": "Cruz", "metin": "Kibritten diyeceksin, değil mi? Ama asıl cevap çok daha eskiye gidiyor."}]}
