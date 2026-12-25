@@ -25,10 +25,15 @@ jobs:
           tamam = 0
           for i, s in enumerate(ist['satirlar'], 1):
               kim = s['kim']; ses = ist['sesler'][kim]; stil = ist['stiller'][kim]
-              metin = f"{stil}\n\n{s['metin']}"
-              govde = {'contents': [{'parts': [{'text': metin}]}],
+              if ist.get('stil_yeri') == 'sistem':
+                  govde = {'systemInstruction': {'parts': [{'text': stil}]}, 'contents': [{'parts': [{'text': s['metin']}]}]}
+              elif ist.get('stil_yeri') == 'yok':
+                  govde = {'contents': [{'parts': [{'text': s['metin']}]}]}
+              else:
+                  govde = {'contents': [{'parts': [{'text': f"{stil}\n\n{s['metin']}"}]}]}
+              govde.update({
                        'generationConfig': {'responseModalities': ['AUDIO'],
-                                            'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': ses}}}}}
+                                            'speechConfig': {'voiceConfig': {'prebuiltVoiceConfig': {'voiceName': ses}}}}})
               ok = False
               for deneme in range(ist.get('deneme', 6)):
                   for model in modeller:

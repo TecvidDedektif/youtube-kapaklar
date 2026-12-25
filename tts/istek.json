@@ -1,5 +1,5 @@
 {
- "no": 5,
+ "no": 6,
  "deneme": 1,
  "modeller": [
   "gemini-3.8-flash-tts"
@@ -10,8 +10,8 @@
   "Cruz": "Cruz"
  },
  "stiller": {
-  "Elio": "Say in Turkish, in a curious, excited, lively young voice, speaking fast:",
-  "Cruz": "Say in Turkish, in a warm, calm, deep storyteller voice, like a friendly older brother, fluent pace:"
+  "Elio": "Sen Elio'sun: meraklı, heyecanlı, genç bir erkek. Sana verilen Türkçe metni hızlı ve canlı bir şekilde, gerçek bir şaşkınlıkla seslendir. Sadece metni oku.",
+  "Cruz": "Sen Cruz'sun: sıcak, sakin ve tok sesli bir anlatıcı, samimi bir abi. Sana verilen Türkçe metni akıcı bir tempoda seslendir, önemli yerlerde hafifçe yavaşla. Sadece metni oku."
  },
  "satirlar": [
   {
@@ -22,5 +22,6 @@
    "kim": "Cruz",
    "metin": "Kibritten diyeceksin, değil mi? Ama asıl cevap çok daha eskiye gidiyor."
   }
- ]
+ ],
+ "stil_yeri": "sistem"
 }
