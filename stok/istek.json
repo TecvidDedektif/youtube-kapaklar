@@ -1,5 +1,7 @@
-{"no": 3, "istekler": [
- {"ad": "ari-petek", "sorgu": "bee honeycomb", "adet": 5},
- {"ad": "ari-cicek", "sorgu": "bee flower pollen", "adet": 5},
- {"ad": "bal", "sorgu": "honey dripping", "adet": 3}
+{"no": 4, "istekler": [
+ {"ad": "petek-yakin", "sorgu": "honeycomb macro hexagon", "adet": 4},
+ {"ad": "ari-ucus", "sorgu": "bee flying slow motion", "adet": 4},
+ {"ad": "kovan-giris", "sorgu": "beehive entrance bees", "adet": 4},
+ {"ad": "cicek-tarla", "sorgu": "flower meadow spring", "adet": 3},
+ {"ad": "bal-kasik", "sorgu": "honey spoon", "adet": 3}
 ]}
