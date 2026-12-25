@@ -15,6 +15,7 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           mkdir -p cikti
+          set +o pipefail
           python3 - <<'PY' 2>&1 | tee cikti/log.txt
           import json, os, urllib.request, urllib.parse, traceback
           UA = {'User-Agent': 'Mozilla/5.0 (HikmetinDonusu stok-bot)'}
@@ -34,8 +35,8 @@ jobs:
               print(ad, 'sonuc', veri.get('totalHits'))
               os.makedirs(f'cikti/{ad}', exist_ok=True)
               for h in veri.get('hits', [])[:adet]:
-                  v = h['videos']; sec = v.get('large') if v.get('large', {}).get('url') else v['medium']
-                  if sec.get('size', 0) > 90_000_000: sec = v['medium']
+                  v = h['videos']; sec = v['medium'] if v.get('medium', {}).get('url') else v.get('large')
+                  if not sec or sec.get('size', 0) > 90_000_000: sec = v.get('small') or sec
                   yol = f"cikti/{ad}/{h['id']}.mp4"
                   try:
                       open(yol, 'wb').write(al(sec['url']).read())
@@ -45,6 +46,7 @@ jobs:
           json.dump({'istek_no': istek.get('no'), 'klipler': rapor}, open('cikti/rapor.json', 'w'), ensure_ascii=False, indent=1)
           print(len(rapor), 'klip')
           PY
+          true
       - name: Geçici dala yükle
         if: always()
         run: |
