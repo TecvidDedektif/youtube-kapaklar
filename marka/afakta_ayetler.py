@@ -161,6 +161,163 @@ def birlestir(ana_v, ana_s, kesim, cikti, muzik=None):
     os.replace(cikti + '.tmp.mp4', cikti)
     print('ana videodaki 0. sn, son videoda', t2, 'sn; toplam', top)
 
+# ======================================================================= v2: daha sinematik açılış/kapanış
+import numpy as _np
+ACILIS_SN = 6.5
+def _gren_yap(n=4):
+    out = []
+    for k in range(n):
+        g = (_np.random.default_rng(k).normal(128, 40, (H // 2, W // 2))).clip(0, 255).astype(_np.uint8)
+        a = _np.zeros((H // 2, W // 2, 4), _np.uint8); a[..., 0] = a[..., 1] = a[..., 2] = g; a[..., 3] = 255
+        buf = bytearray(a.tobytes()); s = cairo.ImageSurface.create_for_data(buf, cairo.FORMAT_ARGB32, W // 2, H // 2); out.append((s, buf))
+    return out
+_GREN = _gren_yap()
+def gren(c, t, al=0.05):
+    s, _ = _GREN[int(t * FPS) % len(_GREN)]
+    c.save(); c.scale(2, 2); c.set_source_surface(s, 0, 0); c.paint_with_alpha(al); c.restore()
+def isinlar(c, t, al):
+    """üstten süzülen yumuşak ışık huzmeleri"""
+    if al <= 0.01: return
+    ox, oy = W / 2, -160
+    for i in range(9):
+        a0 = math.pi / 2 + (i - 4) * 0.16 + 0.04 * math.sin(t * 0.5 + i)
+        gen = 0.035 + 0.02 * math.sin(i * 1.7)
+        c.move_to(ox, oy)
+        c.line_to(ox + 2200 * math.cos(a0 - gen), oy + 2200 * math.sin(a0 - gen))
+        c.line_to(ox + 2200 * math.cos(a0 + gen), oy + 2200 * math.sin(a0 + gen)); c.close_path()
+        g = cairo.RadialGradient(ox, oy, 0, ox, oy, 1300)
+        g.add_color_stop_rgba(0, 1, 0.85, 0.55, 0.10 * al * (0.6 + 0.4 * math.sin(t * 0.8 + i * 2))); g.add_color_stop_rgba(1, 1, 0.85, 0.55, 0)
+        c.set_source(g); c.fill()
+def yildiz_desen(c, cx, cy, r, k, don, al):
+    """8 köşeli yıldız (iki iç içe kare) + dış halka; k: 0→1 çizim ilerlemesi"""
+    if al <= 0.01 or k <= 0: return
+    c.save(); c.translate(cx, cy); c.rotate(don)
+    yollar = []
+    for kare_aci in (0, math.pi / 4):
+        p = [(r * math.cos(kare_aci + math.pi / 4 + j * math.pi / 2), r * math.sin(kare_aci + math.pi / 4 + j * math.pi / 2)) for j in range(5)]
+        yollar.append(p)
+    g = cairo.LinearGradient(-r, -r, r, r)
+    g.add_color_stop_rgba(0, 1, 0.92, 0.65, 0.85 * al); g.add_color_stop_rgba(0.5, 0.85, 0.62, 0.25, 0.85 * al); g.add_color_stop_rgba(1, 1, 0.9, 0.6, 0.85 * al)
+    for p in yollar:
+        top = 4; kk = k * top; c.move_to(*p[0]); son = p[0]
+        for j in range(4):
+            f = max(0.0, min(1.0, kk - j))
+            if f <= 0: break
+            x = p[j][0] + (p[j + 1][0] - p[j][0]) * f; y = p[j][1] + (p[j + 1][1] - p[j][1]) * f
+            c.line_to(x, y); son = (x, y)
+        c.set_source(g); c.set_line_width(2.2); c.stroke()
+        if k < 1:   # parlayan uç
+            gg = cairo.RadialGradient(son[0], son[1], 0, son[0], son[1], 18)
+            gg.add_color_stop_rgba(0, 1, 0.95, 0.8, 0.9 * al); gg.add_color_stop_rgba(1, 1, 0.9, 0.6, 0)
+            c.set_source(gg); c.arc(son[0], son[1], 18, 0, 2 * math.pi); c.fill()
+    # dış ince halkalar
+    c.set_source(g); c.set_line_width(1.2)
+    c.arc(0, 0, r * 1.08, -math.pi / 2, -math.pi / 2 + 2 * math.pi * k); c.stroke()
+    c.arc(0, 0, r * 1.16, math.pi / 2, math.pi / 2 + 2 * math.pi * k); c.stroke()
+    c.restore()
+random.seed(5)
+BOKEH = [dict(x=random.uniform(0, W), y=random.uniform(0, H), r=random.uniform(18, 70), h=random.uniform(-0.6, 0.6),
+              v=random.uniform(4, 14), faz=random.uniform(0, 6.28), on=random.random() < 0.35) for _ in range(26)]
+def bokeh(c, t, al, on_plan):
+    for b in BOKEH:
+        if b['on'] != on_plan: continue
+        x = b['x'] + b['h'] * 30 * t; y = b['y'] - b['v'] * t
+        r = b['r'] * (1.6 if on_plan else 1.0); a = al * (0.07 if on_plan else 0.11) * (0.7 + 0.3 * math.sin(t + b['faz']))
+        g = cairo.RadialGradient(x, y, r * 0.2, x, y, r)
+        g.add_color_stop_rgba(0, 1, 0.82, 0.5, a); g.add_color_stop_rgba(0.75, 1, 0.82, 0.5, a * 0.8); g.add_color_stop_rgba(1, 1, 0.82, 0.5, 0)
+        c.set_source(g); c.arc(x, y, r, 0, 2 * math.pi); c.fill()
+def metal_yazi(c, s, x, y, b, al, aralik=0.0, serif=True, kalin=True):
+    """altın metal dolgulu, harf aralığı canlandırılabilen yazı"""
+    if al <= 0.01: return
+    font(c, b, kalin, serif)
+    harfler = list(s); gen = [c.text_extents(h)[4] for h in harfler]
+    top = sum(gen) + aralik * (len(harfler) - 1); x0 = x - top / 2
+    c.new_path(); xx = x0
+    for h, g_ in zip(harfler, gen):
+        c.move_to(xx, y); c.text_path(h); xx += g_ + aralik
+    yol = c.copy_path()
+    c.set_source_rgba(1, 0.8, 0.4, 0.10 * al); c.set_line_width(18); c.set_line_join(cairo.LINE_JOIN_ROUND); c.stroke()
+    c.append_path(yol); c.set_source_rgba(0, 0, 0, 0.5 * al); c.set_line_width(5); c.stroke()
+    c.append_path(yol)
+    g = cairo.LinearGradient(0, y - b * 0.8, 0, y + b * 0.15)
+    g.add_color_stop_rgba(0, 1, 0.96, 0.8, al); g.add_color_stop_rgba(0.45, 0.98, 0.8, 0.42, al); g.add_color_stop_rgba(0.55, 0.78, 0.55, 0.2, al); g.add_color_stop_rgba(1, 0.98, 0.84, 0.5, al)
+    c.set_source(g); c.fill()
+def ince_baslik(c, s, x, y, b, al):
+    if al <= 0.01: return
+    font(c, b, False, False); e = c.text_extents(s)
+    c.set_source_rgba(1, 1, 1, 0.85 * al); c.move_to(x - e[4] / 2, y); c.show_text(s)
+    c.set_source_rgba(1, 0.82, 0.45, 0.8 * al); c.set_line_width(1.2)
+    for yon in (-1, 1):
+        xa = x + yon * (e[4] / 2 + 24); c.move_to(xa, y - b * 0.35); c.line_to(xa + yon * 90, y - b * 0.35); c.stroke()
+        c.arc(xa + yon * 96, y - b * 0.35, 2.5, 0, 2 * math.pi); c.fill()
+
+def acilis_kare(t):
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
+    son = 1 - seg(t, 5.7, 6.5)
+    arka_plan(c, 0.5 + 0.6 * seg(t, 0, 2.6))
+    z = 1.06 - 0.06 * ease(t / ACILIS_SN)                  # yavaş kamera geri çekilmesi
+    c.save(); c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-W / 2, -H / 2)
+    isinlar(c, t, seg(t, 0.3, 2.5) * son)
+    bokeh(c, t, seg(t, 0.0, 1.0) * son, False)
+    yildiz_desen(c, LX, LY, 205, seg(t, 0.4, 2.4), 0.05 * t, seg(t, 0.3, 0.8) * son)
+    parcaciklar(c, t, seg(t, 0.6, 2.4), seg(t, 2.6, 5.6), seg(t, 0.2, 0.8) * son * 0.8)
+    pat = math.exp(-max(0, t - 2.45) * 3.0) * (t > 2.45)  # logo belirirken parlama
+    if pat > 0.01:
+        g = cairo.RadialGradient(LX, LY, 10, LX, LY, 520); g.add_color_stop_rgba(0, 1, 0.9, 0.7, 0.55 * pat); g.add_color_stop_rgba(1, 1, 0.9, 0.7, 0)
+        c.set_source(g); c.paint()
+    lz = 0.86 + 0.14 * ease((t - 2.4) / 0.8)
+    c.save(); c.translate(LX, LY); c.scale(lz, lz); c.translate(-LX, -LY)
+    logo_ciz(c, t, seg(t, 2.4, 2.9) * son, isik_k=(t - 3.0) / 0.9)
+    c.restore()
+    metal_yazi(c, SERI, W / 2, 700, 88, seg(t, 3.0, 3.7) * son, aralik=6 + 26 * (1 - ease((t - 3.0) / 1.6)))
+    ince_baslik(c, KANAL, W / 2, 760, 28, seg(t, 3.5, 4.1) * son)
+    c.restore()
+    yazi(c, AYET, W / 2, 900, 28, (1, 1, 1), 0.75 * seg(t, 4.0, 4.6) * son, kalin=False, italik=True)
+    yazi(c, AYET_REF, W / 2, 940, 21, ALTIN, 0.75 * seg(t, 4.2, 4.8) * son, serif=False, kalin=False)
+    gren(c, t)
+    return s
+
+def kapanis_kare(t, dis_al=1.0):
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
+    son = 1 - seg(t, KAPANIS_SN - 1.4, KAPANIS_SN)
+    arka_plan(c, 1.0)
+    z = 1.0 + 0.04 * ease(t / KAPANIS_SN)
+    c.save(); c.translate(W / 2, H / 2); c.scale(z, z); c.translate(-W / 2, -H / 2)
+    isinlar(c, t + 4, seg(t, 0.3, 1.8) * son)
+    bokeh(c, t + 4, seg(t, 0.2, 1.2) * son, False)
+    yildiz_desen(c, LX, LY + 20, 175, seg(t, 0.8, 2.6), 0.05 * t, seg(t, 0.8, 1.2) * son)
+    parcaciklar(c, t + 3.0, 1.0, 0.15 + 0.25 * seg(t, 0, KAPANIS_SN), seg(t, 0.2, 1.2) * son * 0.7)
+    c.save(); c.translate(0, 20)
+    logo_ciz(c, t, seg(t, 1.4, 2.1) * son, isik_k=(t - 2.2) / 0.9, boyut=230)
+    c.restore()
+    metal_yazi(c, 'Sadakallâhü’l-azîm', W / 2, 720, 78, seg(t, 0.5, 1.3) * son, aralik=2 + 14 * (1 - ease((t - 0.5) / 1.8)))
+    ince_baslik(c, SERI + '  ·  ' + KANAL, W / 2, 785, 26, seg(t, 2.1, 2.8) * son)
+    c.restore()
+    gren(c, t)
+    return s
+
+def acilis_ses():
+    n = int(ACILIS_SN * SR); x = _np.arange(n) / SR; y = _np.zeros(n)
+    y += ped(ACILIS_SN, [55.0, 82.41, 110.0, 164.81], 0.11, atak=2.2, birak=1.4)
+    # yükselen ton (riser): 0.4→2.4 sn, tonal, hışırtısız
+    r = (x > 0.4) & (x < 2.45); fr = 220 + 660 * ((x - 0.4) / 2.05) ** 2
+    y += r * 0.05 * _np.sin(2 * _np.pi * _np.cumsum(fr) / SR) * ((x - 0.4) / 2.05) ** 1.5
+    # vuruş (alçak "boom") logo belirirken
+    i0 = int(2.45 * SR); m = n - i0; xx = _np.arange(m) / SR
+    boom = _np.sin(2 * _np.pi * _np.cumsum(70 * _np.exp(-xx * 3) + 38) / SR) * _np.exp(-xx * 2.2) * 0.32
+    y[i0:] += boom
+    wh = oku('/home/claude/ari/sfx/whoosh.mp3'); wh /= _np.abs(wh).max(); tepe = int(_np.argmax(_np.abs(wh)))
+    i = max(0, int(2.4 * SR) - tepe); j = min(n, i + len(wh)); y[i:j] += 0.16 * wh[:j - i]
+    for z_, f, g in ((2.45, 587.33, 0.08), (2.45, 880.0, 0.045), (2.47, 1318.5, 0.025), (3.05, 1174.7, 0.03), (3.6, 1760.0, 0.018)):
+        c_ = can(f, 3.0, g); i = int(z_ * SR); y[i:i + len(c_)] += c_[:n - i]
+    return y
+def kapanis_ses():
+    n = int(KAPANIS_SN * SR); y = _np.zeros(n)
+    y += ped(KAPANIS_SN, [55.0, 82.41, 110.0, 138.59, 164.81], 0.10, atak=1.6, birak=2.8)
+    for z_, f, g in ((0.6, 659.26, 0.05), (1.5, 880.0, 0.05), (1.52, 1318.5, 0.02), (2.3, 987.77, 0.03)):
+        c_ = can(f, 4.0, g); i = int(z_ * SR); y[i:i + len(c_)] += c_[:n - i]
+    return y
+
 if __name__ == '__main__':
     k = _arg[0]
     if k == 'acilis':
@@ -172,3 +329,4 @@ if __name__ == '__main__':
             t = float(a); (acilis_kare(t) if t < 100 else kapanis_kare(t - 100)).write_to_png(f'{D}/k_{a}.png')
     elif k == 'birlestir':
         birlestir(_arg[1], _arg[2], float(_arg[3]), _arg[4])
+
