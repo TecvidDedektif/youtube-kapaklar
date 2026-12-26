@@ -1,6 +1,6 @@
 {
- "no": 12,
- "not": "Miraç Short – Göklerden Gelen Hediye (taslak ses)",
+ "no": 13,
+ "not": "Risale'den 1000 Kelime – Bölüm 3",
  "deneme": 5,
  "bekle": 8,
  "modeller": [
@@ -8,7 +8,7 @@
  ],
  "stil_yeri": "yok",
  "sesler": {
-  "tr": "Schedar"
+  "tr": "Bodi"
  },
  "stiller": {
   "tr": ""
@@ -16,43 +16,91 @@
  "satirlar": [
   {
    "kim": "tr",
-   "metin": "Göklerin ötesinden sana bir hediye gönderilse… açar mıydın?"
+   "metin": "Risale'den bin kelime. Üçüncü bölüm."
   },
   {
    "kim": "tr",
-   "metin": "Bir gece Peygamber Efendimiz, Mescid-i Harâm'dan Mescid-i Aksâ'ya götürüldü."
+   "metin": "Hamiyet."
   },
   {
    "kim": "tr",
-   "metin": "Oradan da göklere yükseltildi. Buna Miraç diyoruz."
+   "metin": "Gayret; dinini ve milletini koruma duygusu."
   },
   {
    "kim": "tr",
-   "metin": "Bu yolculuktan ümmetine bir hediyeyle döndü."
+   "metin": "Teessüf."
   },
   {
    "kim": "tr",
-   "metin": "Önce elli vakit namaz farz kılındı, sonra beşe indirildi."
+   "metin": "Acı ve üzüntü duymak."
   },
   {
    "kim": "tr",
-   "metin": "Ve Rabbimiz buyurdu: Onlar beştir, ama elli sayılır."
+   "metin": "Tezâhür."
   },
   {
    "kim": "tr",
-   "metin": "Yani günde kıldığın beş vakit, elli namazın sevabını taşıyor."
+   "metin": "Görünme, ortaya çıkma."
   },
   {
    "kim": "tr",
-   "metin": "Bu hediyeyi her gün beş kez açabiliyorsun… Peki sen açıyor musun?"
+   "metin": "Mükerrer."
   },
   {
    "kim": "tr",
-   "metin": "Bu Miraç Kandili'nde hangi namazı hiç kaçırmamaya söz veriyorsun? Yoruma yaz."
+   "metin": "Tekrar tekrar olan."
   },
   {
    "kim": "tr",
-   "metin": "Bu videoyu bir kardeşine gönder. Hayra yol gösteren, onu yapan kadar sevap alır."
+   "metin": "Mîzan."
+  },
+  {
+   "kim": "tr",
+   "metin": "Ölçü, terazi."
+  },
+  {
+   "kim": "tr",
+   "metin": "Seyyar."
+  },
+  {
+   "kim": "tr",
+   "metin": "Gezici, yerinde durmayan."
+  },
+  {
+   "kim": "tr",
+   "metin": "Mahrumiyet."
+  },
+  {
+   "kim": "tr",
+   "metin": "Yoksun kalma."
+  },
+  {
+   "kim": "tr",
+   "metin": "Âkıbet."
+  },
+  {
+   "kim": "tr",
+   "metin": "Bir işin sonu."
+  },
+  {
+   "kim": "tr",
+   "metin": "Hülâsa."
+  },
+  {
+   "kim": "tr",
+   "metin": "Özet, kısaca."
+  },
+  {
+   "kim": "tr",
+   "metin": "İhtiram."
+  },
+  {
+   "kim": "tr",
+   "metin": "Saygı, hürmet."
+  },
+  {
+   "kim": "tr",
+   "metin": "Tekrar et, aklında kalsın. Dördüncü bölümde görüşmek üzere."
   }
  ]
 }
