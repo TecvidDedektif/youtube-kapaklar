@@ -1,12 +1,10 @@
-{"no": 14, "istekler": [
- {"ad": "n-yeryuzu", "sorgu": "green valley landscape aerial", "adet": 3},
- {"ad": "n-daglar", "sorgu": "mountain peaks aerial", "adet": 3},
- {"ad": "n-kuslar", "sorgu": "birds pair nature", "adet": 2},
- {"ad": "n-gece-sehir", "sorgu": "moon night clouds", "adet": 2},
- {"ad": "n-gunduz", "sorgu": "sunrise field morning", "adet": 2},
- {"ad": "n-gokyuzu", "sorgu": "blue sky clouds timelapse", "adet": 2},
- {"ad": "n-gunes", "sorgu": "bright sun sky", "adet": 2},
- {"ad": "n-yagmur-bulut", "sorgu": "rain clouds storm", "adet": 2},
- {"ad": "n-yagmur", "sorgu": "heavy rain leaves", "adet": 2},
- {"ad": "n-filiz", "sorgu": "seedling growing timelapse", "adet": 2}
+{"no": 15, "istekler": [
+ {"ad": "n-isinlar", "sorgu": "sun rays through clouds", "adet": 2},
+ {"ad": "n-simsek", "sorgu": "lightning storm night", "adet": 2},
+ {"ad": "n-sis-dag", "sorgu": "fog mountains timelapse", "adet": 2},
+ {"ad": "n-lav", "sorgu": "lava volcano eruption", "adet": 3},
+ {"ad": "n-col", "sorgu": "desert dunes sand wind", "adet": 2},
+ {"ad": "n-kor", "sorgu": "embers fire sparks", "adet": 2},
+ {"ad": "n-uzum", "sorgu": "grapes vineyard", "adet": 2},
+ {"ad": "n-beyaz-cicek", "sorgu": "white flowers field", "adet": 2}
 ]}
