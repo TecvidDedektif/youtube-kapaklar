@@ -145,7 +145,7 @@ def birlestir(ana_v, ana_s, kesim, cikti, muzik=None):
         ozet += '[an0];'
         for i, ts in enumerate(abone):
             ek_g += ['-itsoffset', f'{ts:.3f}', '-i', D + '/abone.mov']
-            ozet += f'[an{i}][{4 + i}:v]overlay={(W - _ab.W) // 2}:{(H - _ab.H) // 2 + _ab.DY}:eof_action=pass[an{i + 1}];'
+            ozet += f'[an{i}][{4 + i}:v]overlay={_ab.X}:{_ab.Y}:eof_action=pass[an{i + 1}];'
         ozet += f'[an{len(abone)}]format=yuv420p'
     fc = (f'[0:v]fps={FPS},settb=AVTB,format=yuv420p[ac];'
           f'{ozet}[ana];'
@@ -162,6 +162,8 @@ def birlestir(ana_v, ana_s, kesim, cikti, muzik=None):
     koy(0, st(D + '/acilis.wav'))
     a = st(ana_s)[:int(kesim * SR)]; r = int(0.7 * SR); a[-r:] *= np.linspace(1, 0, r)[:, None]
     koy(t2, a)
+    if abone:                                   # el basınca tık sesi (âyet arasındaki sessiz boşluğa denk gelir)
+        for ts in abone: koy(t2 + ts + _ab.TIK - 0.02, _ab.tik_sesi(SR))
     koy(t3, st(muzik or (D + '/kapanis.wav')))
     y = y[:int(top * SR)]
     yaz_ses(y, D + '/son_ses.wav')
