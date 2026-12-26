@@ -17,7 +17,21 @@ jobs:
           set +o pipefail
           mkdir -p cikti
           python3 - <<'PY' 2>&1 | tee cikti/log.txt
-          import json, os, base64, time, urllib.request, urllib.error, wave
+          import json, os, base64, time, urllib.request, urllib.error, wave, struct
+          def wav_yaz(yol, pcm):
+              """Model hazır WAV döndürürse içindeki 'data' parçasını al (başlık ve sondaki imza bilgisi sese karışmasın)."""
+              sr = 24000
+              if pcm[:4] == b'RIFF':
+                  i = 12; veri = b''
+                  while i + 8 <= len(pcm):
+                      cid = pcm[i:i + 4]; sz = struct.unpack('<I', pcm[i + 4:i + 8])[0]
+                      if cid == b'fmt ': sr = struct.unpack('<I', pcm[i + 12:i + 16])[0]
+                      if cid == b'data': veri = pcm[i + 8:i + 8 + sz]; break
+                      i += 8 + sz + (sz & 1)
+                  pcm = veri
+              with wave.open(yol, 'wb') as w:
+                  w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(pcm)
+              return len(pcm) / (2 * sr)
           key = os.environ.get('GEMINI_API_KEY', '')
           print('anahtar uzunlugu', len(key), 'bas', key[:3])
           ist = json.load(open('tts/istek.json'))
@@ -40,9 +54,8 @@ jobs:
                           url = f"https://generativelanguage.googleapis.com/v1beta/models/{modeller[0]}:generateContent"
                           r = urllib.request.urlopen(urllib.request.Request(url, data=json.dumps(govde).encode(), headers={'Content-Type': 'application/json', 'x-goog-api-key': key}), timeout=300)
                           pcm = base64.b64decode(json.load(r)['candidates'][0]['content']['parts'][0]['inlineData']['data'])
-                          with wave.open(f'cikti/p{pi // boy + 1:02d}.wav', 'wb') as w:
-                              w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
-                          print('parca', pi // boy + 1, 'satir', pi + 1, '-', pi + len(grup), 'sn', round(len(pcm) / 48000, 2)); tamam += len(grup); break
+                          sn = wav_yaz(f'cikti/p{pi // boy + 1:02d}.wav', pcm)
+                          print('parca', pi // boy + 1, 'satir', pi + 1, '-', pi + len(grup), 'sn', round(sn, 2)); tamam += len(grup); break
                       except urllib.error.HTTPError as e:
                           print('HATA parca', pi // boy + 1, e.code, e.read()[:1500].decode('utf-8', 'replace').replace(chr(10), ' '))
                       except Exception as e:
@@ -70,9 +83,8 @@ jobs:
                           j = json.load(r)
                           b64 = j['candidates'][0]['content']['parts'][0]['inlineData']['data']
                           pcm = base64.b64decode(b64)
-                          with wave.open(f'cikti/{i:02d}.wav', 'wb') as w:
-                              w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(pcm)
-                          print(i, kim, model, 'sn', round(len(pcm) / 48000, 2)); ok = True; break
+                          sn = wav_yaz(f'cikti/{i:02d}.wav', pcm)
+                          print(i, kim, model, 'sn', round(sn, 2)); ok = True; break
                       except urllib.error.HTTPError as e:
                           print('HATA', i, model, e.code, e.read()[:600].decode('utf-8','replace').replace(chr(10),' '))
                           if e.code == 404: continue
