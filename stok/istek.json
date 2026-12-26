@@ -1,10 +1,11 @@
-{"no": 15, "istekler": [
- {"ad": "n-isinlar", "sorgu": "sun rays through clouds", "adet": 2},
- {"ad": "n-simsek", "sorgu": "lightning storm night", "adet": 2},
- {"ad": "n-sis-dag", "sorgu": "fog mountains timelapse", "adet": 2},
- {"ad": "n-lav", "sorgu": "lava volcano eruption", "adet": 3},
- {"ad": "n-col", "sorgu": "desert dunes sand wind", "adet": 2},
- {"ad": "n-kor", "sorgu": "embers fire sparks", "adet": 2},
- {"ad": "n-uzum", "sorgu": "grapes vineyard", "adet": 2},
- {"ad": "n-beyaz-cicek", "sorgu": "white flowers field", "adet": 2}
+{"no": 16, "istekler": [
+ {"ad": "n-dere", "sorgu": "clear stream water forest", "adet": 2},
+ {"ad": "n-gol", "sorgu": "calm lake reflection mountains", "adet": 2},
+ {"ad": "n-selale", "sorgu": "waterfall aerial tropical", "adet": 2},
+ {"ad": "n-dunya", "sorgu": "earth rotating space", "adet": 2},
+ {"ad": "n-samanyolu", "sorgu": "milky way night sky timelapse", "adet": 2},
+ {"ad": "n-yol", "sorgu": "forest path sunlight", "adet": 2},
+ {"ad": "n-toprak", "sorgu": "dry cracked soil", "adet": 2},
+ {"ad": "n-kugu", "sorgu": "swans lake", "adet": 2},
+ {"ad": "n-filiz2", "sorgu": "plant sprout growing soil", "adet": 2}
 ]}
