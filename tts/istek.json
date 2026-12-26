@@ -1,6 +1,6 @@
 {
- "no": 11,
- "not": "Mahreç Dersleri 5 – dudak harfleri",
+ "no": 12,
+ "not": "Miraç Short – Göklerden Gelen Hediye (taslak ses)",
  "deneme": 5,
  "bekle": 8,
  "modeller": [
@@ -8,69 +8,51 @@
  ],
  "stil_yeri": "yok",
  "sesler": {
-  "tr": "Schedar",
-  "ar": "Schedar"
+  "tr": "Schedar"
  },
  "stiller": {
-  "tr": "",
-  "ar": ""
+  "tr": ""
  },
  "satirlar": [
   {
    "kim": "tr",
-   "metin": "Dudaklardan çıkan harfleri biliyor musun?"
+   "metin": "Göklerin ötesinden sana bir hediye gönderilse… açar mıydın?"
   },
   {
    "kim": "tr",
-   "metin": "Bugün dudaklardan çıkan dört harfi öğreniyoruz: Fe, Be, Mim ve Vav."
+   "metin": "Bir gece Peygamber Efendimiz, Mescid-i Harâm'dan Mescid-i Aksâ'ya götürüldü."
   },
   {
    "kim": "tr",
-   "metin": "Fe. Alt dudağın iç kısmı, üst ön iki dişin ucuna değer."
+   "metin": "Oradan da göklere yükseltildi. Buna Miraç diyoruz."
   },
   {
    "kim": "tr",
-   "metin": "Başına üstünlü bir elif koy ve sakin oku."
-  },
-  {
-   "kim": "ar",
-   "metin": "أَفْ"
+   "metin": "Bu yolculuktan ümmetine bir hediyeyle döndü."
   },
   {
    "kim": "tr",
-   "metin": "Be. İki dudak sıkıca kapanır, açılırken ses çıkar."
-  },
-  {
-   "kim": "ar",
-   "metin": "أَبْ"
+   "metin": "Önce elli vakit namaz farz kılındı, sonra beşe indirildi."
   },
   {
    "kim": "tr",
-   "metin": "Mim. İki dudak yine kapanır, ama bu sefer ses genizden de gelir."
-  },
-  {
-   "kim": "ar",
-   "metin": "أَمْ"
+   "metin": "Ve Rabbimiz buyurdu: Onlar beştir, ama elli sayılır."
   },
   {
    "kim": "tr",
-   "metin": "Vav. Dudaklar birbirine değmez, öne doğru yuvarlanır."
-  },
-  {
-   "kim": "ar",
-   "metin": "أَوْ"
+   "metin": "Yani günde kıldığın beş vakit, elli namazın sevabını taşıyor."
   },
   {
    "kim": "tr",
-   "metin": "Dikkat et: Fe'de dudak dişe değer. Be ile Mim'de iki dudak birbirine değer. Vav'da ise dudaklar hiç kapanmaz."
+   "metin": "Bu hediyeyi her gün beş kez açabiliyorsun… Peki sen açıyor musun?"
   },
   {
    "kim": "tr",
-   "metin": "Yani dudaklardan iki mahreç vardır: biri Fe'nin, diğeri Be, Mim ve Vav'ın."
+   "metin": "Bu Miraç Kandili'nde hangi namazı hiç kaçırmamaya söz veriyorsun? Yoruma yaz."
   },
   {
    "kim": "tr",
-   "metin": "Sıradaki ders: med harfleri ve genizden gelen ses."
+   "metin": "Bu videoyu bir kardeşine gönder. Hayra yol gösteren, onu yapan kadar sevap alır."
   }
  ]
 }
