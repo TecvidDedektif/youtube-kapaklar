@@ -1,11 +1,12 @@
-{"no": 13, "istekler": [
- {"ad": "r2-deniz-havadan", "sorgu": "aerial ocean coastline waves", "adet": 2},
- {"ad": "r2-nehir-deniz", "sorgu": "river delta aerial", "adet": 2},
- {"ad": "r2-gemi-gunbatimi", "sorgu": "ship at sea sunset", "adet": 2},
- {"ad": "r2-selale", "sorgu": "waterfall forest", "adet": 2},
- {"ad": "r2-orman-havadan", "sorgu": "green forest aerial", "adet": 2},
- {"ad": "r2-meyve-bahce", "sorgu": "fruit orchard trees", "adet": 2},
- {"ad": "r2-kizil-gok", "sorgu": "red sunset clouds", "adet": 2},
- {"ad": "r2-samanyolu", "sorgu": "milky way timelapse", "adet": 2},
- {"ad": "r2-dag-gundogumu", "sorgu": "sunrise mountains timelapse", "adet": 2}
+{"no": 14, "istekler": [
+ {"ad": "n-yeryuzu", "sorgu": "green valley landscape aerial", "adet": 3},
+ {"ad": "n-daglar", "sorgu": "mountain peaks aerial", "adet": 3},
+ {"ad": "n-kuslar", "sorgu": "birds pair nature", "adet": 2},
+ {"ad": "n-gece-sehir", "sorgu": "moon night clouds", "adet": 2},
+ {"ad": "n-gunduz", "sorgu": "sunrise field morning", "adet": 2},
+ {"ad": "n-gokyuzu", "sorgu": "blue sky clouds timelapse", "adet": 2},
+ {"ad": "n-gunes", "sorgu": "bright sun sky", "adet": 2},
+ {"ad": "n-yagmur-bulut", "sorgu": "rain clouds storm", "adet": 2},
+ {"ad": "n-yagmur", "sorgu": "heavy rain leaves", "adet": 2},
+ {"ad": "n-filiz", "sorgu": "seedling growing timelapse", "adet": 2}
 ]}
