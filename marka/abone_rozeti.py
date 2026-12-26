@@ -2,7 +2,8 @@
 import math, subprocess, sys
 import cairocffi as cairo
 
-W, H, FPS, SURE = 300, 110, 30, 6.0   # katman boyutu; videoda (36, 138) noktasına oturur
+W, H, FPS, SURE = 560, 180, 30, 6.0   # katman boyutu; ekranın tam ortasına oturur
+S, DY = 1.8, 0                          # büyütme, ortadan dikey kayma (px)
 KIRMIZI = (0.86, 0.11, 0.11)
 
 def ease(x):
@@ -24,14 +25,14 @@ def kare(t):
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
     gir = ease(t / 0.55); cik = 1 - ease((t - (SURE - 0.7)) / 0.7); al = gir * cik
     if al <= 0: return s
-    px, py, pw, ph = 12, 10, 196, 46
+    ph = 46
     c.select_font_face('Poppins', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); c.set_font_size(19)
     yazi = 'Abone ol'; tw = c.text_extents(yazi)[4]
-    pw = 52 + tw + 22
-    # yukarıdan (logonun altından) aşağı kayarak açılır
-    dy = (1 - gir) * -18
-    c.save(); c.translate(0, dy)
-    c.rectangle(0, py - 4, W, H); c.clip()
+    pw = 52 + tw + 22; px, py = -pw / 2, -ph / 2
+    # ortada hafif büyüyerek belirir, çıkarken hafif küçülür
+    u = min(max(t / 0.55, 0), 1); geri = 1 + 2.2 * (u - 1) ** 3 + 1.2 * (u - 1) ** 2   # hafif sıçramalı
+    olc = S * (0.78 + 0.22 * geri) * (1 - 0.06 * (1 - cik))
+    c.save(); c.translate(W / 2, H / 2); c.scale(olc, olc)
     r = ph / 2
     def hap(x, y, w, h):
         c.new_path(); c.arc(x + r, y + r, r, math.pi / 2, 3 * math.pi / 2); c.arc(x + w - r, y + r, r, -math.pi / 2, math.pi / 2); c.close_path()

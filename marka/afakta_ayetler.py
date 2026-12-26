@@ -137,8 +137,18 @@ def birlestir(ana_v, ana_s, kesim, cikti, muzik=None):
     """açılış + ana video (kesim sn'ye kadar) + kapanış; geçişler xfade ile"""
     X1, X2 = 0.6, 1.0
     t2 = ACILIS_SN - X1; t3 = t2 + kesim - X2; top = t3 + KAPANIS_SN
+    # "Abone ol" rozeti: ABONE="15,280,530" (ana videodaki saniyeler), ekranın ortasına
+    abone = [float(x) for x in os.environ.get('ABONE', '').split(',') if x.strip()]
+    ek_g = []; ozet = f'[1:v]trim=0:{kesim:.3f},setpts=PTS-STARTPTS,fps={FPS},settb=AVTB,format=yuv420p'
+    if abone:
+        import abone as _ab
+        ozet += '[an0];'
+        for i, ts in enumerate(abone):
+            ek_g += ['-itsoffset', f'{ts:.3f}', '-i', D + '/abone.mov']
+            ozet += f'[an{i}][{4 + i}:v]overlay={(W - _ab.W) // 2}:{(H - _ab.H) // 2 + _ab.DY}:eof_action=pass[an{i + 1}];'
+        ozet += f'[an{len(abone)}]format=yuv420p'
     fc = (f'[0:v]fps={FPS},settb=AVTB,format=yuv420p[ac];'
-          f'[1:v]trim=0:{kesim:.3f},setpts=PTS-STARTPTS,fps={FPS},settb=AVTB,format=yuv420p[ana];'
+          f'{ozet}[ana];'
           f'[2:v]fps={FPS},settb=AVTB,format=yuv420p[kp];'
           f'[ac][ana]xfade=transition=fade:duration={X1}:offset={t2:.3f}[a1];'
           f'[a1][kp]xfade=transition=fade:duration={X2}:offset={t3:.3f},format=yuv420p[v]')
@@ -155,7 +165,7 @@ def birlestir(ana_v, ana_s, kesim, cikti, muzik=None):
     koy(t3, st(muzik or (D + '/kapanis.wav')))
     y = y[:int(top * SR)]
     yaz_ses(y, D + '/son_ses.wav')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', D + '/acilis.mp4', '-i', ana_v, '-i', D + '/kapanis.mp4', '-i', D + '/son_ses.wav',
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', D + '/acilis.mp4', '-i', ana_v, '-i', D + '/kapanis.mp4', '-i', D + '/son_ses.wav', *ek_g,
                     '-filter_complex', fc, '-map', '[v]', '-map', '3:a', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '26',
                     '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', cikti + '.tmp.mp4'], check=True)
     os.replace(cikti + '.tmp.mp4', cikti)
