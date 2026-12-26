@@ -198,6 +198,7 @@ def yildiz_desen(c, cx, cy, r, k, don, al):
         yollar.append(p)
     g = cairo.LinearGradient(-r, -r, r, r)
     g.add_color_stop_rgba(0, 1, 0.92, 0.65, 0.85 * al); g.add_color_stop_rgba(0.5, 0.85, 0.62, 0.25, 0.85 * al); g.add_color_stop_rgba(1, 1, 0.9, 0.6, 0.85 * al)
+    yollar = []   # yıldız çizgileri kaldırıldı; sadece halkalar çizilir
     for p in yollar:
         top = 4; kk = k * top; c.move_to(*p[0]); son = p[0]
         for j in range(4):
@@ -211,9 +212,15 @@ def yildiz_desen(c, cx, cy, r, k, don, al):
             gg.add_color_stop_rgba(0, 1, 0.95, 0.8, 0.9 * al); gg.add_color_stop_rgba(1, 1, 0.9, 0.6, 0)
             c.set_source(gg); c.arc(son[0], son[1], 18, 0, 2 * math.pi); c.fill()
     # dış ince halkalar
-    c.set_source(g); c.set_line_width(1.2)
-    c.arc(0, 0, r * 1.08, -math.pi / 2, -math.pi / 2 + 2 * math.pi * k); c.stroke()
-    c.arc(0, 0, r * 1.16, math.pi / 2, math.pi / 2 + 2 * math.pi * k); c.stroke()
+    c.set_source(g); c.set_line_width(1.6)
+    c.arc(0, 0, r * 1.0, -math.pi / 2, -math.pi / 2 + 2 * math.pi * k); c.stroke()
+    c.set_source(g); c.set_line_width(1.0)
+    c.arc(0, 0, r * 1.09, math.pi / 2, math.pi / 2 + 2 * math.pi * k); c.stroke()
+    if k < 1:
+        for a_, rr in ((-math.pi / 2 + 2 * math.pi * k, r * 1.0), (math.pi / 2 + 2 * math.pi * k, r * 1.09)):
+            px, py = rr * math.cos(a_), rr * math.sin(a_)
+            gg = cairo.RadialGradient(px, py, 0, px, py, 16); gg.add_color_stop_rgba(0, 1, 0.95, 0.8, 0.9 * al); gg.add_color_stop_rgba(1, 1, 0.9, 0.6, 0)
+            c.set_source(gg); c.arc(px, py, 16, 0, 2 * math.pi); c.fill()
     c.restore()
 random.seed(5)
 BOKEH = [dict(x=random.uniform(0, W), y=random.uniform(0, H), r=random.uniform(18, 70), h=random.uniform(-0.6, 0.6),
