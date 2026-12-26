@@ -1,8 +1,11 @@
-{"no": 10, "istekler": [
- {"ad": "col", "sorgu": "desert dunes", "adet": 2},
- {"ad": "filiz", "sorgu": "seed sprouting timelapse", "adet": 2},
- {"ad": "ocak-yemek", "sorgu": "cooking on fire", "adet": 2},
- {"ad": "gunes-dogus", "sorgu": "sunrise", "adet": 2},
- {"ad": "soba", "sorgu": "wood stove", "adet": 2},
- {"ad": "mum", "sorgu": "candle flame dark", "adet": 2}
+{"no": 11, "istekler": [
+ {"ad": "r-gunes-ay", "sorgu": "sun and moon sky timelapse", "adet": 2},
+ {"ad": "r-yildiz", "sorgu": "starry night sky timelapse", "adet": 2},
+ {"ad": "r-agac", "sorgu": "trees swaying wind", "adet": 2},
+ {"ad": "r-gokyuzu", "sorgu": "clouds sky timelapse", "adet": 2},
+ {"ad": "r-hurma", "sorgu": "date palm trees", "adet": 2},
+ {"ad": "r-bugday", "sorgu": "wheat field wind", "adet": 2},
+ {"ad": "r-cicek", "sorgu": "fragrant flowers garden", "adet": 2},
+ {"ad": "r-kil", "sorgu": "clay pottery wheel", "adet": 2},
+ {"ad": "r-alev", "sorgu": "flame slow motion", "adet": 2}
 ]}
