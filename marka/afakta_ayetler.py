@@ -300,8 +300,8 @@ def acilis_ses():
     n = int(ACILIS_SN * SR); x = _np.arange(n) / SR; y = _np.zeros(n)
     y += ped(ACILIS_SN, [55.0, 82.41, 110.0, 164.81], 0.11, atak=2.2, birak=1.4)
     # yükselen ton (riser): 0.4→2.4 sn, tonal, hışırtısız
-    r = (x > 0.4) & (x < 2.45); fr = 220 + 660 * ((x - 0.4) / 2.05) ** 2
-    y += r * 0.05 * _np.sin(2 * _np.pi * _np.cumsum(fr) / SR) * ((x - 0.4) / 2.05) ** 1.5
+    r = (x > 0.4) & (x < 2.45); fr = 220 + 660 * _np.clip((x - 0.4) / 2.05, 0, 1) ** 2
+    y += r * 0.05 * _np.sin(2 * _np.pi * _np.cumsum(fr) / SR) * _np.clip((x - 0.4) / 2.05, 0, 1) ** 1.5
     # vuruş (alçak "boom") logo belirirken
     i0 = int(2.45 * SR); m = n - i0; xx = _np.arange(m) / SR
     boom = _np.sin(2 * _np.pi * _np.cumsum(70 * _np.exp(-xx * 3) + 38) / SR) * _np.exp(-xx * 2.2) * 0.32
