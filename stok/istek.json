@@ -1,11 +1,11 @@
-{"no": 12, "istekler": [
- {"ad": "r-iki-deniz", "sorgu": "two seas meeting", "adet": 2},
- {"ad": "r-mercan", "sorgu": "coral reef underwater", "adet": 2},
- {"ad": "r-inci", "sorgu": "pearl oyster", "adet": 2},
- {"ad": "r-gemi", "sorgu": "sailing ship ocean", "adet": 2},
- {"ad": "r-dunya", "sorgu": "earth from space", "adet": 2},
- {"ad": "r-galaksi", "sorgu": "galaxy stars space", "adet": 2},
- {"ad": "r-bahce", "sorgu": "lush green garden paradise", "adet": 2},
- {"ad": "r-pinar", "sorgu": "spring water fountain nature", "adet": 2},
- {"ad": "r-nar", "sorgu": "pomegranate fruit", "adet": 2}
+{"no": 13, "istekler": [
+ {"ad": "r2-deniz-havadan", "sorgu": "aerial ocean coastline waves", "adet": 2},
+ {"ad": "r2-nehir-deniz", "sorgu": "river delta aerial", "adet": 2},
+ {"ad": "r2-gemi-gunbatimi", "sorgu": "ship at sea sunset", "adet": 2},
+ {"ad": "r2-selale", "sorgu": "waterfall forest", "adet": 2},
+ {"ad": "r2-orman-havadan", "sorgu": "green forest aerial", "adet": 2},
+ {"ad": "r2-meyve-bahce", "sorgu": "fruit orchard trees", "adet": 2},
+ {"ad": "r2-kizil-gok", "sorgu": "red sunset clouds", "adet": 2},
+ {"ad": "r2-samanyolu", "sorgu": "milky way timelapse", "adet": 2},
+ {"ad": "r2-dag-gundogumu", "sorgu": "sunrise mountains timelapse", "adet": 2}
 ]}
