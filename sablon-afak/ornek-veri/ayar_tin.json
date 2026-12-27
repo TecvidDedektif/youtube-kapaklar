@@ -1,0 +1,193 @@
+{
+ "sure_ad": "Tîn Sûresi",
+ "kari": "Mansûr es-Sâlimî",
+ "ses_son": 54.0,
+ "okuma_son": 52.0,
+ "ayet_bas": [
+  4.8,
+  9.0,
+  12.85,
+  17.45,
+  25.65,
+  31.45,
+  41.1,
+  46.1
+ ],
+ "besmele": [
+  1.9,
+  4.4
+ ],
+ "meal": {
+  "1": "İncire ve zeytine,",
+  "2": "Sînâ Dağı’na,",
+  "3": "ve şu güvenli beldeye (Mekke’ye) andolsun ki,",
+  "4": "Biz insanı en güzel biçimde yarattık.",
+  "5": "Sonra onu aşağıların aşağısına çevirdik.",
+  "6": "Ancak iman edip salih ameller işleyenler başka. Onlar için kesintisiz bir mükâfat vardır.",
+  "7": "Artık bundan sonra hesap gününü yalanlamaya seni ne sevk edebilir?",
+  "8": "Allah, hüküm verenlerin en iyi hüküm vereni değil midir?"
+ },
+ "sahneler": [
+  [
+   0,
+   "/home/claude/stok_tin2/cikti/t2-cig/217708.mp4",
+   2,
+   1
+  ],
+  [
+   1,
+   "/home/claude/stok_tin/cikti/t-incir-makro/131158.mp4",
+   0,
+   1
+  ],
+  [
+   "T6.6",
+   "/home/claude/stok_tin/cikti/t-zeytin/216471.mp4",
+   0,
+   1
+  ],
+  [
+   2,
+   "/home/claude/stok_tin2/cikti/t2-sinai/93527.mp4",
+   0,
+   1
+  ],
+  [
+   3,
+   "/home/claude/stok_tin/cikti/t-mekke/198047.mp4",
+   2,
+   1
+  ],
+  [
+   4,
+   "/home/claude/stok_tin/cikti/t-cicek/34826.mp4",
+   10,
+   0.45
+  ],
+  [
+   "T21.2",
+   "/home/claude/stok_tin/cikti/t-damla/199596.mp4",
+   0,
+   1.6
+  ],
+  [
+   5,
+   "/home/claude/stok_tin2/cikti/t2-yaprak/136193.mp4",
+   0,
+   1
+  ],
+  [
+   "T28.4",
+   "/home/claude/stok_tin2/cikti/t2-kuru/89769.mp4",
+   0,
+   1
+  ],
+  [
+   6,
+   "/home/claude/stok_tin/cikti/t-filiz/343300.mp4",
+   0,
+   0.6
+  ],
+  [
+   "T36.3",
+   "/home/claude/stok_tin2/cikti/t2-isik/37900.mp4",
+   0,
+   1
+  ],
+  [
+   7,
+   "/home/claude/stok_tin2/cikti/t2-galaksi/14955.mp4",
+   0,
+   1
+  ],
+  [
+   8,
+   "/home/claude/stok_tin/cikti/t-dag/204968.mp4",
+   0,
+   1
+  ]
+ ],
+ "parcalar": {
+  "1": [
+   [
+    "İncire ve zeytine,",
+    4.8
+   ]
+  ],
+  "2": [
+   [
+    "Sînâ Dağı’na,",
+    9.0
+   ]
+  ],
+  "3": [
+   [
+    "ve şu güvenli beldeye",
+    12.85
+   ],
+   [
+    "(Mekke’ye) andolsun ki,",
+    14.36
+   ]
+  ],
+  "4": [
+   [
+    "Biz insanı",
+    17.45
+   ],
+   [
+    "en güzel biçimde yarattık.",
+    20.9
+   ]
+  ],
+  "5": [
+   [
+    "Sonra onu",
+    25.65
+   ],
+   [
+    "aşağıların aşağısına çevirdik.",
+    28.0
+   ]
+  ],
+  "6": [
+   [
+    "Ancak iman edip",
+    31.45
+   ],
+   [
+    "salih ameller işleyenler başka.",
+    34.06
+   ],
+   [
+    "Onlar için kesintisiz bir mükâfat vardır.",
+    35.92
+   ]
+  ],
+  "7": [
+   [
+    "Artık bundan sonra",
+    41.1
+   ],
+   [
+    "hesap gününü yalanlamaya seni ne sevk edebilir?",
+    43.16
+   ]
+  ],
+  "8": [
+   [
+    "Allah,",
+    46.1
+   ],
+   [
+    "hüküm verenlerin en iyi hüküm vereni",
+    47.36
+   ],
+   [
+    "değil midir?",
+    49.6
+   ]
+  ]
+ },
+ "yanki": 0.32
+}
