@@ -1,8 +1,9 @@
-{"no": 17, "istekler": [
- {"ad": "k-yildiz", "sorgu": "stars night sky desert", "adet": 3},
- {"ad": "k-gok", "sorgu": "dramatic sky clouds sunset timelapse", "adet": 3},
- {"ad": "k-dag", "sorgu": "mountains aerial drone clouds", "adet": 3},
- {"ad": "k-cayir", "sorgu": "wildflowers meadow mountains", "adet": 3},
- {"ad": "k-yagmur", "sorgu": "rain drops puddle nature", "adet": 3},
- {"ad": "k-ekin", "sorgu": "wheat harvest golden field", "adet": 3}
+{"no": 18, "istekler": [
+ {"ad": "k-hurma", "sorgu": "date palm oasis", "adet": 3},
+ {"ad": "k-hurma2", "sorgu": "palm trees aerial", "adet": 2},
+ {"ad": "k-harabe", "sorgu": "ancient ruins desert", "adet": 3},
+ {"ad": "k-kanyon", "sorgu": "canyon aerial rocks", "adet": 3},
+ {"ad": "k-yaprak", "sorgu": "autumn leaves falling", "adet": 2},
+ {"ad": "k-sis", "sorgu": "fog forest dark", "adet": 2},
+ {"ad": "k-firtina", "sorgu": "storm clouds timelapse dark", "adet": 3}
 ]}
