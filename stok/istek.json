@@ -1,9 +1,11 @@
-{"no": 18, "istekler": [
- {"ad": "k-hurma", "sorgu": "date palm oasis", "adet": 3},
- {"ad": "k-hurma2", "sorgu": "palm trees aerial", "adet": 2},
- {"ad": "k-harabe", "sorgu": "ancient ruins desert", "adet": 3},
- {"ad": "k-kanyon", "sorgu": "canyon aerial rocks", "adet": 3},
- {"ad": "k-yaprak", "sorgu": "autumn leaves falling", "adet": 2},
- {"ad": "k-sis", "sorgu": "fog forest dark", "adet": 2},
- {"ad": "k-firtina", "sorgu": "storm clouds timelapse dark", "adet": 3}
+{"no": 19, "istekler": [
+ {"ad": "k-ates", "sorgu": "fire flames background", "adet": 2},
+ {"ad": "k-lav", "sorgu": "lava flowing", "adet": 2},
+ {"ad": "k-cennet", "sorgu": "tropical garden river paradise", "adet": 3},
+ {"ad": "k-nehir", "sorgu": "river valley mountains aerial", "adet": 2},
+ {"ad": "k-cicek", "sorgu": "blossom tree spring", "adet": 2},
+ {"ad": "k-dogus", "sorgu": "sunrise timelapse sea", "adet": 2},
+ {"ad": "k-batis", "sorgu": "sunset timelapse desert", "adet": 2},
+ {"ad": "k-hilal", "sorgu": "crescent moon night", "adet": 2},
+ {"ad": "k-uzay", "sorgu": "nebula space stars", "adet": 2}
 ]}
