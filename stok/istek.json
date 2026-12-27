@@ -1,11 +1,8 @@
-{"no": 19, "istekler": [
- {"ad": "k-ates", "sorgu": "fire flames background", "adet": 2},
- {"ad": "k-lav", "sorgu": "lava flowing", "adet": 2},
- {"ad": "k-cennet", "sorgu": "tropical garden river paradise", "adet": 3},
- {"ad": "k-nehir", "sorgu": "river valley mountains aerial", "adet": 2},
- {"ad": "k-cicek", "sorgu": "blossom tree spring", "adet": 2},
- {"ad": "k-dogus", "sorgu": "sunrise timelapse sea", "adet": 2},
- {"ad": "k-batis", "sorgu": "sunset timelapse desert", "adet": 2},
- {"ad": "k-hilal", "sorgu": "crescent moon night", "adet": 2},
- {"ad": "k-uzay", "sorgu": "nebula space stars", "adet": 2}
+{"no": 20, "istekler": [
+ {"ad": "k-petra", "sorgu": "petra jordan", "adet": 3},
+ {"ad": "k-antik", "sorgu": "ancient columns ruins turkey", "adet": 3},
+ {"ad": "k-ay", "sorgu": "moon clouds night sky", "adet": 4},
+ {"ad": "k-kum", "sorgu": "sand dunes wind desert", "adet": 3},
+ {"ad": "k-hurma3", "sorgu": "dates palm fruit", "adet": 3},
+ {"ad": "k-gol", "sorgu": "lake forest sunrise calm", "adet": 2}
 ]}
