@@ -188,8 +188,8 @@ def _bol(c, m, b, gen):
         x = ' '.join(w[:i]), ' '.join(w[i:]); g = max(c.text_extents(q)[4] for q in x)
         if g <= gen and (en is None or g < en[0]): en = (g, list(x))
     return en and en[1]
-def buyuk_katman(m):
-    if m in _BK: return _BK[m]
+def buyuk_katman(m, renk=BEYAZ):
+    if (m, renk) in _BK: return _BK[m, renk]
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s); M = bharf(m)
     c.select_font_face('Bebas Neue', 0, 0)
     for b, gen in ((168, 1250), (150, 1400), (128, 1500), (108, 1600)):
@@ -204,12 +204,12 @@ def buyuk_katman(m):
                 c.set_source_rgba(0, 0, 0, 0.45 if gecis else 0.16); c.set_line_width(b * (0.06 if gecis else 0.22)); c.stroke(); continue
             for w in l.split(' '):
                 q = w.lstrip('(“"'); kir = q.startswith(('ALLAH', 'RAB', 'RAHMÂN', 'RAHÎM'))
-                c.move_to(x, y); c.set_source_rgba(*(KIRMIZI if kir else BEYAZ)); c.show_text(w); x += c.text_extents(w)[4] + bos
+                c.move_to(x, y); c.set_source_rgba(*(KIRMIZI if kir else renk)); c.show_text(w); x += c.text_extents(w)[4] + bos
     if len(_BK) > 6: _BK.clear()
-    _BK[m] = s; return s
-def parca_ciz(c, t, m, a, b):
+    _BK[m, renk] = s; return s
+def parca_ciz(c, t, m, a, b, renk=BEYAZ):
     al = min(1.0, (t - (a - 0.12)) / 0.22, (b - 0.12 - t) / 0.16)
-    if al > 0: c.set_source_surface(buyuk_katman(m), 0, 0); c.paint_with_alpha(ease(al))
+    if al > 0: c.set_source_surface(buyuk_katman(m, renk), 0, 0); c.paint_with_alpha(ease(al))
 def ciz(t):
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
     c.set_source_surface(VINYET, 0, 0); c.paint()
@@ -231,7 +231,9 @@ def ciz(t):
         if BUYUK:
             if a - 0.3 <= t <= b + 0.3:
                 P = PARCA[v]
-                for j, (m, pa) in enumerate(P): parca_ciz(c, t, m, pa, P[j + 1][1] if j + 1 < len(P) else b)
+                for j, (m, pa) in enumerate(P): parca_ciz(c, t, m, pa, P[j + 1][1] if j + 1 < len(P) else b, ALTIN if v in NAKARAT else BEYAZ)
+                al = min(1.0, (t - (a - 0.1)) / 0.3, (b - 0.1 - t) / 0.3)
+                if v in NAKARAT and al > 0: golgeli(c, f'{NAK_SIRA[v]} / {len(NAKARAT)}', W - 70, 82, 30, ALTIN, al, serif=False, kalin=True, hiza='sag')
             continue
         if a - 0.3 <= t <= b + 0.3:
             nk = v in NAKARAT

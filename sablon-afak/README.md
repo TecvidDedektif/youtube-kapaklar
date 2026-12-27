@@ -109,3 +109,5 @@ Büyük harf **Bebas Neue** (OFL, `yazi-tipleri/`), beyaz, ekranın ortasında; 
 - `ayar.json` içinde `parcalar` alanı varsa `sure.py` bu tarzı kullanır: `{"âyet": [["metin", kayıttaki saniye], ...]}`. Örnek üretici: `ornek-veri/parca_nebe.py`, `ornek-veri/parca_kaf.py`. Saniyeler `kelimeler_ar.json` içindeki kelime anlarından seçilir; bir parça ekranda saniyede en fazla 17-18 harf hızında kalmalı. Hoca bir yeri tekrar okursa parça da tekrar gelir.
 - `yanki: 0.32` okuyuşa hafif cami yankısı ekler.
 - `kisa.json` içinde `"tarz": "buyuk"` short'u da aynı tarza çevirir.
+- Rahmân: `ornek-veri/hazirla_rahman.py` parçaları saniyeye değil Arapça kelime sırasına bağlar (`"|3 metin"` = 3. kelimeden itibaren), zamanı kendisi hizalar. Yeni sûrelerde bu yol tercih edilir. Nakarat altın renkte, sağ üstte sayaçla çıkar.
+- Telif: Salam Network, Mansûr es-Sâlimî'nin Rahmân kaydına bildirim koyuyor (27 Aralık 2026: yayını engellemiyor, geliri etkileyebilir). Yükleyince Studio'da Claims sayfasına bakılır.

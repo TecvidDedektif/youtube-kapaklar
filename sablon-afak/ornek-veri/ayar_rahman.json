@@ -1,0 +1,1392 @@
+{
+ "sure_ad": "Rahmân Sûresi",
+ "kari": "Mansûr es-Sâlimî",
+ "ses_son": 555.6,
+ "okuma_son": 553.9,
+ "ayet_bas": [
+  4.1,
+  5.48,
+  9.88,
+  13.84,
+  17.3,
+  21.3,
+  26.22,
+  33.56,
+  36.52,
+  42.2,
+  46.66,
+  52.92,
+  56.86,
+  64.52,
+  72.04,
+  78.78,
+  85.88,
+  91.32,
+  98.2,
+  101.88,
+  106.26,
+  114.46,
+  120.14,
+  127.24,
+  133.88,
+  141.62,
+  152.88,
+  157.7,
+  165.46,
+  173.04,
+  179.7,
+  184.96,
+  194.14,
+  212.96,
+  220.78,
+  230.66,
+  237.32,
+  247.12,
+  253.48,
+  262.42,
+  269.84,
+  279.04,
+  285.36,
+  298.42,
+  304.04,
+  310.92,
+  323.92,
+  330.84,
+  335.42,
+  342.46,
+  347.84,
+  354.08,
+  359.92,
+  367.28,
+  378.34,
+  384.76,
+  395.42,
+  402.7,
+  409.04,
+  415.9,
+  430.66,
+  437.54,
+  442.7,
+  452.48,
+  453.88,
+  460.02,
+  465.44,
+  473.66,
+  480.28,
+  487.02,
+  494.46,
+  501.88,
+  507.86,
+  515.0,
+  523.6,
+  532.06,
+  539.16,
+  547.52
+ ],
+ "besmele": [
+  0.2,
+  3.6999999999999997
+ ],
+ "meal": {
+  "1": "Rahmân,",
+  "2": "Kur’an’ı öğretti.",
+  "3": "İnsanı yarattı.",
+  "4": "Ona açıklamayı öğretti.",
+  "5": "Güneş ve ay bir hesaba göre hareket etmektedir.",
+  "6": "Bitkiler ve ağaçlar secde ederler.",
+  "7": "Göğü O yükseltti ve mizanı (dengeyi) O koydu.",
+  "8": "Sakın dengeyi bozmayın.",
+  "9": "Ölçüyü adaletle tutun ve eksik tartmayın.",
+  "10": "Allah, yeri canlılar için yaratmıştır.",
+  "11": "Orada meyveler ve salkımlı hurma ağaçları vardır.",
+  "12": "Yapraklı daneler ve hoş kokulu bitkiler vardır.",
+  "13": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "14": "Allah insanı, pişmiş çamura benzeyen bir balçıktan yarattı.",
+  "15": "Cinleri de öz ateşten yarattı.",
+  "16": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "17": "O, iki doğunun ve iki batının Rabbidir.",
+  "18": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "19": "İki denizi birbirine kavuşmak üzere salıvermiştir.",
+  "20": "Aralarında bir engel vardır, birbirine geçip karışmazlar.",
+  "21": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "22": "İkisinden de inci ve mercan çıkar.",
+  "23": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "24": "Denizde yüce dağlar gibi yükselen gemiler de O’nundur.",
+  "25": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "26": "Yeryüzünde bulunan her canlı yok olacak.",
+  "27": "Ancak azamet ve ikram sahibi Rabbinin zâtı bâkî kalacak.",
+  "28": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "29": "Göklerde ve yerde bulunan herkes, O’ndan ister. O, her an yaratma halindedir.",
+  "30": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "31": "Ey insan ve cin! Sizin de hesabınızı ele alacağız.",
+  "32": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "33": "Ey cin ve insan toplulukları! Göklerin ve yerin çerçevesinden çıkıp gitmeye gücünüz yetiyorsa geçin. Ancak büyük bir güçle çıkıp gidebilirsiniz.",
+  "34": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "35": "Üzerinize ateşten alev ve duman gönderilir de birbirinizi kurtaramaz ve yardımlaşamazsınız.",
+  "36": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "37": "Gök yarılıp da kızarmış yağ renginde gül gibi olduğu zaman.",
+  "38": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "39": "İşte o gün insana da cine de günahı sorulmaz.",
+  "40": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "41": "Suçlular, simalarından tanınır, perçemlerinden ve ayaklarından yakalanırlar.",
+  "42": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "43": "İşte bu, suçluların yalanladıkları cehennemdir.",
+  "44": "Onlar, cehennemle kaynar su arasında dolaşır dururlar.",
+  "45": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "46": "Rabbinin huzurunda durmaktan korkan kimselere iki cennet vardır.",
+  "47": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "48": "İki cennet de çeşit çeşit ağaçlarla doludur.",
+  "49": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "50": "İkisinde de akıp giden iki kaynak vardır.",
+  "51": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "52": "İkisinde de her türlü meyveden çift çift vardır.",
+  "53": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "54": "Hepsi de örtüleri atlastan minderlere yaslanırlar. İki cennetin de meyvesinin devşirilmesi yakındır.",
+  "55": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "56": "Oralarda gözlerini yalnız eşlerine çevirmiş güzeller var ki, bunlardan önce onlara ne insan ne de cin dokunmuştur.",
+  "57": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "58": "Sanki onlar yakut ve mercandırlar.",
+  "59": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "60": "İyiliğin karşılığı iyilikten başka bir şey midir?",
+  "61": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "62": "Bu ikisinden başka iki cennet daha vardır.",
+  "63": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "64": "Bu cennetler koyu yeşildirler.",
+  "65": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "66": "İkisinde de durmadan fışkıran iki kaynak vardır.",
+  "67": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "68": "İkisinde de her türlü meyveler, hurma ve nar vardır.",
+  "69": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "70": "İçlerinde huyu güzel yüzü güzel kadınlar vardır.",
+  "71": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "72": "Otağlar içinde sahiplerine tahsis edilmiş huriler vardır.",
+  "73": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "74": "Bunlara onlardan önce ne bir insan ne bir cin dokunmuştur.",
+  "75": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "76": "Yeşil yastıklara ve harikulade güzel döşemelere yaslanırlar.",
+  "77": "O hâlde Rabbinizin hangi nimetlerini yalanlayabilirsiniz?",
+  "78": "Büyüklük ve ikram sahibi Rabbinin adı yücelerden yücedir."
+ },
+ "nakarat": [
+  13,
+  16,
+  18,
+  21,
+  23,
+  25,
+  28,
+  30,
+  32,
+  34,
+  36,
+  38,
+  40,
+  42,
+  45,
+  47,
+  49,
+  51,
+  53,
+  55,
+  57,
+  59,
+  61,
+  63,
+  65,
+  67,
+  69,
+  71,
+  73,
+  75,
+  77
+ ],
+ "sahneler": [
+  [
+   0,
+   "/home/claude/stok23/cikti/r2-dag-gundogumu/190332.mp4",
+   0,
+   1.3
+  ],
+  [
+   3,
+   "/home/claude/stok23/cikti/r2-kizil-gok/15779.mp4",
+   0,
+   2
+  ],
+  [
+   5,
+   "/home/claude/stok21/cikti/r-gunes-ay/370344.mp4",
+   8,
+   1
+  ],
+  [
+   6,
+   "/home/claude/stok21/cikti/r-agac/3258.mp4",
+   0,
+   1
+  ],
+  [
+   7,
+   "/home/claude/stok14/cikti/n-gokyuzu/9825.mp4",
+   0,
+   1
+  ],
+  [
+   8,
+   "/home/claude/stok21/cikti/r-agac/212437.mp4",
+   0,
+   1
+  ],
+  [
+   10,
+   "/home/claude/stok22/cikti/r-dunya/204738.mp4",
+   0,
+   1.6
+  ],
+  [
+   11,
+   "/home/claude/stok20/cikti/k-hurma3/136384.mp4",
+   0,
+   1
+  ],
+  [
+   12,
+   "/home/claude/stok21/cikti/r-bugday/121876.mp4",
+   0,
+   1
+  ],
+  [
+   14,
+   "/home/claude/stok21/cikti/r-kil/45455.mp4",
+   0,
+   1
+  ],
+  [
+   15,
+   "/home/claude/stok21/cikti/r-alev/12205.mp4",
+   0,
+   1
+  ],
+  [
+   17,
+   "/home/claude/stok15/cikti/n-sis-dag/30850.mp4",
+   10,
+   1
+  ],
+  [
+   19,
+   "/home/claude/stok23/cikti/r2-nehir-deniz/85209.mp4",
+   0,
+   1.6
+  ],
+  [
+   22,
+   "/home/claude/stok22/cikti/r-mercan/207042.mp4",
+   0,
+   1
+  ],
+  [
+   24,
+   "/home/claude/stok23/cikti/r2-gemi-gunbatimi/237249.mp4",
+   0,
+   1
+  ],
+  [
+   26,
+   "/home/claude/stok22/cikti/r-galaksi/204736.mp4",
+   0,
+   1.8
+  ],
+  [
+   27,
+   "/home/claude/stok16/cikti/n-samanyolu/14955.mp4",
+   0,
+   1
+  ],
+  [
+   29,
+   "/home/claude/stok22/cikti/r-galaksi/10339.mp4",
+   0,
+   1
+  ],
+  [
+   31,
+   "/home/claude/stok16/cikti/n-samanyolu/6961.mp4",
+   0,
+   1.8
+  ],
+  [
+   33,
+   "/home/claude/stok21/cikti/r-yildiz/218646.mp4",
+   0,
+   2
+  ],
+  [
+   35,
+   "/home/claude/stok19/cikti/k-lav/262905.mp4",
+   0,
+   1.2
+  ],
+  [
+   37,
+   "/home/claude/stok23/cikti/r2-kizil-gok/231493.mp4",
+   0,
+   1
+  ],
+  [
+   39,
+   "/home/claude/stok17/cikti/k-gok/124339.mp4",
+   4,
+   1
+  ],
+  [
+   41,
+   "/home/claude/stok15/cikti/n-kor/257593.mp4",
+   0,
+   1
+  ],
+  [
+   43,
+   "/home/claude/stok15/cikti/n-lav/152085.mp4",
+   0,
+   1
+  ],
+  [
+   46,
+   "/home/claude/stok23/cikti/r2-orman-havadan/335040.mp4",
+   0,
+   1
+  ],
+  [
+   48,
+   "/home/claude/stok24/cikti/r3-yesil/169991.mp4",
+   0,
+   1
+  ],
+  [
+   50,
+   "/home/claude/stok23/cikti/r2-selale/246856.mp4",
+   0,
+   1
+  ],
+  [
+   52,
+   "/home/claude/stok23/cikti/r2-meyve-bahce/27461.mp4",
+   0,
+   1
+  ],
+  [
+   54,
+   "/home/claude/stok21/cikti/r-cicek/173640.mp4",
+   0,
+   1.3
+  ],
+  [
+   56,
+   "/home/claude/stok21/cikti/r-cicek/3863.mp4",
+   0,
+   1.3
+  ],
+  [
+   58,
+   "/home/claude/stok22/cikti/r-mercan/35427.mp4",
+   0,
+   1.6
+  ],
+  [
+   60,
+   "/home/claude/stok23/cikti/r2-deniz-havadan/338904.mp4",
+   0,
+   1
+  ],
+  [
+   62,
+   "/home/claude/stok24/cikti/r3-yesil/163990.mp4",
+   0,
+   1
+  ],
+  [
+   64,
+   "/home/claude/stok16/cikti/n-yol/287510.mp4",
+   0,
+   1
+  ],
+  [
+   66,
+   "/home/claude/stok22/cikti/r-pinar/2969.mp4",
+   0,
+   1
+  ],
+  [
+   68,
+   "/home/claude/stok22/cikti/r-nar/137605.mp4",
+   0,
+   1
+  ],
+  [
+   70,
+   "/home/claude/stok23/cikti/r2-meyve-bahce/92377.mp4",
+   0,
+   1
+  ],
+  [
+   72,
+   "/home/claude/stok16/cikti/n-dere/232694.mp4",
+   0,
+   1
+  ],
+  [
+   74,
+   "/home/claude/stok24/cikti/r3-yesil/240320.mp4",
+   0,
+   1
+  ],
+  [
+   76,
+   "/home/claude/stok16/cikti/n-yol/49981.mp4",
+   0,
+   1
+  ],
+  [
+   78,
+   "/home/claude/stok23/cikti/r2-dag-gundogumu/22555.mp4",
+   0,
+   1
+  ]
+ ],
+ "parcalar": {
+  "1": [
+   [
+    "Rahmân,",
+    4.1
+   ]
+  ],
+  "2": [
+   [
+    "Kur’an’ı öğretti.",
+    5.48
+   ]
+  ],
+  "3": [
+   [
+    "İnsanı yarattı.",
+    9.88
+   ]
+  ],
+  "4": [
+   [
+    "Ona açıklamayı öğretti.",
+    13.84
+   ]
+  ],
+  "5": [
+   [
+    "Güneş ve ay",
+    17.3
+   ],
+   [
+    "bir hesaba göre hareket etmektedir.",
+    18.63
+   ]
+  ],
+  "6": [
+   [
+    "Bitkiler ve ağaçlar",
+    21.3
+   ],
+   [
+    "secde ederler.",
+    24.63
+   ]
+  ],
+  "7": [
+   [
+    "Göğü O yükseltti",
+    26.22
+   ],
+   [
+    "ve mizanı (dengeyi) O koydu.",
+    30.13
+   ]
+  ],
+  "8": [
+   [
+    "Sakın dengeyi bozmayın.",
+    33.56
+   ]
+  ],
+  "9": [
+   [
+    "Ölçüyü adaletle tutun",
+    36.52
+   ],
+   [
+    "ve eksik tartmayın.",
+    39.39
+   ]
+  ],
+  "10": [
+   [
+    "Allah, yeri canlılar için yaratmıştır.",
+    42.2
+   ]
+  ],
+  "11": [
+   [
+    "Orada meyveler",
+    46.66
+   ],
+   [
+    "ve salkımlı hurma ağaçları vardır.",
+    48.75
+   ]
+  ],
+  "12": [
+   [
+    "Yapraklı daneler",
+    52.92
+   ],
+   [
+    "ve hoş kokulu bitkiler vardır.",
+    55.19
+   ]
+  ],
+  "13": [
+   [
+    "O hâlde Rabbinizin",
+    56.86
+   ],
+   [
+    "hangi nimetlerini",
+    60.69
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    62.69
+   ]
+  ],
+  "14": [
+   [
+    "Allah insanı,",
+    64.52
+   ],
+   [
+    "pişmiş çamura benzeyen bir balçıktan yarattı.",
+    67.49
+   ]
+  ],
+  "15": [
+   [
+    "Cinleri de",
+    72.04
+   ],
+   [
+    "öz ateşten yarattı.",
+    75.11
+   ]
+  ],
+  "16": [
+   [
+    "O hâlde Rabbinizin",
+    78.78
+   ],
+   [
+    "hangi nimetlerini",
+    82.83
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    84.21
+   ]
+  ],
+  "17": [
+   [
+    "O, iki doğunun",
+    85.88
+   ],
+   [
+    "ve iki batının Rabbidir.",
+    88.21
+   ]
+  ],
+  "18": [
+   [
+    "O hâlde Rabbinizin",
+    91.32
+   ],
+   [
+    "hangi nimetlerini",
+    95.01
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    96.45
+   ]
+  ],
+  "19": [
+   [
+    "İki denizi",
+    98.2
+   ],
+   [
+    "birbirine kavuşmak üzere salıvermiştir.",
+    99.09
+   ]
+  ],
+  "20": [
+   [
+    "Aralarında bir engel vardır,",
+    101.88
+   ],
+   [
+    "birbirine geçip karışmazlar.",
+    104.25
+   ]
+  ],
+  "21": [
+   [
+    "O hâlde Rabbinizin",
+    106.26
+   ],
+   [
+    "hangi nimetlerini",
+    110.95
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    112.65
+   ]
+  ],
+  "22": [
+   [
+    "İkisinden de",
+    114.46
+   ],
+   [
+    "inci ve mercan çıkar.",
+    116.33
+   ]
+  ],
+  "23": [
+   [
+    "O hâlde Rabbinizin",
+    120.14
+   ],
+   [
+    "hangi nimetlerini",
+    123.83
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    125.67
+   ]
+  ],
+  "24": [
+   [
+    "Denizde yüce dağlar gibi",
+    127.24
+   ],
+   [
+    "yükselen gemiler de O’nundur.",
+    131.05
+   ]
+  ],
+  "25": [
+   [
+    "O hâlde Rabbinizin",
+    133.88
+   ],
+   [
+    "hangi nimetlerini",
+    138.21
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    139.83
+   ]
+  ],
+  "26": [
+   [
+    "Yeryüzünde bulunan her canlı",
+    141.62
+   ],
+   [
+    "yok olacak.",
+    143.79
+   ]
+  ],
+  "27": [
+   [
+    "Ancak azamet ve ikram sahibi",
+    152.88
+   ],
+   [
+    "Rabbinin zâtı bâkî kalacak.",
+    154.99
+   ]
+  ],
+  "28": [
+   [
+    "O hâlde Rabbinizin",
+    157.7
+   ],
+   [
+    "hangi nimetlerini",
+    161.99
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    163.55
+   ]
+  ],
+  "29": [
+   [
+    "Göklerde ve yerde bulunan",
+    165.46
+   ],
+   [
+    "herkes, O’ndan ister.",
+    168.55
+   ],
+   [
+    "O, her an yaratma halindedir.",
+    170.69
+   ]
+  ],
+  "30": [
+   [
+    "O hâlde Rabbinizin",
+    173.04
+   ],
+   [
+    "hangi nimetlerini",
+    176.23
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    178.09
+   ]
+  ],
+  "31": [
+   [
+    "Ey insan ve cin!",
+    179.7
+   ],
+   [
+    "Sizin de hesabınızı ele alacağız.",
+    181.11
+   ]
+  ],
+  "32": [
+   [
+    "O hâlde Rabbinizin",
+    184.96
+   ],
+   [
+    "hangi nimetlerini",
+    189.75
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    191.81
+   ]
+  ],
+  "33": [
+   [
+    "Ey cin ve insan toplulukları!",
+    194.14
+   ],
+   [
+    "Göklerin ve yerin çerçevesinden",
+    198.57
+   ],
+   [
+    "çıkıp gitmeye gücünüz yetiyorsa geçin.",
+    202.11
+   ],
+   [
+    "Ancak büyük bir güçle",
+    207.93
+   ],
+   [
+    "çıkıp gidebilirsiniz.",
+    210.61
+   ]
+  ],
+  "34": [
+   [
+    "O hâlde Rabbinizin",
+    212.96
+   ],
+   [
+    "hangi nimetlerini",
+    217.11
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    219.17
+   ]
+  ],
+  "35": [
+   [
+    "Üzerinize ateşten alev",
+    220.78
+   ],
+   [
+    "ve duman gönderilir de",
+    225.53
+   ],
+   [
+    "birbirinizi kurtaramaz ve yardımlaşamazsınız.",
+    226.97
+   ]
+  ],
+  "36": [
+   [
+    "O hâlde Rabbinizin",
+    230.66
+   ],
+   [
+    "hangi nimetlerini",
+    234.11
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    235.81
+   ]
+  ],
+  "37": [
+   [
+    "Gök yarılıp da",
+    237.32
+   ],
+   [
+    "kızarmış yağ renginde gül gibi olduğu zaman.",
+    242.65
+   ]
+  ],
+  "38": [
+   [
+    "O hâlde Rabbinizin",
+    247.12
+   ],
+   [
+    "hangi nimetlerini",
+    250.27
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    251.87
+   ]
+  ],
+  "39": [
+   [
+    "İşte o gün",
+    253.48
+   ],
+   [
+    "insana da cine de",
+    255.51
+   ],
+   [
+    "günahı sorulmaz.",
+    258.69
+   ]
+  ],
+  "40": [
+   [
+    "O hâlde Rabbinizin",
+    262.42
+   ],
+   [
+    "hangi nimetlerini",
+    265.75
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    268.15
+   ]
+  ],
+  "41": [
+   [
+    "Suçlular, simalarından tanınır,",
+    269.84
+   ],
+   [
+    "perçemlerinden ve ayaklarından",
+    273.87
+   ],
+   [
+    "yakalanırlar.",
+    276.79
+   ]
+  ],
+  "42": [
+   [
+    "O hâlde Rabbinizin",
+    279.04
+   ],
+   [
+    "hangi nimetlerini",
+    282.05
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    283.75
+   ]
+  ],
+  "43": [
+   [
+    "İşte bu,",
+    285.36
+   ],
+   [
+    "suçluların yalanladıkları cehennemdir.",
+    287.55
+   ],
+   [
+    "İşte bu,",
+    291.95
+   ],
+   [
+    "suçluların yalanladıkları cehennemdir.",
+    294.15
+   ]
+  ],
+  "44": [
+   [
+    "Onlar, cehennemle kaynar su arasında",
+    298.42
+   ],
+   [
+    "dolaşır dururlar.",
+    301.71
+   ]
+  ],
+  "45": [
+   [
+    "O hâlde Rabbinizin",
+    304.04
+   ],
+   [
+    "hangi nimetlerini",
+    307.41
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    309.47
+   ]
+  ],
+  "46": [
+   [
+    "Rabbinin huzurunda durmaktan korkan",
+    310.92
+   ],
+   [
+    "kimselere iki cennet vardır.",
+    314.87
+   ]
+  ],
+  "47": [
+   [
+    "O hâlde Rabbinizin",
+    323.92
+   ],
+   [
+    "hangi nimetlerini",
+    326.71
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    329.19
+   ]
+  ],
+  "48": [
+   [
+    "İki cennet de",
+    330.84
+   ],
+   [
+    "çeşit çeşit ağaçlarla doludur.",
+    332.07
+   ]
+  ],
+  "49": [
+   [
+    "O hâlde Rabbinizin",
+    335.42
+   ],
+   [
+    "hangi nimetlerini",
+    339.45
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    340.75
+   ]
+  ],
+  "50": [
+   [
+    "İkisinde de",
+    342.46
+   ],
+   [
+    "akıp giden iki kaynak vardır.",
+    343.93
+   ]
+  ],
+  "51": [
+   [
+    "O hâlde Rabbinizin",
+    347.84
+   ],
+   [
+    "hangi nimetlerini",
+    351.01
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    352.53
+   ]
+  ],
+  "52": [
+   [
+    "İkisinde de her türlü meyveden",
+    354.08
+   ],
+   [
+    "çift çift vardır.",
+    358.11
+   ]
+  ],
+  "53": [
+   [
+    "O hâlde Rabbinizin",
+    359.92
+   ],
+   [
+    "hangi nimetlerini",
+    363.63
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    365.43
+   ]
+  ],
+  "54": [
+   [
+    "Hepsi de örtüleri atlastan",
+    367.28
+   ],
+   [
+    "minderlere yaslanırlar.",
+    370.13
+   ],
+   [
+    "İki cennetin de meyvesinin",
+    374.27
+   ],
+   [
+    "devşirilmesi yakındır.",
+    376.77
+   ]
+  ],
+  "55": [
+   [
+    "O hâlde Rabbinizin",
+    378.34
+   ],
+   [
+    "hangi nimetlerini",
+    381.41
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    383.21
+   ]
+  ],
+  "56": [
+   [
+    "Oralarda gözlerini yalnız eşlerine çevirmiş güzeller var ki,",
+    384.76
+   ],
+   [
+    "bunlardan önce onlara",
+    388.13
+   ],
+   [
+    "ne insan ne de cin dokunmuştur.",
+    390.01
+   ]
+  ],
+  "57": [
+   [
+    "O hâlde Rabbinizin",
+    395.42
+   ],
+   [
+    "hangi nimetlerini",
+    399.21
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    400.97
+   ]
+  ],
+  "58": [
+   [
+    "Sanki onlar",
+    402.7
+   ],
+   [
+    "yakut ve mercandırlar.",
+    405.55
+   ]
+  ],
+  "59": [
+   [
+    "O hâlde Rabbinizin",
+    409.04
+   ],
+   [
+    "hangi nimetlerini",
+    412.63
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    414.27
+   ]
+  ],
+  "60": [
+   [
+    "İyiliğin karşılığı",
+    415.9
+   ],
+   [
+    "iyilikten başka bir şey midir?",
+    419.79
+   ],
+   [
+    "İyiliğin karşılığı",
+    423.85
+   ],
+   [
+    "iyilikten başka bir şey midir?",
+    427.75
+   ]
+  ],
+  "61": [
+   [
+    "O hâlde Rabbinizin",
+    430.66
+   ],
+   [
+    "hangi nimetlerini",
+    434.07
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    435.93
+   ]
+  ],
+  "62": [
+   [
+    "Bu ikisinden başka",
+    437.54
+   ],
+   [
+    "iki cennet daha vardır.",
+    440.23
+   ]
+  ],
+  "63": [
+   [
+    "O hâlde Rabbinizin",
+    442.7
+   ],
+   [
+    "hangi nimetlerini",
+    446.45
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    447.89
+   ]
+  ],
+  "64": [
+   [
+    "Bu cennetler koyu yeşildirler.",
+    452.48
+   ]
+  ],
+  "65": [
+   [
+    "O hâlde Rabbinizin",
+    453.88
+   ],
+   [
+    "hangi nimetlerini",
+    456.93
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    458.59
+   ]
+  ],
+  "66": [
+   [
+    "İkisinde de durmadan fışkıran",
+    460.02
+   ],
+   [
+    "iki kaynak vardır.",
+    462.63
+   ]
+  ],
+  "67": [
+   [
+    "O hâlde Rabbinizin",
+    465.44
+   ],
+   [
+    "hangi nimetlerini",
+    469.39
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    471.23
+   ]
+  ],
+  "68": [
+   [
+    "İkisinde de her türlü meyveler,",
+    473.66
+   ],
+   [
+    "hurma ve nar vardır.",
+    476.23
+   ]
+  ],
+  "69": [
+   [
+    "O hâlde Rabbinizin",
+    480.28
+   ],
+   [
+    "hangi nimetlerini",
+    483.93
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    485.43
+   ]
+  ],
+  "70": [
+   [
+    "İçlerinde huyu güzel",
+    487.02
+   ],
+   [
+    "yüzü güzel kadınlar vardır.",
+    489.99
+   ]
+  ],
+  "71": [
+   [
+    "O hâlde Rabbinizin",
+    494.46
+   ],
+   [
+    "hangi nimetlerini",
+    497.33
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    499.13
+   ]
+  ],
+  "72": [
+   [
+    "Otağlar içinde",
+    501.88
+   ],
+   [
+    "sahiplerine tahsis edilmiş huriler vardır.",
+    505.47
+   ]
+  ],
+  "73": [
+   [
+    "O hâlde Rabbinizin",
+    507.86
+   ],
+   [
+    "hangi nimetlerini",
+    512.27
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    514.11
+   ]
+  ],
+  "74": [
+   [
+    "Bunlara onlardan önce",
+    515.0
+   ],
+   [
+    "ne bir insan ne bir cin dokunmuştur.",
+    517.89
+   ]
+  ],
+  "75": [
+   [
+    "O hâlde Rabbinizin",
+    523.6
+   ],
+   [
+    "hangi nimetlerini",
+    527.21
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    529.23
+   ]
+  ],
+  "76": [
+   [
+    "Yeşil yastıklara",
+    532.06
+   ],
+   [
+    "ve harikulade güzel döşemelere yaslanırlar.",
+    536.05
+   ]
+  ],
+  "77": [
+   [
+    "O hâlde Rabbinizin",
+    539.16
+   ],
+   [
+    "hangi nimetlerini",
+    544.13
+   ],
+   [
+    "yalanlayabilirsiniz?",
+    545.77
+   ]
+  ],
+  "78": [
+   [
+    "Büyüklük ve ikram sahibi Rabbinin adı",
+    547.52
+   ],
+   [
+    "yücelerden yücedir.",
+    550.45
+   ]
+  ]
+ },
+ "yanki": 0
+}
