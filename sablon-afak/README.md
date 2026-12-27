@@ -81,10 +81,26 @@ Yollar ortam değişkenleriyle ayarlanır:
 
 ## Kurallar
 
+- **Ses:** aşağıdaki "Ses standardı" bölümüne bak (-20 LUFS, tepe -3 dB).
+
 - **Meal:** Âyet okunurken bir kerede belirir, âyet bitmeden kaybolur ve ekranın alt kısmında durur. Âyet numarası gösterilmez.
 - **Kırmızı kelimeler:** "Allah", "Rab", "Rahmân" ve "Rahîm" ile başlayan kelimeler saf kırmızıdır (0.93, 0.07, 0.07).
 - **Tasvir:** Peygamber tasviri yoktur; yıldız ya da sembol gibi yanlış anlaşılabilecek desenler kullanılmaz.
 - **Veda müziği:** Kapanıştaki veda müziği ElevenLabs ile eklenecek. `birlestir` komutunun `muzik` parametresi bunun için hazır.
+
+## Ses standardı (27 Aralık 2026'dan itibaren, Mecit seçti: "3 olsun")
+
+Kanalın **bütün** videoları için geçerlidir (Âfâkta Âyetler, sûre videoları, Shorts, dersler):
+
+| | Değer |
+|---|---|
+| Kâri / konuşma sesi | **-20 LUFS** (± 1) |
+| En yüksek anlık ses | **-3 dB'yi geçmez** |
+| Efektler (açılış, whoosh, vuruş, tık, müzik) | okuyuşun en az 6 dB altında (≈ -26 LUFS), okuyuşun üstüne çıkmaz |
+
+- Kod: `kod/ses_standart.py` (`normalize`, `efekt_kazanc`, `kontrol`). `sure.py ses`, `rahman.py ses`, `marka.py birlestir` ve `kisa.py` bunu kullanır; `birlestir` sonunda ölçer, standart dışındaysa hata verir.
+- Gönderilmeden önce her video ölçülür: `python3 ses_standart.py kontrol video.mp4 [bas son]`. Sonuç Mecit'e rakamla yazılır; standart dışındaki video gönderilmez.
+- Eski -14 / -15 LUFS ayarları kullanılmaz (çok yüksek geliyordu, özellikle telefonda ve WhatsApp'ta).
 
 ## Yeni sûreler için: `kod/sure.py`
 

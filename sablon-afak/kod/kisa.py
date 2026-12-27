@@ -129,7 +129,7 @@ def kare(t):
     return im
 def ses():
     n = int(TOPLAM * SR); y = np.zeros((n, 2), np.float32)
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', D + '/ses.wav', '-af', 'volume=0.6dB', '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', D + '/ses.wav', '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
     q = np.frombuffer(raw, np.float32).reshape(-1, 2)
     wh = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.dirname(os.path.abspath(__file__)) + '/../sesler/whoosh.mp3', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32); wh = wh / abs(wh).max()
     for z, a, b in SES:
@@ -141,8 +141,8 @@ def ses():
             v = np.sin(2 * np.pi * np.cumsum(70 * np.exp(-x * 3) + 38) / SR) * np.exp(-x * 2) * .42
             for fr, gg in ((110, .05), (164.81, .04), (220, .03)): v = v + gg * np.sin(2 * np.pi * fr * x) * np.minimum(1, x / .5)
             for fr, gg in ((587.33, .07), (880, .04)): v = v + gg * np.sin(2 * np.pi * fr * x) * np.exp(-x * 1.6)
-            k = min(m, len(wh)); v[:k] += .13 * wh[:k]; y[i:i + m] += (v * zarf)[:, None].astype(np.float32)
-    y = np.clip(y, -.89, .89); open(D + '/kisa.f32', 'wb').write(y.tobytes())
+            k = min(m, len(wh)); v[:k] += .13 * wh[:k]; y[i:i + m] += (0.5 * v * zarf)[:, None].astype(np.float32)   # kart sesi okuyuşun altında (ses standardı)
+    y = np.clip(y, -.7, .7); open(D + '/kisa.f32', 'wb').write(y.tobytes())   # tepe ≤ -3 dB
 def video(cik):
     ses(); p = subprocess.Popen(['ffmpeg', '-y', '-v', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', D + '/kisa.f32',
         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', cik], stdin=subprocess.PIPE)

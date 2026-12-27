@@ -160,12 +160,13 @@ def birlestir(ana_v, ana_s, kesim, cikti, muzik=None):
     def st(f):
         raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
         return np.frombuffer(raw, np.float32).reshape(-1, 2).copy()
-    koy(0, st(D + '/acilis.wav'))
+    import ses_standart                         # efektler okuyuşun en az 6 dB altında (≈ -26 LUFS)
+    koy(0, st(D + '/acilis.wav') * ses_standart.efekt_kazanc(D + '/acilis.wav'))
     a = st(ana_s)[:int(kesim * SR)]; r = int(0.7 * SR); a[-r:] *= np.linspace(1, 0, r)[:, None]
     koy(t2, a)
     if abone:                                   # el basınca tık sesi (âyet arasındaki sessiz boşluğa denk gelir)
         for ts in abone: koy(t2 + ts + _ab.TIK - 0.02, _ab.tik_sesi(SR))
-    koy(t3, st(muzik or (D + '/kapanis.wav')))
+    kf = muzik or (D + '/kapanis.wav'); koy(t3, st(kf) * ses_standart.efekt_kazanc(kf))
     y = y[:int(top * SR)]
     yaz_ses(y, D + '/son_ses.wav')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', D + '/acilis.mp4', '-i', ana_v, '-i', D + '/kapanis.mp4', '-i', D + '/son_ses.wav', *ek_g,
@@ -173,6 +174,7 @@ def birlestir(ana_v, ana_s, kesim, cikti, muzik=None):
                     '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', cikti + '.tmp.mp4'], check=True)
     os.replace(cikti + '.tmp.mp4', cikti)
     print('ana videodaki 0. sn, son videoda', t2, 'sn; toplam', top)
+    ses_standart.kontrol(cikti, t2 + 0.5, t3)   # okuyuş bölümü -20 ± 1 LUFS, tepe ≤ -3 dB değilse hata
 
 # ======================================================================= v2: daha sinematik açılış/kapanış
 import numpy as _np

@@ -44,7 +44,8 @@ def sure(f): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-s
 def ses():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', D + '/salimi.mp3', '-af',
                     f'atrim=0:{SES_SON},asetpts=PTS-STARTPTS,afade=t=out:st={SES_SON - 1.6}:d=1.6,adelay={int(OFF * 1000)}|{int(OFF * 1000)},'
-                    f'loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000,apad', '-t', f'{TOPLAM:.3f}', '-ac', '2', '-ar', '48000', D + '/ses.wav'], check=True)
+                    f'aresample=48000,apad', '-t', f'{TOPLAM:.3f}', '-ac', '2', '-ar', '48000', D + '/ses_ham.wav'], check=True)
+    import ses_standart; print('ses', ses_standart.normalize(D + '/ses_ham.wav', D + '/ses.wav'))   # kanal standardı: -20 LUFS, tepe -3 dB
 
 def yanki():
     """AYAR['yanki'] (0-1): okuyuşa hafif cami yankısı; kelimeler net kalsın diye asıl ses öne alınır"""
@@ -59,7 +60,7 @@ def yanki():
     ir /= np.sqrt((ir ** 2).sum(0)); w = np.stack([fftconvolve(y[:, i], ir[:, i])[:len(y)] for i in (0, 1)], 1)
     o = y + k * w; o *= 10 ** (-0.6 / 20) * min(1, 0.84 / abs(o).max()) if abs(o).max() > 0.84 else 1
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f64le', '-ar', '48000', '-ac', '2', '-i', '-', '-c:a', 'pcm_s16le', D + '/ses_y.wav'], input=o.tobytes(), check=True)
-    os.replace(D + '/ses_y.wav', D + '/ses.wav')
+    import ses_standart; print('yankılı ses', ses_standart.normalize(D + '/ses_y.wav', D + '/ses.wav'))   # yankı sesi yükseltir, yeniden -20 LUFS
 
 def arka_parca(i):
     a, b, klip, kb, yav = SAHNE[i]

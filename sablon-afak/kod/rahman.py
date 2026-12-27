@@ -66,7 +66,8 @@ def sure(f): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-s
 def ses():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', D + '/salimi.mp3', '-af',
                     f'atrim=0:{SES_SON},asetpts=PTS-STARTPTS,afade=t=out:st={SES_SON - 1.6}:d=1.6,adelay={int(OFF * 1000)}|{int(OFF * 1000)},'
-                    f'loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000,apad', '-t', f'{TOPLAM:.3f}', '-ac', '2', '-ar', '48000', D + '/ses.wav'], check=True)
+                    f'aresample=48000,apad', '-t', f'{TOPLAM:.3f}', '-ac', '2', '-ar', '48000', D + '/ses_ham.wav'], check=True)
+    import ses_standart; print('ses', ses_standart.normalize(D + '/ses_ham.wav', D + '/ses.wav'))   # kanal standardı: -20 LUFS, tepe -3 dB
 
 def arka_parca(i):
     a, b, klip, kb, yav = SAHNE[i]
