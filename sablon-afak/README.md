@@ -85,3 +85,13 @@ Yollar ortam değişkenleriyle ayarlanır:
 - **Kırmızı kelimeler:** "Allah", "Rab", "Rahmân" ve "Rahîm" ile başlayan kelimeler saf kırmızıdır (0.93, 0.07, 0.07).
 - **Tasvir:** Peygamber tasviri yoktur; yıldız ya da sembol gibi yanlış anlaşılabilecek desenler kullanılmaz.
 - **Veda müziği:** Kapanıştaki veda müziği ElevenLabs ile eklenecek. `birlestir` komutunun `muzik` parametresi bunun için hazır.
+
+## Yeni sûreler için: `kod/sure.py`
+
+`rahman.py` yalnızca Rahmân içindir. Yeni sûrelerde kod değişmez, her şey `AFAK_DIR/ayar.json` dosyasından okunur (örnek: `ornek-veri/ayar_nebe.json`, onu üreten betik: `ornek-veri/ayar_yap_nebe.py`).
+
+- **Kayıt (Mansûr es-Sâlimî):** `https://cdn.mp3quran.net/audio/mansour-salimi/r1/078.mp3` (izin listesinde `*.mp3quran.net` olmalı).
+- **Âyet zamanları:** `https://www.mp3quran.net/api/v3/ayat_timing/?surah=78&read=245`. Başlangıçlar kayıttaki en sessiz ana kaydırılır, whisper ile doğrulanır.
+- **Komutlar:** `sure.py ses`, `sure.py arka`, `sure.py kare ...`, `sure.py video bas son cikti.mp4`; sonra `marka.py birlestir`.
+- **Kapak:** `python3 kapak.py klip.mp4 6 "Nebe Sûresi" "Mansûr es-Sâlimî" kapak.jpg` (kapaklar `afak/` klasöründe).
+- Stok kliplerde insan, tren, yemlik gibi görüntüler elenir; klipler kullanılmadan önce önizleme tablosunda kontrol edilir.
