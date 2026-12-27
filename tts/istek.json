@@ -1,10 +1,12 @@
 {
- "no": 12,
- "not": "Mahreç Dersleri 5 – harekeli okuma (Elif-Ba usulü) + kapanış",
- "deneme": 5,
- "bekle": 25,
+ "no": 13,
+ "not": "Miraç Short – eksik 5 satır (05,06,08,09,10 sırasıyla 01-05 olarak çıkar)",
+ "deneme": 3,
+ "bekle": 8,
  "modeller": [
-  "gemini-3.8-flash-tts"
+  "gemini-3.8-flash-tts",
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts"
  ],
  "stil_yeri": "yok",
  "sesler": {
@@ -16,23 +18,23 @@
  "satirlar": [
   {
    "kim": "tr",
-   "metin": "Fe üstün fe. Fe esre fi. Fe ötre fu. Elif üstün, fe cezm: ef."
+   "metin": "Önce elli vakit namaz farz kılındı, sonra beşe indirildi."
   },
   {
    "kim": "tr",
-   "metin": "Be üstün be. Be esre bi. Be ötre bu. Elif üstün, be cezm: eb."
+   "metin": "Ve Rabbimiz buyurdu: Onlar beştir, ama elli sayılır."
   },
   {
    "kim": "tr",
-   "metin": "Mim üstün me. Mim esre mi. Mim ötre mu. Elif üstün, mim cezm: em."
+   "metin": "Bu hediyeyi her gün beş kez açabiliyorsun… Peki sen açıyor musun?"
   },
   {
    "kim": "tr",
-   "metin": "Vav üstün ve. Vav esre vi. Vav ötre vu. Elif üstün, vav cezm: ev."
+   "metin": "Bu Miraç Kandili'nde hangi namazı hiç kaçırmamaya söz veriyorsun? Yoruma yaz."
   },
   {
    "kim": "tr",
-   "metin": "Sıradaki ders: med harfleri ve genizden gelen ses."
+   "metin": "Bu videoyu bir kardeşine gönder. Hayra yol gösteren, onu yapan kadar sevap alır."
   }
  ]
 }
