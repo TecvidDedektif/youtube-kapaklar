@@ -1,11 +1,8 @@
-{"no": 16, "istekler": [
- {"ad": "n-dere", "sorgu": "clear stream water forest", "adet": 2},
- {"ad": "n-gol", "sorgu": "calm lake reflection mountains", "adet": 2},
- {"ad": "n-selale", "sorgu": "waterfall aerial tropical", "adet": 2},
- {"ad": "n-dunya", "sorgu": "earth rotating space", "adet": 2},
- {"ad": "n-samanyolu", "sorgu": "milky way night sky timelapse", "adet": 2},
- {"ad": "n-yol", "sorgu": "forest path sunlight", "adet": 2},
- {"ad": "n-toprak", "sorgu": "dry cracked soil", "adet": 2},
- {"ad": "n-kugu", "sorgu": "swans lake", "adet": 2},
- {"ad": "n-filiz2", "sorgu": "plant sprout growing soil", "adet": 2}
+{"no": 17, "istekler": [
+ {"ad": "k-yildiz", "sorgu": "stars night sky desert", "adet": 3},
+ {"ad": "k-gok", "sorgu": "dramatic sky clouds sunset timelapse", "adet": 3},
+ {"ad": "k-dag", "sorgu": "mountains aerial drone clouds", "adet": 3},
+ {"ad": "k-cayir", "sorgu": "wildflowers meadow mountains", "adet": 3},
+ {"ad": "k-yagmur", "sorgu": "rain drops puddle nature", "adet": 3},
+ {"ad": "k-ekin", "sorgu": "wheat harvest golden field", "adet": 3}
 ]}
