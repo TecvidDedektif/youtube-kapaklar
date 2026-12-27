@@ -1,55 +1,45 @@
 {
- "no": 25,
+ "no": 26,
  "istekler": [
   {
-   "ad": "t-incir",
-   "sorgu": "fig fruit",
+   "ad": "t2-solma",
+   "sorgu": "dead rose",
    "adet": 2
   },
   {
-   "ad": "t-incir-makro",
-   "sorgu": "figs macro",
+   "ad": "t2-yaprak",
+   "sorgu": "falling autumn leaves",
    "adet": 2
   },
   {
-   "ad": "t-zeytin",
-   "sorgu": "olive tree branch",
+   "ad": "t2-kuru",
+   "sorgu": "drought cracked earth",
    "adet": 2
   },
   {
-   "ad": "t-zeytin-makro",
-   "sorgu": "olives macro",
-   "adet": 1
-  },
-  {
-   "ad": "t-dag",
-   "sorgu": "rocky mountain sunrise desert",
+   "ad": "t2-cig",
+   "sorgu": "dew drops leaf macro",
    "adet": 2
   },
   {
-   "ad": "t-mekke",
-   "sorgu": "mecca",
+   "ad": "t2-isik",
+   "sorgu": "sun rays clouds timelapse",
    "adet": 2
   },
   {
-   "ad": "t-damla",
-   "sorgu": "water drop macro slow motion",
+   "ad": "t2-galaksi",
+   "sorgu": "milky way timelapse",
    "adet": 2
   },
   {
-   "ad": "t-filiz",
-   "sorgu": "seed germination timelapse",
+   "ad": "t2-sinai",
+   "sorgu": "sinai mountains",
    "adet": 2
   },
   {
-   "ad": "t-cicek",
-   "sorgu": "flower blooming timelapse",
+   "ad": "t2-kum",
+   "sorgu": "desert dunes sunrise",
    "adet": 2
-  },
-  {
-   "ad": "t-solma",
-   "sorgu": "wilting flower timelapse",
-   "adet": 1
   }
  ]
 }
