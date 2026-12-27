@@ -1,1 +1,55 @@
-{"no": 24, "istekler": [{"ad": "r3-deniz", "sorgu": "river meets ocean aerial", "adet": 3}, {"ad": "r3-inci", "sorgu": "coral fish underwater", "adet": 2}, {"ad": "r3-gemi", "sorgu": "cargo ship ocean waves", "adet": 2}, {"ad": "r3-pinar", "sorgu": "spring water flowing rocks", "adet": 3}, {"ad": "r3-meyve", "sorgu": "fruit tree branches", "adet": 3}, {"ad": "r3-yesil", "sorgu": "green leaves sunlight", "adet": 3}, {"ad": "r3-duman", "sorgu": "smoke dark background", "adet": 2}]}
+{
+ "no": 25,
+ "istekler": [
+  {
+   "ad": "t-incir",
+   "sorgu": "fig fruit",
+   "adet": 2
+  },
+  {
+   "ad": "t-incir-makro",
+   "sorgu": "figs macro",
+   "adet": 2
+  },
+  {
+   "ad": "t-zeytin",
+   "sorgu": "olive tree branch",
+   "adet": 2
+  },
+  {
+   "ad": "t-zeytin-makro",
+   "sorgu": "olives macro",
+   "adet": 1
+  },
+  {
+   "ad": "t-dag",
+   "sorgu": "rocky mountain sunrise desert",
+   "adet": 2
+  },
+  {
+   "ad": "t-mekke",
+   "sorgu": "mecca",
+   "adet": 2
+  },
+  {
+   "ad": "t-damla",
+   "sorgu": "water drop macro slow motion",
+   "adet": 2
+  },
+  {
+   "ad": "t-filiz",
+   "sorgu": "seed germination timelapse",
+   "adet": 2
+  },
+  {
+   "ad": "t-cicek",
+   "sorgu": "flower blooming timelapse",
+   "adet": 2
+  },
+  {
+   "ad": "t-solma",
+   "sorgu": "wilting flower timelapse",
+   "adet": 1
+  }
+ ]
+}
