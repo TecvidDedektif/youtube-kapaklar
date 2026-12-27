@@ -95,3 +95,9 @@ Yollar ortam değişkenleriyle ayarlanır:
 - **Komutlar:** `sure.py ses`, `sure.py arka`, `sure.py kare ...`, `sure.py video bas son cikti.mp4`; sonra `marka.py birlestir`.
 - **Kapak:** `python3 kapak.py klip.mp4 6 "Nebe Sûresi" "Mansûr es-Sâlimî" kapak.jpg` (kapaklar `afak/` klasöründe).
 - Stok kliplerde insan, tren, yemlik gibi görüntüler elenir; klipler kullanılmadan önce önizleme tablosunda kontrol edilir.
+
+## Tanıtım short'u: `kod/kisa.py`
+
+Her uzun video için 1080x1920, 60 saniyenin altında tanıtım. Ayarlar `AFAK_DIR/kisa.json` (üreten örnek: `ornek-veri/kisa_ayar_nebe.py`): kanca âyeti, geçiş kartı, güçlü bir bölüm, "Tamamı aşağıdaki videoda" kartı ve 0,5 sn kapak karesi. Vuruş ve whoosh sesi yalnızca kartlarda çalar, okuyuşun üstüne gelmez.
+
+Stok kliplerde etiketlere de bakılır: "ancient ruins desert" araması Masada, Qumran, Arad (İsrail) getirdi, bunlar kullanılmaz. Kalıntı için Türkiye'deki antik şehirler ve Petra kullanıldı.

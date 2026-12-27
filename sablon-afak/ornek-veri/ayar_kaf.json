@@ -1,0 +1,400 @@
+{
+ "sure_ad": "Kâf Sûresi",
+ "kari": "Mansûr es-Sâlimî",
+ "ses_son": 486.3,
+ "okuma_son": 484.3,
+ "ayet_bas": [
+  5.05,
+  13.31,
+  30.27,
+  39.35,
+  49.64,
+  61.81,
+  78.19,
+  94.19,
+  101.12,
+  120.74,
+  127.59,
+  140.2,
+  147.76,
+  153.31,
+  163.29,
+  175.35,
+  188.88,
+  196.7,
+  205.15,
+  218.34,
+  223.49,
+  234.33,
+  250.66,
+  256.78,
+  263.89,
+  270.7,
+  279.52,
+  292.32,
+  301.3,
+  311.14,
+  320.59,
+  329.65,
+  336.85,
+  345.73,
+  355.73,
+  365.72,
+  380.99,
+  392.82,
+  404.58,
+  419.32,
+  425.47,
+  434.56,
+  443.08,
+  450.21,
+  459.86
+ ],
+ "besmele": [
+  1.0,
+  4.4
+ ],
+ "meal": {
+  "1": "Kâf. Şerefli Kur’an’a andolsun.",
+  "2": "Aralarından bir uyarıcının gelmesine şaştılar da, kâfirler şöyle dediler: “Bu şaşılacak bir şeydir.”",
+  "3": "Biz öldüğümüz ve toprak olduğumuz zaman mı (dirileceğiz)? Bu, akla uzak bir dönüştür.",
+  "4": "Biz, toprağın onlardan neleri eksilttiğini kesinlikle bilmekteyiz. Yanımızda o bilgileri koruyan bir kitap vardır.",
+  "5": "Bilakis onlar, hak kendilerine gelince yalanladılar. Şimdi onlar şaşırmış bir haldedirler.",
+  "6": "Üstlerindeki göğe bakmazlar mı ki, onu nasıl bina etmiş ve nasıl donatmışız! Onda hiçbir çatlak da yok.",
+  "7": "Yeryüzünü de döşedik ve ona sabit dağlar koyduk. Orada gönül açan her türden (bitkiler) yetiştirdik.",
+  "8": "Allah’a yönelen her kula gönül gözünü açmak ve ibret vermek için (bütün bunları yaptık).",
+  "9": "Gökten bereketli bir su indirdik, onunla bahçeler ve biçilecek daneler bitirdik.",
+  "10": "Birbirine girmiş, küme küme tomurcukları olan uzun boylu hurma ağaçları yetiştirdik,",
+  "11": "kullara rızık olması için. Ve o su ile ölü toprağa can verdik. İşte hayata yeniden çıkış da böyledir.",
+  "12": "Onlardan önce Nuh kavmi, Res halkı ve Semud da yalanlamıştı.",
+  "13": "Ad ve Firavun ile Lut’un kardeşleri de (yalanladılar).",
+  "14": "Eyke halkı ve Tübba’ kavmi de. Bütün bunlar peygamberleri yalanladılar da tehdidim gerçekleşti.",
+  "15": "İlk yaratmada acizlik mi gösterdik? Hayır, onlar yeni bir yaratma hususunda şüphe içindedirler.",
+  "16": "Andolsun, insanı biz yarattık ve nefsinin kendisine fısıldadıklarını biliriz ve biz ona şah damarından daha yakınız.",
+  "17": "İki melek (insanın) sağında ve solunda oturarak yaptıklarını yazmaktadırlar.",
+  "18": "İnsan hiçbir söz söylemez ki, yanında gözetleyen yazmaya hazır bir melek bulunmasın.",
+  "19": "Ölüm sarhoşluğu gerçekten gelir de: İşte (ey insan) bu, senin öteden beri kaçtığın şeydir, denir.",
+  "20": "Sur’a üfürülür; işte bu, geleceği vadedilen gündür.",
+  "21": "Herkes, yanında bir sürücü ve bir de şahitle beraber gelir.",
+  "22": "Andolsun sen bundan gaflette idin; derhal biz senin perdeni kaldırdık. Bugün artık gözün keskindir (denir).",
+  "23": "Yanındaki arkadaşı: “İşte yanımdaki hazır” dedi.",
+  "24": "(İki meleğe şu emir verilir:) “Haydi ikiniz her inatçı kâfiri cehenneme atın,",
+  "25": "hayra bütün gücüyle engel olanı, azgın şüpheciyi!",
+  "26": "O ki Allah ile beraber başka ilah edindi, bundan dolayı onu şiddetli azaba birlikte atın!”",
+  "27": "Müşrikin arkadaşı (şeytan) der ki: Rabbimiz! Ben onu azdırmadım. Fakat kendisi derin bir sapıklık içindeydi.",
+  "28": "O esnada (Allah) buyurur: Huzurumda çekişmeyin! Ben size daha önce uyarı göndermiştim.",
+  "29": "Benim huzurumda söz değiştirilmez ve ben kullara asla zulmedici değilim.",
+  "30": "O gün cehenneme “Doldun mu?” deriz. O da “Daha var mı?” der.",
+  "31": "Cennet de takva sahiplerine yaklaştırılır; (onlardan) uzakta olmayacaktır.",
+  "32": "İşte size vadedilen cennet! Ki o, daima Allah’a yönelen, (O’nun buyruklarını) koruyan.",
+  "33": "Görmeden Rahmân’a saygı gösteren ve (Allah’a) dönük bir kalp getiren herkesin (mükafatı budur).",
+  "34": "Oraya selametle girin. İşte bu, ebedi yaşamanın başladığı gündür.",
+  "35": "Orada kendileri için diledikleri her şey vardır. Katımızda dahası da vardır.",
+  "36": "Biz, onlardan önce kendilerinden daha güçlü olan, diyar diyar dolaşan nice nesilleri helak etmişizdir. Kurtuluş var mı?",
+  "37": "Şüphesiz ki bunda aklı olan veya hazır bulunup kulak veren kimseler için bir öğüt vardır.",
+  "38": "Andolsun biz, gökleri, yeri ve ikisi arasında bulunanları altı günde yarattık. Bize hiçbir yorgunluk çökmedi.",
+  "39": "(Resulüm!) Onların dediklerine sabret. Güneşin doğuşundan önce de, batışından önce de Rabbini hamd ile tesbih et.",
+  "40": "Gecenin bir bölümünde ve secdelerin ardından da O’nu tesbih et.",
+  "41": "Seslenenin yakın bir yerden sesleneceği güne kulak ver.",
+  "42": "O gün insanlar bu sesi gerçekten işiteceklerdir. İşte bu, çıkış günüdür.",
+  "43": "Şüphesiz biz diriltir ve öldürürüz. Dönüş de ancak bizedir.",
+  "44": "O gün yer yarılır, onların üzerinden süratle yarılıp açılır. Bu, bize göre kolay olan bir haşirdir.",
+  "45": "Biz onların dediklerini çok iyi biliriz. Sen onların üzerinde bir zorlayıcı değilsin. Tehdidimden korkanlara Kur’an’la öğüt ver."
+ },
+ "sahneler": [
+  [
+   0,
+   "/home/claude/stok17/cikti/k-yildiz/234080.mp4",
+   0,
+   1.1
+  ],
+  [
+   2,
+   "/home/claude/stok17/cikti/k-gok/219864.mp4",
+   0,
+   1
+  ],
+  [
+   3,
+   "/home/claude/stok20/cikti/k-kum/69307.mp4",
+   2,
+   1
+  ],
+  [
+   4,
+   "/home/claude/stok15/cikti/n-col/128663.mp4",
+   0,
+   1.5
+  ],
+  [
+   5,
+   "/home/claude/stok18/cikti/k-firtina/107336.mp4",
+   0,
+   1
+  ],
+  [
+   6,
+   "/home/claude/stok17/cikti/k-dag/190332.mp4",
+   0,
+   1
+  ],
+  [
+   "T70",
+   "/home/claude/stok17/cikti/k-yildiz/137232.mp4",
+   3,
+   1
+  ],
+  [
+   7,
+   "/home/claude/stok14/cikti/n-daglar/230882.mp4",
+   3,
+   1
+  ],
+  [
+   "T86.5",
+   "/home/claude/stok17/cikti/k-cayir/44023.mp4",
+   0,
+   1
+  ],
+  [
+   8,
+   "/home/claude/stok20/cikti/k-gol/201424.mp4",
+   2,
+   1
+  ],
+  [
+   9,
+   "/home/claude/stok17/cikti/k-yagmur/119064.mp4",
+   0,
+   1
+  ],
+  [
+   "T110",
+   "/home/claude/stok17/cikti/k-ekin/121876.mp4",
+   0,
+   1
+  ],
+  [
+   10,
+   "/home/claude/stok20/cikti/k-hurma3/136384.mp4",
+   0,
+   1
+  ],
+  [
+   11,
+   "/home/claude/stok16/cikti/n-filiz2/260395.mp4",
+   3,
+   0.34
+  ],
+  [
+   12,
+   "/home/claude/stok20/cikti/k-petra/137573.mp4",
+   0,
+   1.1
+  ],
+  [
+   13,
+   "/home/claude/stok20/cikti/k-antik/172465.mp4",
+   4,
+   1
+  ],
+  [
+   14,
+   "/home/claude/stok20/cikti/k-antik/172472.mp4",
+   0,
+   1.1
+  ],
+  [
+   15,
+   "/home/claude/stok16/cikti/n-dunya/55990.mp4",
+   22,
+   1
+  ],
+  [
+   16,
+   "/home/claude/stok20/cikti/k-gol/203872.mp4",
+   0,
+   1
+  ],
+  [
+   17,
+   "/home/claude/stok15/cikti/n-isinlar/4753.mp4",
+   12,
+   1
+  ],
+  [
+   18,
+   "/home/claude/stok20/cikti/k-ay/227185.mp4",
+   0,
+   1
+  ],
+  [
+   19,
+   "/home/claude/stok18/cikti/k-yaprak/136193.mp4",
+   0,
+   1
+  ],
+  [
+   20,
+   "/home/claude/stok15/cikti/n-simsek/226276.mp4",
+   14,
+   1
+  ],
+  [
+   21,
+   "/home/claude/stok18/cikti/k-firtina/199856.mp4",
+   0,
+   1
+  ],
+  [
+   22,
+   "/home/claude/stok15/cikti/n-sis-dag/93914.mp4",
+   0,
+   1
+  ],
+  [
+   23,
+   "/home/claude/stok17/cikti/k-gok/142695.mp4",
+   20,
+   1
+  ],
+  [
+   24,
+   "/home/claude/stok19/cikti/k-ates/127967.mp4",
+   0,
+   1
+  ],
+  [
+   26,
+   "/home/claude/stok15/cikti/n-lav/152174.mp4",
+   6,
+   1
+  ],
+  [
+   27,
+   "/home/claude/stok15/cikti/n-lav/152085.mp4",
+   0,
+   1
+  ],
+  [
+   28,
+   "/home/claude/stok18/cikti/k-firtina/107336.mp4",
+   22,
+   1
+  ],
+  [
+   29,
+   "/home/claude/stok15/cikti/n-simsek/16160.mp4",
+   18,
+   1
+  ],
+  [
+   30,
+   "/home/claude/stok15/cikti/n-lav/262905.mp4",
+   0,
+   1.1
+  ],
+  [
+   31,
+   "/home/claude/stok16/cikti/n-selale/83375.mp4",
+   0,
+   1
+  ],
+  [
+   32,
+   "/home/claude/stok18/cikti/k-kanyon/143027.mp4",
+   0,
+   1
+  ],
+  [
+   33,
+   "/home/claude/stok19/cikti/k-cicek/33687.mp4",
+   0,
+   1
+  ],
+  [
+   34,
+   "/home/claude/stok16/cikti/n-selale/175000.mp4",
+   0,
+   1
+  ],
+  [
+   35,
+   "/home/claude/stok16/cikti/n-dere/232694.mp4",
+   6,
+   1
+  ],
+  [
+   36,
+   "/home/claude/stok20/cikti/k-antik/172471.mp4",
+   0,
+   1.25
+  ],
+  [
+   37,
+   "/home/claude/stok17/cikti/k-ekin/245681.mp4",
+   0,
+   1
+  ],
+  [
+   38,
+   "/home/claude/stok16/cikti/n-dunya/24072.mp4",
+   0,
+   1.4
+  ],
+  [
+   39,
+   "/home/claude/stok15/cikti/n-sis-dag/30850.mp4",
+   10,
+   1
+  ],
+  [
+   "T412",
+   "/home/claude/stok17/cikti/k-gok/124339.mp4",
+   8,
+   1
+  ],
+  [
+   40,
+   "/home/claude/stok20/cikti/k-ay/218016.mp4",
+   0,
+   1.05
+  ],
+  [
+   41,
+   "/home/claude/stok18/cikti/k-kanyon/81520.mp4",
+   0,
+   1
+  ],
+  [
+   42,
+   "/home/claude/stok15/cikti/n-simsek/226276.mp4",
+   22,
+   1
+  ],
+  [
+   43,
+   "/home/claude/stok14/cikti/n-filiz/343300.mp4",
+   2,
+   0.33
+  ],
+  [
+   44,
+   "/home/claude/stok16/cikti/n-toprak/89769.mp4",
+   0,
+   1
+  ],
+  [
+   45,
+   "/home/claude/stok17/cikti/k-dag/386675.mp4",
+   0,
+   1
+  ],
+  [
+   "T475",
+   "/home/claude/stok17/cikti/k-ekin/62390.mp4",
+   0,
+   1
+  ]
+ ]
+}
