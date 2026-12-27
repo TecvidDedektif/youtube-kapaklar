@@ -10,8 +10,9 @@ c.set_source_surface(s); c.paint()
 g = cairo.LinearGradient(0, 0, 0, H)
 for k, a in ((0, .25), (.4, .15), (.62, .55), (1, .92)): g.add_color_stop_rgba(k, 0.01, 0.03, 0.08, a)
 c.set_source(g); c.paint()
-def f(b, aile='Lora', kalin=True): c.select_font_face(aile, 0, cairo.FONT_WEIGHT_BOLD if kalin else 0); c.set_font_size(b)
-def yaz(t, y, b, aile='Lora', altin=False, kalin=True):
+def f(b, aile='Bebas Neue', kalin=True): c.select_font_face(aile, 0, cairo.FONT_WEIGHT_BOLD if kalin and aile != 'Bebas Neue' else 0); c.set_font_size(b)
+def yaz(t, y, b, aile='Bebas Neue', altin=False, kalin=True):
+    if aile == 'Bebas Neue': t = t.replace('i', 'İ').replace('ı', 'I').upper()
     f(b, aile, kalin)
     while c.text_extents(t)[4] > W - 120: b -= 4; f(b, aile, kalin)
     x = W/2 - c.text_extents(t)[4]/2
@@ -23,7 +24,7 @@ def yaz(t, y, b, aile='Lora', altin=False, kalin=True):
         c.set_source(g)
     else: c.set_source_rgba(1, 1, 1, 1)
     c.fill()
-yaz(ad, 545, 168, altin=True); yaz(kari, 632, 50, 'Poppins')
+yaz(ad, 550, 250, altin=True); yaz(kari, 632, 50, 'Poppins')
 c.save(); k = 110/LOGO.get_width(); c.translate(44, 36); c.scale(k, k); c.set_source_surface(LOGO); c.paint(); c.restore()
 f(32, 'Poppins'); t = 'Âfâkta Âyetler'; w = c.text_extents(t)[4]
 yuv(c, W-w-104, 56, w+60, 62, 31); c.set_source_rgba(0.02,0.05,0.12,.72); c.fill_preserve(); c.set_source_rgba(1,.83,.42,1); c.set_line_width(2.5); c.stroke()

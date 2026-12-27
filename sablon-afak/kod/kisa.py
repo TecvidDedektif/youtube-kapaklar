@@ -20,8 +20,11 @@ for p in K['parcalar']:
         SAHNE.append((t, t + p['sure'], p)); YAZI.append((t, t + p['sure'], p)); SES.append((t, None, p['sure'])); t += p['sure']
 KAPAK = 0.5; ANA = t; TOPLAM = t + KAPAK
 XF = 0.45
+BUYUK = K.get('tarz') == 'buyuk'      # büyük harf (Bebas Neue), ortada, okuyuşla parça parça
+ANA_YAZI = 'Bebas Neue' if BUYUK else 'Lora'
+def bharf(m): return m.replace('i', 'İ').replace('ı', 'I').upper()
 def yol(c, s, b, aile='Lora', kalin=True):
-    c.select_font_face(aile, 0, cairo.FONT_WEIGHT_BOLD if kalin else 0); c.set_font_size(b); return c.text_extents(s)[4]
+    c.select_font_face(aile, 0, cairo.FONT_WEIGHT_BOLD if kalin and aile != 'Bebas Neue' else 0); c.set_font_size(b); return c.text_extents(s)[4]
 def satirlar(c, m, b, gen, aile):
     def bol(g):
         o, cur = [], []
@@ -35,9 +38,10 @@ def satirlar(c, m, b, gen, aile):
         if len(d) > len(ilk): break
         en = d
     return en
-def metin(c, m, y, b, renk=BEYAZ, aile='Lora', gen=880):
+def metin(c, m, y, b, renk=BEYAZ, aile=ANA_YAZI, gen=880):
     """m içinde *yıldızlı* kelimeler altın; y: bloğun ortası"""
-    L = satirlar(c, m, b, gen, aile); ara = b * 1.24; y0 = y - (len(L) - 1) * ara / 2 + b * .33
+    if aile == 'Bebas Neue': m = bharf(m)
+    L = satirlar(c, m, b, gen, aile); ara = b * (1.03 if aile == 'Bebas Neue' else 1.24); y0 = y - (len(L) - 1) * ara / 2 + b * .33
     for gecis in range(3):
         for i, l in enumerate(L):
             x = W / 2 - yol(c, ' '.join(l).replace('*', ''), b, aile) / 2; yy = y0 + i * ara
@@ -48,7 +52,7 @@ def metin(c, m, y, b, renk=BEYAZ, aile='Lora', gen=880):
                 elif gecis == 1: c.move_to(x, yy + 4); c.text_path(ww); c.set_source_rgba(0, 0, 0, .75); c.set_line_width(b * .13); c.set_line_join(1); c.stroke()
                 else:
                     c.move_to(x, yy); c.text_path(ww)
-                    if ww.lower().startswith(('allah', 'rab', 'rahmân')): c.set_source_rgb(*KIR)
+                    if ww.replace('İ', 'i').replace('I', 'ı').lower().startswith(('allah', 'rab', 'rahmân')): c.set_source_rgb(*KIR)
                     elif alt:
                         g = cairo.LinearGradient(0, yy - b * .8, 0, yy + b * .15)
                         for k, r in ((0, (1, .97, .82)), (.5, (1, .83, .42)), (1, (.9, .64, .24))): g.add_color_stop_rgb(k, *r)
@@ -77,9 +81,12 @@ KAT = []       # (başlangıç, bitiş, katman)
 for a, b, s in YAZI:
     if 'ust' in s: KAT.append((a, b, katman(lambda c: metin(c, s['ust'], s.get('uy', 960), 46, ALTIN, 'Poppins'))))
     if 'meal' in s: KAT.append((a, b, katman(lambda c: metin(c, s['meal'], 1190, 88))))
+    P_ = s.get('parca', [])
+    for j, (m, pt) in enumerate(P_):
+        KAT.append((a + pt, a + P_[j + 1][1] if j + 1 < len(P_) else b, katman(lambda c: metin(c, m, 960, K.get('boy', 176)))))
     for z in s.get('yazilar', []):
-        KAT.append((a + z['t0'], a + z.get('t1', b - a), katman(lambda c: metin(c, z['m'], z['y'], z['b'], ALTIN if z.get('altin') else BEYAZ, z.get('aile', 'Lora')))))
-KPK = katman(lambda c: [metin(c, z['m'], z['y'], z['b'], ALTIN if z.get('altin') else BEYAZ, z.get('aile', 'Lora')) for z in K['kapak']['yazilar']])
+        KAT.append((a + z['t0'], a + z.get('t1', b - a), katman(lambda c: metin(c, z['m'], z['y'], z['b'], ALTIN if z.get('altin') else BEYAZ, z.get('aile', ANA_YAZI)))))
+KPK = katman(lambda c: [metin(c, z['m'], z['y'], z['b'], ALTIN if z.get('altin') else BEYAZ, z.get('aile', ANA_YAZI)) for z in K['kapak']['yazilar']])
 def bindir(im, kat, al, dy=0):
     y0, a = kat; y0 += dy
     if al <= 0.004: return
@@ -87,7 +94,7 @@ def bindir(im, kat, al, dy=0):
     cv2.add(cv2.multiply(r, ters, scale=1 / 255), cv2.convertScaleAbs(a[..., :3], alpha=al), dst=r)
 # karartma maskesi
 yy = np.linspace(0, 1, H)[:, None]; xx = np.linspace(-1, 1, W)[None]
-m = 0.86 - .30 * np.exp(-((yy - .62) / .13) ** 2) - .35 * np.clip((yy - .74) / .26, 0, 1) - .30 * np.clip((.16 - yy) / .16, 0, 1); m = m * (1 - .22 * xx ** 2 * (0.4 + yy * .6))
+m = 0.86 - .30 * np.exp(-((yy - (.5 if BUYUK else .62)) / .13) ** 2) - .35 * np.clip((yy - .74) / .26, 0, 1) - .30 * np.clip((.16 - yy) / .16, 0, 1); m = m * (1 - .22 * xx ** 2 * (0.4 + yy * .6))
 MASKE = cv2.merge([(np.clip(m, 0, 1) * 255).astype(np.uint8)] * 3)
 GREN = [cv2.merge([cv2.resize(np.random.default_rng(i).integers(0, 11, (H // 2, W // 2), np.uint8), (W, H))] * 3) for i in range(4)]
 class Klip:
@@ -122,13 +129,13 @@ def kare(t):
     return im
 def ses():
     n = int(TOPLAM * SR); y = np.zeros((n, 2), np.float32)
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', D + '/salimi.mp3', '-af', 'loudnorm=I=-15:TP=-1.5:LRA=11', '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', D + '/ses.wav', '-af', 'volume=0.6dB', '-ac', '2', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
     q = np.frombuffer(raw, np.float32).reshape(-1, 2)
     wh = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', os.path.dirname(os.path.abspath(__file__)) + '/../sesler/whoosh.mp3', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32); wh = wh / abs(wh).max()
     for z, a, b in SES:
         i = int(z * SR)
         if a is not None:
-            s = q[int(a * SR):int(b * SR)].copy(); f = int(.05 * SR); g = int(.22 * SR); s[:f] *= np.linspace(0, 1, f)[:, None]; s[-g:] *= np.linspace(1, 0, g)[:, None]; y[i:i + len(s)] += s
+            s = q[int((a + 2.5) * SR):int((b + 2.5) * SR)].copy(); f = int(.05 * SR); g = int(.22 * SR); s[:f] *= np.linspace(0, 1, f)[:, None]; s[-g:] *= np.linspace(1, 0, g)[:, None]; y[i:i + len(s)] += s
         else:       # kart: alçak vuruş + yumuşak tını (okuyuşla üst üste gelmez)
             m = min(n - i, int(b * SR)); x = np.arange(m) / SR; f = min(m, int(.35 * SR)); zarf = np.ones(m); zarf[-f:] = np.linspace(1, 0, f)
             v = np.sin(2 * np.pi * np.cumsum(70 * np.exp(-x * 3) + 38) / SR) * np.exp(-x * 2) * .42

@@ -101,3 +101,11 @@ Yollar ortam değişkenleriyle ayarlanır:
 Her uzun video için 1080x1920, 60 saniyenin altında tanıtım. Ayarlar `AFAK_DIR/kisa.json` (üreten örnek: `ornek-veri/kisa_ayar_nebe.py`): kanca âyeti, geçiş kartı, güçlü bir bölüm, "Tamamı aşağıdaki videoda" kartı ve 0,5 sn kapak karesi. Vuruş ve whoosh sesi yalnızca kartlarda çalar, okuyuşun üstüne gelmez.
 
 Stok kliplerde etiketlere de bakılır: "ancient ruins desert" araması Masada, Qumran, Arad (İsrail) getirdi, bunlar kullanılmaz. Kalıntı için Türkiye'deki antik şehirler ve Petra kullanıldı.
+
+## Serinin yazı tarzı (27 Aralık 2026'dan itibaren, Mecit onayladı)
+
+Büyük harf **Bebas Neue** (OFL, `yazi-tipleri/`), beyaz, ekranın ortasında; Allah, Rab, Rahmân, Rahîm kırmızı. Meal bir seferde değil, hoca okudukça parça parça gelir.
+
+- `ayar.json` içinde `parcalar` alanı varsa `sure.py` bu tarzı kullanır: `{"âyet": [["metin", kayıttaki saniye], ...]}`. Örnek üretici: `ornek-veri/parca_nebe.py`, `ornek-veri/parca_kaf.py`. Saniyeler `kelimeler_ar.json` içindeki kelime anlarından seçilir; bir parça ekranda saniyede en fazla 17-18 harf hızında kalmalı. Hoca bir yeri tekrar okursa parça da tekrar gelir.
+- `yanki: 0.32` okuyuşa hafif cami yankısı ekler.
+- `kisa.json` içinde `"tarz": "buyuk"` short'u da aynı tarza çevirir.

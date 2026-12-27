@@ -302,5 +302,436 @@
    0,
    1.3
   ]
- ]
+ ],
+ "parcalar": {
+  "1": [
+   [
+    "Birbirlerine neyi soruyorlar?",
+    5.1
+   ]
+  ],
+  "2": [
+   [
+    "O büyük haberi mi?",
+    11.83
+   ]
+  ],
+  "3": [
+   [
+    "(İnanıp inanmamakta)",
+    16.43
+   ],
+   [
+    "ayrılığa düşmektedirler.",
+    18.4
+   ]
+  ],
+  "4": [
+   [
+    "Hayır!",
+    21.5
+   ],
+   [
+    "Anlayacaklar.",
+    22.48
+   ]
+  ],
+  "5": [
+   [
+    "Yine hayır!",
+    24.03
+   ],
+   [
+    "Onlar anlayacaklar.",
+    25.9
+   ]
+  ],
+  "6": [
+   [
+    "Biz yeryüzünü",
+    28.71
+   ],
+   [
+    "bir döşek,",
+    30.9
+   ]
+  ],
+  "7": [
+   [
+    "dağları da",
+    32.87
+   ],
+   [
+    "birer kazık yapmadık mı?",
+    33.94
+   ]
+  ],
+  "8": [
+   [
+    "Sizi çifter çifter yarattık.",
+    36.01
+   ]
+  ],
+  "9": [
+   [
+    "Uykunuzu",
+    39.73
+   ],
+   [
+    "bir dinlenme kıldık.",
+    41.7
+   ]
+  ],
+  "10": [
+   [
+    "Geceyi",
+    43.65
+   ],
+   [
+    "bir örtü yaptık.",
+    45.4
+   ]
+  ],
+  "11": [
+   [
+    "Gündüzü de",
+    47.07
+   ],
+   [
+    "çalışıp kazanma zamanı kıldık.",
+    49.4
+   ]
+  ],
+  "12": [
+   [
+    "Üstünüzde",
+    51.79
+   ],
+   [
+    "yedi kat sağlam göğü bina ettik.",
+    53.75
+   ]
+  ],
+  "13": [
+   [
+    "(Orada) alev alev yanan",
+    57.77
+   ],
+   [
+    "bir kandil yarattık.",
+    59.88
+   ]
+  ],
+  "14": [
+   [
+    "Sıkışan bulutlardan",
+    62.73
+   ],
+   [
+    "şarıl şarıl akan sular indirdik;",
+    66.3
+   ]
+  ],
+  "15": [
+   [
+    "size tohumlar,",
+    72.65
+   ],
+   [
+    "bitkiler,",
+    74.8
+   ]
+  ],
+  "16": [
+   [
+    "ve ağaçları (birbirine) sarmaş dolaş",
+    77.65
+   ],
+   [
+    "bahçeler yetiştirmek için.",
+    79.5
+   ]
+  ],
+  "17": [
+   [
+    "Şüphesiz hüküm günü",
+    81.83
+   ],
+   [
+    "vakit olarak belirlenmiştir.",
+    84.5
+   ]
+  ],
+  "18": [
+   [
+    "Sur’a üflendiği gün,",
+    87.09
+   ],
+   [
+    "bölük bölük Allah’a gelirsiniz.",
+    90.1
+   ]
+  ],
+  "19": [
+   [
+    "Gökyüzü açılır",
+    93.35
+   ],
+   [
+    "ve orada pek çok kapılar oluşur.",
+    97.0
+   ]
+  ],
+  "20": [
+   [
+    "Dağlar yürütülür,",
+    100.37
+   ],
+   [
+    "serap haline gelir.",
+    102.4
+   ]
+  ],
+  "21": [
+   [
+    "Şüphesiz, cehennem",
+    105.13
+   ],
+   [
+    "pusuda beklemektedir.",
+    107.7
+   ]
+  ],
+  "22": [
+   [
+    "Azgınların barınacağı yerdir.",
+    111.03
+   ]
+  ],
+  "23": [
+   [
+    "(Azgınlar) orada",
+    114.03
+   ],
+   [
+    "çağlar boyu kalacaklar.",
+    116.0
+   ]
+  ],
+  "24": [
+   [
+    "Orada bir serinlik",
+    120.27
+   ],
+   [
+    "ya da (susuzluk gideren) bir içecek tatmazlar.",
+    123.4
+   ]
+  ],
+  "25": [
+   [
+    "Kaynar su",
+    126.51
+   ],
+   [
+    "ve irin (tadarlar).",
+    128.4
+   ]
+  ],
+  "26": [
+   [
+    "Ancak (dünyada yaptıklarına)",
+    131.55
+   ],
+   [
+    "uygun karşılık olarak.",
+    135.6
+   ]
+  ],
+  "27": [
+   [
+    "Çünkü onlar",
+    137.71
+   ],
+   [
+    "hesap gününü (geleceğini) ummazlardı.",
+    140.0
+   ]
+  ],
+  "28": [
+   [
+    "Bizim âyetlerimizi",
+    143.25
+   ],
+   [
+    "yalanladıkça yalanlamışlardı.",
+    145.9
+   ]
+  ],
+  "29": [
+   [
+    "Biz ise her şeyi",
+    148.23
+   ],
+   [
+    "bir kitapta sayıp yazmışızdır.",
+    149.7
+   ]
+  ],
+  "30": [
+   [
+    "Tadın!",
+    153.29
+   ],
+   [
+    "Bundan sonra yalnızca",
+    154.46
+   ],
+   [
+    "azabınızı arttıracağız.",
+    157.0
+   ]
+  ],
+  "31": [
+   [
+    "Şüphesiz takva sahipleri için de",
+    160.03
+   ],
+   [
+    "başarı ödülü vardır:",
+    162.4
+   ]
+  ],
+  "32": [
+   [
+    "Bahçeler,",
+    164.67
+   ],
+   [
+    "bağlar,",
+    168.4
+   ]
+  ],
+  "33": [
+   [
+    "yaşıtlar",
+    169.93
+   ]
+  ],
+  "34": [
+   [
+    "ve dolu kadehler.",
+    173.35
+   ]
+  ],
+  "35": [
+   [
+    "Onlar orada",
+    177.07
+   ],
+   [
+    "ne boş bir lakırdı",
+    179.0
+   ],
+   [
+    "ne de yalan işitirler.",
+    180.7
+   ]
+  ],
+  "36": [
+   [
+    "Bunlar Rabbinin",
+    184.25
+   ],
+   [
+    "yeterli bir bağışı, mükafatıdır.",
+    188.8
+   ]
+  ],
+  "37": [
+   [
+    "O, göklerin, yerin",
+    193.89
+   ],
+   [
+    "ve ikisi arasında bulunanların Rabbidir.",
+    195.9
+   ],
+   [
+    "O, Rahmân’dır.",
+    198.5
+   ],
+   [
+    "O gün insanlar",
+    201.4
+   ],
+   [
+    "O’na karşı konuşmaya yetkili değillerdir.",
+    202.9
+   ]
+  ],
+  "38": [
+   [
+    "Ruh (Cebrail) ve melekler",
+    206.05
+   ],
+   [
+    "saf saf olup durduğu gün,",
+    210.6
+   ],
+   [
+    "Rahmân’ın izin verdiklerinden başkaları konuşmazlar;",
+    212.2
+   ],
+   [
+    "konuşan da doğruyu söyler.",
+    221.2
+   ]
+  ],
+  "39": [
+   [
+    "İşte o, kesin olarak gelecek gündür.",
+    224.31
+   ],
+   [
+    "O halde dileyen",
+    227.0
+   ],
+   [
+    "Rabbine varan bir yol tutsun.",
+    231.1
+   ]
+  ],
+  "40": [
+   [
+    "Biz, yakın bir azap ile sizi uyardık.",
+    236.01
+   ],
+   [
+    "O gün kişi",
+    244.96
+   ],
+   [
+    "önceden yaptıklarına bakacak",
+    248.4
+   ],
+   [
+    "O gün kişi",
+    252.6
+   ],
+   [
+    "önceden yaptıklarına bakacak",
+    255.65
+   ],
+   [
+    "ve inkârcı kişi:",
+    257.95
+   ],
+   [
+    "“Keşke toprak olsaydım!” diyecektir.",
+    260.1
+   ]
+  ]
+ },
+ "yanki": 0.32
 }

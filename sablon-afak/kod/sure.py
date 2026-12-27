@@ -46,6 +46,21 @@ def ses():
                     f'atrim=0:{SES_SON},asetpts=PTS-STARTPTS,afade=t=out:st={SES_SON - 1.6}:d=1.6,adelay={int(OFF * 1000)}|{int(OFF * 1000)},'
                     f'loudnorm=I=-15:TP=-1.5:LRA=11,aresample=48000,apad', '-t', f'{TOPLAM:.3f}', '-ac', '2', '-ar', '48000', D + '/ses.wav'], check=True)
 
+def yanki():
+    """AYAR['yanki'] (0-1): okuyuşa hafif cami yankısı; kelimeler net kalsın diye asıl ses öne alınır"""
+    k = AYAR.get('yanki', 0)
+    if not k: return
+    import numpy as np
+    from scipy.signal import fftconvolve, butter, sosfilt
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', D + '/ses.wav', '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    y = np.frombuffer(raw, np.float32).reshape(-1, 2).astype(np.float64); SR = 48000; r = np.random.default_rng(7)
+    x = np.arange(int(2.4 * SR)) / SR; ir = r.standard_normal((len(x), 2)) * (np.exp(-x * 3.1) * np.minimum(1, x / 0.03))[:, None]
+    ir = sosfilt(butter(2, [220, 3600], 'band', fs=SR, output='sos'), ir, axis=0); ir = np.vstack([np.zeros((int(0.035 * SR), 2)), ir])
+    ir /= np.sqrt((ir ** 2).sum(0)); w = np.stack([fftconvolve(y[:, i], ir[:, i])[:len(y)] for i in (0, 1)], 1)
+    o = y + k * w; o *= 10 ** (-0.6 / 20) * min(1, 0.84 / abs(o).max()) if abs(o).max() > 0.84 else 1
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f64le', '-ar', '48000', '-ac', '2', '-i', '-', '-c:a', 'pcm_s16le', D + '/ses_y.wav'], input=o.tobytes(), check=True)
+    os.replace(D + '/ses_y.wav', D + '/ses.wav')
+
 def arka_parca(i):
     a, b, klip, kb, yav = SAHNE[i]
     bas = max(0, a - XF / 2); son = min(TOPLAM, b + XF / 2) if i < len(SAHNE) - 1 else TOPLAM
@@ -101,6 +116,9 @@ def golgeli(c, s, x, y, b, renk, al, serif=True, kalin=True, hiza='orta', italik
     return e[4]
 ALTIN = (1.0, 0.84, 0.45, 1); BEYAZ = (1, 1, 1, 1); KIRMIZI = (0.93, 0.07, 0.07, 1)
 MEAL_Y = 860
+PARCA = {int(k): [(m, t + OFF) for m, t in v] for k, v in AYAR.get('parcalar', {}).items()}   # büyük harf / ortada / parça parça tarzı
+BUYUK = bool(PARCA)
+def bharf(s): return s.replace('i', 'İ').replace('ı', 'I').upper()
 def _vinyet():
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
     g = cairo.RadialGradient(W / 2, H / 2, H * 0.30, W / 2, H / 2, W * 0.75)
@@ -108,7 +126,12 @@ def _vinyet():
     c.set_source(g); c.paint()
     g = cairo.LinearGradient(0, H * 0.55, 0, H)
     g.add_color_stop_rgba(0, 0, 0, 0, 0); g.add_color_stop_rgba(0.55, 0, 0, 0, 0.42); g.add_color_stop_rgba(1, 0, 0, 0, 0.55)
-    c.set_source(g); c.rectangle(0, H * 0.55, W, H * 0.45); c.fill()
+    if not BUYUK: c.set_source(g); c.rectangle(0, H * 0.55, W, H * 0.45); c.fill()
+    else:       # yazı ortada: ortaya yumuşak, geniş bir koyuluk
+        c.save(); c.translate(W / 2, H / 2); c.scale(1, 0.36)
+        g = cairo.RadialGradient(0, 0, 60, 0, 0, W * 0.52)
+        g.add_color_stop_rgba(0, 0, 0, 0, 0.42); g.add_color_stop_rgba(0.5, 0, 0, 0, 0.28); g.add_color_stop_rgba(1, 0, 0, 0, 0)
+        c.set_source(g); c.arc(0, 0, W * 0.52, 0, 2 * math.pi); c.fill(); c.restore()
     return s
 VINYET = _vinyet()
 
@@ -156,6 +179,37 @@ def meal_ciz(c, t, metin, a, b, nakarat):
         c.set_source(g); c.fill()
     c.restore()
     return y0 + (len(sat) - 1) * ara
+_BK = {}
+def _bol(c, m, b, gen):
+    c.set_font_size(b); w = m.split()
+    if c.text_extents(m)[4] <= gen: return [m]
+    en = None
+    for i in range(1, len(w)):
+        x = ' '.join(w[:i]), ' '.join(w[i:]); g = max(c.text_extents(q)[4] for q in x)
+        if g <= gen and (en is None or g < en[0]): en = (g, list(x))
+    return en and en[1]
+def buyuk_katman(m):
+    if m in _BK: return _BK[m]
+    s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s); M = bharf(m)
+    c.select_font_face('Bebas Neue', 0, 0)
+    for b, gen in ((168, 1250), (150, 1400), (128, 1500), (108, 1600)):
+        sat = _bol(c, M, b, gen)
+        if sat: break
+    ara = b * 1.02; y0 = H / 2 - (len(sat) - 1) * ara / 2 + b * 0.35; bos = c.text_extents('A A')[4] - c.text_extents('AA')[4]
+    for gecis in range(3):
+        for i, l in enumerate(sat):
+            x = W / 2 - c.text_extents(l)[4] / 2; y = y0 + i * ara
+            if gecis < 2:
+                c.move_to(x, y + (7 if gecis else 3)); c.text_path(l); c.set_line_join(cairo.LINE_JOIN_ROUND)
+                c.set_source_rgba(0, 0, 0, 0.45 if gecis else 0.16); c.set_line_width(b * (0.06 if gecis else 0.22)); c.stroke(); continue
+            for w in l.split(' '):
+                q = w.lstrip('(“"'); kir = q.startswith(('ALLAH', 'RAB', 'RAHMÂN', 'RAHÎM'))
+                c.move_to(x, y); c.set_source_rgba(*(KIRMIZI if kir else BEYAZ)); c.show_text(w); x += c.text_extents(w)[4] + bos
+    if len(_BK) > 6: _BK.clear()
+    _BK[m] = s; return s
+def parca_ciz(c, t, m, a, b):
+    al = min(1.0, (t - (a - 0.12)) / 0.22, (b - 0.12 - t) / 0.16)
+    if al > 0: c.set_source_surface(buyuk_katman(m), 0, 0); c.paint_with_alpha(ease(al))
 def ciz(t):
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
     c.set_source_surface(VINYET, 0, 0); c.paint()
@@ -166,12 +220,19 @@ def ciz(t):
     # başlık
     ab = gor(t, 0.0, OFF + 1.2, 0.8, 0.6)
     if ab:
-        golgeli(c, SURE_AD, W / 2, H / 2 - 10, 120, BEYAZ, ab)
-        golgeli(c, 'Kâri: ' + KARI, W / 2, H / 2 + 70, 36, ALTIN, ab, serif=False, kalin=False)
+        if BUYUK: c.set_source_surface(buyuk_katman(SURE_AD), 0, -20); c.paint_with_alpha(ab)
+        else: golgeli(c, SURE_AD, W / 2, H / 2 - 10, 120, BEYAZ, ab)
+        golgeli(c, 'Kâri: ' + KARI, W / 2, H / 2 + (108 if BUYUK else 70), 36, ALTIN, ab, serif=False, kalin=False)
     # besmele
-    if BESMELE: meal_ciz(c, t, 'Rahmân ve Rahîm olan Allah’ın adıyla.', BESMELE[0], BESMELE[1], False)
+    if BUYUK and BESMELE: parca_ciz(c, t, 'Rahmân ve Rahîm olan Allah’ın adıyla', *BESMELE)
+    elif BESMELE: meal_ciz(c, t, 'Rahmân ve Rahîm olan Allah’ın adıyla.', BESMELE[0], BESMELE[1], False)
     for v in range(1, N + 1):
         a, b = ayet_araligi(v)
+        if BUYUK:
+            if a - 0.3 <= t <= b + 0.3:
+                P = PARCA[v]
+                for j, (m, pa) in enumerate(P): parca_ciz(c, t, m, pa, P[j + 1][1] if j + 1 < len(P) else b)
+            continue
         if a - 0.3 <= t <= b + 0.3:
             nk = v in NAKARAT
             yson = meal_ciz(c, t, MEAL[v], a, b, nk)
@@ -206,7 +267,7 @@ def kare(t):
 
 if __name__ == '__main__':
     k = _arg[0]
-    if k == 'ses': ses()
+    if k == 'ses': ses(); yanki()
     elif k == 'arka': arka()
     elif k == 'kare': [kare(float(a)) for a in _arg[1:]]
     elif k == 'video': video(float(_arg[1]), float(_arg[2]), _arg[3])
