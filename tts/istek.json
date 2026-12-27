@@ -1,8 +1,8 @@
 {
- "no": 13,
- "not": "Risale'den 1000 Kelime – Bölüm 3",
- "deneme": 5,
- "bekle": 8,
+ "no": 14,
+ "not": "Risale'den 1000 Kelime – Bölüm 3-10 (bölüm başına tek parça)",
+ "deneme": 4,
+ "bekle": 5,
  "modeller": [
   "gemini-3.8-flash-tts"
  ],
@@ -16,91 +16,35 @@
  "satirlar": [
   {
    "kim": "tr",
-   "metin": "Risale'den bin kelime. Üçüncü bölüm."
+   "metin": "Risale'den bin kelime. Üçüncü bölüm.\n\nHamiyet... Gayret; dinini ve milletini koruma duygusu.\n\nTeessüf... Acı ve üzüntü duymak.\n\nTezâhür... Görünme, ortaya çıkma.\n\nMükerrer... Tekrar tekrar olan.\n\nMîzan... Ölçü, terazi.\n\nSeyyar... Gezici, yerinde durmayan.\n\nMahrumiyet... Yoksun kalma.\n\nÂkıbet... Bir işin sonu.\n\nHülâsa... Özet, kısaca.\n\nİhtiram... Saygı, hürmet.\n\nTekrar et, aklında kalsın. Dördüncü bölümde görüşmek üzere."
   },
   {
    "kim": "tr",
-   "metin": "Hamiyet."
+   "metin": "Risale'den bin kelime. Dördüncü bölüm.\n\nBerzah... Kabir âlemi, dünya ile âhiret arası.\n\nElhâsıl... Kısacası, sonuç olarak.\n\nMakâsıd... Maksatlar, amaçlar.\n\nAnâsır... Unsurlar, temel maddeler.\n\nBedbaht... Bahtsız, talihsiz.\n\nBeşeriyet... İnsanlık.\n\nCânib... Taraf, yön.\n\nCâmiiyet... Kapsamlılık, her şeyi içine alma.\n\nDüstur... Kural, ilke.\n\nEczâ... Parçalar, kısımlar.\n\nTekrar et, aklında kalsın. Beşinci bölümde görüşmek üzere."
   },
   {
    "kim": "tr",
-   "metin": "Gayret; dinini ve milletini koruma duygusu."
+   "metin": "Risale'den bin kelime. Beşinci bölüm.\n\nEfrad... Fertler, bireyler.\n\nEmmâre... Kötülüğü emreden nefis.\n\nEsbâb... Sebepler.\n\nEsâret... Esirlik, tutsaklık.\n\nFıtraten... Yaratılıştan.\n\nHakâik... Hakikatler, gerçekler.\n\nHasâret... Zarar, kayıp.\n\nHissiyat... Duygular.\n\nHususan... Özellikle.\n\nHâsıl... Meydana gelmiş, ortaya çıkan.\n\nTekrar et, aklında kalsın. Altıncı bölümde görüşmek üzere."
   },
   {
    "kim": "tr",
-   "metin": "Teessüf."
+   "metin": "Risale'den bin kelime. Altıncı bölüm.\n\nİbâd... Kullar.\n\nİhbarât... Haber vermeler, haberler.\n\nİktisat... Tutumluluk, ölçülü harcama.\n\nİltifat... İlgi, güler yüz gösterme.\n\nİnkişaf... Gelişme, açılma.\n\nKazûrat... Pislikler.\n\nKubûr... Kabirler.\n\nKüllî... Genel, bütüne ait.\n\nLevâzımat... Gerekli şeyler, ihtiyaçlar.\n\nMahdut... Sınırlı.\n\nTekrar et, aklında kalsın. Yedinci bölümde görüşmek üzere."
   },
   {
    "kim": "tr",
-   "metin": "Acı ve üzüntü duymak."
+   "metin": "Risale'den bin kelime. Yedinci bölüm.\n\nMahlûkat... Yaratılmışlar.\n\nMecâzî... Benzetme yoluyla, gerçek olmayan.\n\nMevcûdât... Varlıklar.\n\nMukayyet... Bağlı, sınırlı.\n\nMuntazam... Düzenli.\n\nMusahhar... Boyun eğmiş, emre verilmiş.\n\nMuvâfık... Uygun.\n\nMârûz... Uğramış, karşı karşıya kalmış.\n\nMücâhede... Nefisle mücadele.\n\nMünevver... Nurlu, aydınlık.\n\nTekrar et, aklında kalsın. Sekizinci bölümde görüşmek üzere."
   },
   {
    "kim": "tr",
-   "metin": "Tezâhür."
+   "metin": "Risale'den bin kelime. Sekizinci bölüm.\n\nMünâsebet... Bağlantı, ilgi.\n\nMüttakî... Günahtan sakınan.\n\nPervâne... Işığın etrafında dönen kelebek.\n\nSemâvî... Gökten inen, ilâhî.\n\nSâbık... Önceki, geçmiş.\n\nSürûr... Sevinç.\n\nTaaddüt... Çoğalma.\n\nTâbir... İfade, deyiş.\n\nUlvî... Yüce.\n\nVâsıta... Araç.\n\nTekrar et, aklında kalsın. Dokuzuncu bölümde görüşmek üzere."
   },
   {
    "kim": "tr",
-   "metin": "Görünme, ortaya çıkma."
+   "metin": "Risale'den bin kelime. Dokuzuncu bölüm.\n\nVesâit... Araçlar, vasıtalar.\n\nVezâif... Vazifeler, görevler.\n\nVâkıât... Olaylar.\n\nYâdigâr... Hatıra.\n\nZillet... Aşağılık, alçalma.\n\nZiyâ... Işık.\n\nZîşuur... Şuur sahibi.\n\nÂsâr... Eserler, izler.\n\nIzdırap... Acı, sıkıntı.\n\nŞâkir... Şükreden.\n\nTekrar et, aklında kalsın. Onuncu bölümde görüşmek üzere."
   },
   {
    "kim": "tr",
-   "metin": "Mükerrer."
-  },
-  {
-   "kim": "tr",
-   "metin": "Tekrar tekrar olan."
-  },
-  {
-   "kim": "tr",
-   "metin": "Mîzan."
-  },
-  {
-   "kim": "tr",
-   "metin": "Ölçü, terazi."
-  },
-  {
-   "kim": "tr",
-   "metin": "Seyyar."
-  },
-  {
-   "kim": "tr",
-   "metin": "Gezici, yerinde durmayan."
-  },
-  {
-   "kim": "tr",
-   "metin": "Mahrumiyet."
-  },
-  {
-   "kim": "tr",
-   "metin": "Yoksun kalma."
-  },
-  {
-   "kim": "tr",
-   "metin": "Âkıbet."
-  },
-  {
-   "kim": "tr",
-   "metin": "Bir işin sonu."
-  },
-  {
-   "kim": "tr",
-   "metin": "Hülâsa."
-  },
-  {
-   "kim": "tr",
-   "metin": "Özet, kısaca."
-  },
-  {
-   "kim": "tr",
-   "metin": "İhtiram."
-  },
-  {
-   "kim": "tr",
-   "metin": "Saygı, hürmet."
-  },
-  {
-   "kim": "tr",
-   "metin": "Tekrar et, aklında kalsın. Dördüncü bölümde görüşmek üzere."
+   "metin": "Risale'den bin kelime. Onuncu bölüm.\n\nTekzip... Yalanlama.\n\nHadsiz... Sayısız, sınırsız.\n\nHâdim... Hizmetçi, hizmet eden.\n\nİştiyak... Özlem, güçlü istek.\n\nDalâlet... Doğru yoldan sapma.\n\nCelbetmek... Çekmek, kendine çekmek.\n\nİstihsan... Güzel bulmak, beğenmek.\n\nKalbolmak... Dönüşmek, başka hâle geçmek.\n\nZîhayat... Canlı, hayat sahibi.\n\nDelâil... Deliller.\n\nTekrar et, aklında kalsın. On birinci bölümde görüşmek üzere."
   }
  ]
 }
