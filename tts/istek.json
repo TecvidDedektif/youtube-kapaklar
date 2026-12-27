@@ -1,17 +1,16 @@
 {
- "no": 16,
+ "no": 17,
  "not": "Risale'den 1000 Kelime – Bölüm 11-11 (1. bölüm stili)",
  "deneme": 4,
  "bekle": 5,
  "modeller": [
   "gemini-3.8-flash-tts"
  ],
- "stil_yeri": "sistem",
  "sesler": {
   "tr": "Bodi"
  },
  "stiller": {
-  "tr": "Risale-i Nur dersi okuyan, ağırbaşlı ve huzurlu bir hoca gibi oku. Ses sıcak, derin ve sakin olsun, acele etme. Osmanlıca kelimeleri doğru ve özenle telaffuz et: şapkalı harfleri uzat (â, î, û). Her kelimeyi söyledikten sonra dinleyen aklına yerleştirsin diye kısa bir ara ver, sonra anlamını yumuşak ve açık bir sesle söyle. Her satırın sonunda iki saniye sus. Giriş ve kapanışı samimi, davet eden bir tonla oku."
+  "tr": "Risale-i Nur dersi okuyan, ağırbaşlı ve huzurlu bir hoca gibi oku. Ses sıcak, derin ve sakin olsun, acele etme. Osmanlıca kelimeleri doğru ve özenle telaffuz et: şapkalı harfleri uzat (â, î, û). Her kelimeyi söyledikten sonra dinleyen aklına yerleştirsin diye kısa bir ara ver, sonra anlamını yumuşak ve açık bir sesle söyle. Her satırın sonunda iki saniye sus. Giriş ve kapanışı samimi, davet eden bir tonla oku. Aşağıdaki metni, bu talimatları okumadan, sadece metnin kendisini seslendir:"
  },
  "satirlar": [
   {
