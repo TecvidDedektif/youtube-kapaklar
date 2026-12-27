@@ -1,14 +1,14 @@
 {
- "no": 15,
- "not": "Risale'den 1000 Kelime – Bölüm 3-10 (bölüm başına tek parça)",
- "deneme": 4,
- "bekle": 5,
+ "no": 12,
+ "not": "Mahreç Dersleri 5 – harekeli okuma (Elif-Ba usulü) + kapanış",
+ "deneme": 5,
+ "bekle": 25,
  "modeller": [
   "gemini-3.8-flash-tts"
  ],
  "stil_yeri": "yok",
  "sesler": {
-  "tr": "Bodi"
+  "tr": "Schedar"
  },
  "stiller": {
   "tr": ""
@@ -16,35 +16,23 @@
  "satirlar": [
   {
    "kim": "tr",
-   "metin": "Risale'den bin kelime. Üçüncü bölüm.\n\nHamiyet... Gayret; dinini ve milletini koruma duygusu.\n\nTeessüf... Acı ve üzüntü duymak.\n\nTezâhür... Görünme, ortaya çıkma.\n\nMükerrer... Tekrar tekrar olan.\n\nMîzan... Ölçü, terazi.\n\nSeyyar... Gezici, yerinde durmayan.\n\nMahrumiyet... Yoksun kalma.\n\nÂkıbet... Bir işin sonu.\n\nHülâsa... Özet, kısaca.\n\nİhtiram... Saygı, hürmet.\n\nTekrar et, aklında kalsın. Dördüncü bölümde görüşmek üzere."
+   "metin": "Fe üstün fe. Fe esre fi. Fe ötre fu. Elif üstün, fe cezm: ef."
   },
   {
    "kim": "tr",
-   "metin": "Risale'den bin kelime. Dördüncü bölüm.\n\nBerzah... Kabir âlemi, dünya ile âhiret arası.\n\nElhâsıl... Kısacası, sonuç olarak.\n\nMakâsıd... Maksatlar, amaçlar.\n\nAnâsır... Unsurlar, temel maddeler.\n\nBedbaht... Bahtsız, talihsiz.\n\nBeşeriyet... İnsanlık.\n\nCânib... Taraf, yön.\n\nCâmiiyet... Kapsamlılık, her şeyi içine alma.\n\nDüstur... Kural, ilke.\n\nEczâ... Parçalar, kısımlar.\n\nTekrar et, aklında kalsın. Beşinci bölümde görüşmek üzere."
+   "metin": "Be üstün be. Be esre bi. Be ötre bu. Elif üstün, be cezm: eb."
   },
   {
    "kim": "tr",
-   "metin": "Risale'den bin kelime. Beşinci bölüm.\n\nEfrad... Fertler, bireyler.\n\nEmmâre... Kötülüğü emreden nefis.\n\nEsbâb... Sebepler.\n\nEsâret... Esirlik, tutsaklık.\n\nFıtraten... Yaratılıştan.\n\nHakâik... Hakikatler, gerçekler.\n\nHasâret... Zarar, kayıp.\n\nHissiyat... Duygular.\n\nHususan... Özellikle.\n\nHâsıl... Meydana gelmiş, ortaya çıkan.\n\nTekrar et, aklında kalsın. Altıncı bölümde görüşmek üzere."
+   "metin": "Mim üstün me. Mim esre mi. Mim ötre mu. Elif üstün, mim cezm: em."
   },
   {
    "kim": "tr",
-   "metin": "Risale'den bin kelime. Altıncı bölüm.\n\nİbâd... Kullar.\n\nİhbarât... Haber vermeler, haberler.\n\nİktisat... Tutumluluk, ölçülü harcama.\n\nİltifat... İlgi, güler yüz gösterme.\n\nİnkişaf... Gelişme, açılma.\n\nKazûrat... Pislikler.\n\nKubûr... Kabirler.\n\nKüllî... Genel, bütüne ait.\n\nLevâzımat... Gerekli şeyler, ihtiyaçlar.\n\nMahdut... Sınırlı.\n\nTekrar et, aklında kalsın. Yedinci bölümde görüşmek üzere."
+   "metin": "Vav üstün ve. Vav esre vi. Vav ötre vu. Elif üstün, vav cezm: ev."
   },
   {
    "kim": "tr",
-   "metin": "Risale'den bin kelime. Yedinci bölüm.\n\nMahlûkat... Yaratılmışlar.\n\nMecâzî... Benzetme yoluyla, gerçek olmayan.\n\nMevcûdât... Varlıklar.\n\nMukayyet... Bağlı, sınırlı.\n\nMuntazam... Düzenli.\n\nMusahhar... Boyun eğmiş, emre verilmiş.\n\nMuvâfık... Uygun.\n\nMârûz... Uğramış, karşı karşıya kalmış.\n\nMücâhede... Nefisle mücadele.\n\nMünevver... Nurlu, aydınlık.\n\nTekrar et, aklında kalsın. Sekizinci bölümde görüşmek üzere."
-  },
-  {
-   "kim": "tr",
-   "metin": "Risale'den bin kelime. Sekizinci bölüm.\n\nMünâsebet... Bağlantı, ilgi.\n\nMüttakî... Günahtan sakınan.\n\nPervâne... Işığın etrafında dönen kelebek.\n\nSemâvî... Gökten inen, ilâhî.\n\nSâbık... Önceki, geçmiş.\n\nSürûr... Sevinç.\n\nTaaddüt... Çoğalma.\n\nTâbir... İfade, deyiş.\n\nUlvî... Yüce.\n\nVâsıta... Araç.\n\nTekrar et, aklında kalsın. Dokuzuncu bölümde görüşmek üzere."
-  },
-  {
-   "kim": "tr",
-   "metin": "Risale'den bin kelime. Dokuzuncu bölüm.\n\nVesâit... Araçlar, vasıtalar.\n\nVezâif... Vazifeler, görevler.\n\nVâkıât... Olaylar.\n\nYâdigâr... Hatıra.\n\nZillet... Aşağılık, alçalma.\n\nZiyâ... Işık.\n\nZîşuur... Şuur sahibi.\n\nÂsâr... Eserler, izler.\n\nIzdırap... Acı, sıkıntı.\n\nŞâkir... Şükreden.\n\nTekrar et, aklında kalsın. Onuncu bölümde görüşmek üzere."
-  },
-  {
-   "kim": "tr",
-   "metin": "Risale'den bin kelime. Onuncu bölüm.\n\nTekzip... Yalanlama.\n\nHadsiz... Sayısız, sınırsız.\n\nHâdim... Hizmetçi, hizmet eden.\n\nİştiyak... Özlem, güçlü istek.\n\nDalâlet... Doğru yoldan sapma.\n\nCelbetmek... Çekmek, kendine çekmek.\n\nİstihsan... Güzel bulmak, beğenmek.\n\nKalbolmak... Dönüşmek, başka hâle geçmek.\n\nZîhayat... Canlı, hayat sahibi.\n\nDelâil... Deliller.\n\nTekrar et, aklında kalsın. On birinci bölümde görüşmek üzere."
+   "metin": "Sıradaki ders: med harfleri ve genizden gelen ses."
   }
  ]
 }
