@@ -1,0 +1,209 @@
+{
+ "tarz": "buyuk",
+ "parcalar": [
+  {
+   "tur": "okuma",
+   "kayit": [
+    4.75,
+    18.8
+   ],
+   "ayetler": [
+    {
+     "bas": 4.75,
+     "parca": [
+      [
+       "*Güneşe* ve kuşluk vaktindeki aydınlığına,",
+       0.0
+      ]
+     ],
+     "klip": "/home/claude/stok_sems/cikti/s-gunes/254870.mp4",
+     "kb": 0,
+     "cx": [
+      0.58,
+      0.52
+     ],
+     "ust": "Kur’ân yemin ediyor",
+     "uy": 540
+    },
+    {
+     "bas": 7.65,
+     "parca": [
+      [
+       "Güneşi takip ettiğinde *Ay’a,*",
+       0.0
+      ]
+     ],
+     "klip": "/home/claude/stok_sems/cikti/s-ay/46260.mp4",
+     "kb": 10,
+     "cx": [
+      0.46,
+      0.46
+     ]
+    },
+    {
+     "bas": 10.95,
+     "parca": [
+      [
+       "Onu açığa çıkardığında *gündüze,*",
+       0.0
+      ]
+     ],
+     "klip": "/home/claude/stok_sems2/cikti/s2-gunes2/43405.mp4",
+     "kb": 2,
+     "cx": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "bas": 15.2,
+     "parca": [
+      [
+       "Onu örttüğünde *geceye,*",
+       0.0
+      ]
+     ],
+     "klip": "/home/claude/stok_sems/cikti/s-gece/22555.mp4",
+     "kb": 0,
+     "cx": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "tur": "kart",
+   "sure": 2.8,
+   "klip": "/home/claude/stok_sems/cikti/s-gok/9825.mp4",
+   "kb": 4,
+   "cx": [
+    0.5,
+    0.5
+   ],
+   "z1": 1.15,
+   "yazilar": [
+    {
+     "t0": 0.1,
+     "m": "Art arda *11* *yemin*…",
+     "y": 850,
+     "b": 190
+    },
+    {
+     "t0": 1.1,
+     "m": "Hepsi tek bir gerçek için:",
+     "y": 1130,
+     "b": 64,
+     "aile": "Poppins"
+    }
+   ]
+  },
+  {
+   "tur": "okuma",
+   "kayit": [
+    36.05,
+    45.3
+   ],
+   "ayetler": [
+    {
+     "bas": 36.05,
+     "parca": [
+      [
+       "Nefsini kötülüklerden arındıran",
+       0.0
+      ],
+      [
+       "*kurtuluşa* ermiştir.",
+       1.9500000000000028
+      ]
+     ],
+     "klip": "/home/claude/stok_sems/cikti/s-dere/186415.mp4",
+     "kb": 0,
+     "cx": [
+      0.5,
+      0.5
+     ]
+    },
+    {
+     "bas": 40.55,
+     "parca": [
+      [
+       "Onu kötülüklere gömen de",
+       0.0
+      ],
+      [
+       "*ziyan* etmiştir.",
+       1.8500000000000014
+      ]
+     ],
+     "klip": "/home/claude/stok_sems2/cikti/s2-camur/189815.mp4",
+     "kb": 0,
+     "cx": [
+      0.5,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "tur": "kart",
+   "sure": 6.4,
+   "klip": "/home/claude/stok_sems2/cikti/s2-simsek/226276.mp4",
+   "kb": 14,
+   "cx": [
+    0.5,
+    0.5
+   ],
+   "z1": 1.1,
+   "yazilar": [
+    {
+     "t0": 0.1,
+     "t1": 2.3,
+     "m": "Peki *Semud* ne yaptı?",
+     "y": 960,
+     "b": 190
+    },
+    {
+     "t0": 2.45,
+     "m": "Şems Sûresi",
+     "y": 900,
+     "b": 210,
+     "altin": 1
+    },
+    {
+     "t0": 2.6,
+     "m": "Mansûr es-Sâlimî",
+     "y": 1040,
+     "b": 46,
+     "aile": "Poppins"
+    },
+    {
+     "t0": 3.1,
+     "m": "Tamamı aşağıdaki videoda",
+     "y": 1240,
+     "b": 60,
+     "aile": "Poppins"
+    }
+   ]
+  }
+ ],
+ "ok_son": 3.1,
+ "kapak": {
+  "klip": "/home/claude/stok_sems/cikti/s-gunes/370881.mp4",
+  "kb": 8,
+  "cx": 0.38,
+  "yazilar": [
+   {
+    "m": "Art arda 11 yemin",
+    "y": 860,
+    "b": 112
+   },
+   {
+    "m": "Şems Sûresi",
+    "y": 1090,
+    "b": 220,
+    "altin": 1
+   }
+  ]
+ }
+}

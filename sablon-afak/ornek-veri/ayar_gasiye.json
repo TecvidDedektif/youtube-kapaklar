@@ -1,0 +1,444 @@
+{
+ "sure_ad": "Gâşiye Sûresi",
+ "kari": "Mansûr es-Sâlimî",
+ "ses_son": 123.6,
+ "okuma_son": 121.8,
+ "ayet_bas": [
+  4.85,
+  8.6,
+  13.2,
+  17.35,
+  20.55,
+  24.05,
+  30.3,
+  36.05,
+  41.25,
+  44.15,
+  47.75,
+  51.5,
+  55.7,
+  59.65,
+  63.85,
+  66.2,
+  70.4,
+  76.55,
+  83.25,
+  86.75,
+  90.05,
+  97.15,
+  101.35,
+  105.45,
+  110.05,
+  115.75
+ ],
+ "besmele": [
+  1.4,
+  3.9
+ ],
+ "meal": {
+  "1": "(Resulüm!) Dehşeti her şeyi kaplayan kıyametin haberi sana geldi mi?",
+  "2": "O gün bir takım yüzler zelildir,",
+  "3": "durmadan çalışır, (fakat boşuna) yorulur.",
+  "4": "Kızgın ateşe girer.",
+  "5": "Onlara kaynar su pınarından içirilir.",
+  "6": "Onlar için kuru dikenden başka yemek yoktur,",
+  "7": "o ise ne besler ne de açlığı giderir.",
+  "8": "O gün bir takım yüzler de vardır ki, mutludurlar,",
+  "9": "(dünyadaki) çabalarından hoşnut olmuşlardır.",
+  "10": "Yüce bir cennettedirler.",
+  "11": "Orada boş bir söz işitmezler.",
+  "12": "Orada (cennette) devamlı akan bir pınar,",
+  "13": "yükseltilmiş tahtlar,",
+  "14": "konulmuş kadehler,",
+  "15": "sıra sıra dizilmiş yastıklar,",
+  "16": "serilmiş halılar vardır.",
+  "17": "(İnsanlar) bakmazlar mı devenin nasıl yaratıldığına?",
+  "18": "Göğe, nasıl yükseltilmiş?",
+  "19": "Dağlara, nasıl dikilmiş?",
+  "20": "Yeryüzüne, nasıl yayılmış?",
+  "21": "O halde (Resulüm), öğüt ver. Çünkü sen ancak öğüt vericisin.",
+  "22": "Onların üzerinde bir zorba değilsin.",
+  "23": "Ancak kim yüz çevirir ve inkâr ederse,",
+  "24": "işte öylesini Allah en büyük azap ile cezalandırır.",
+  "25": "Şüphesiz onların dönüşü sadece bizedir.",
+  "26": "Sonra onların sorguya çekilmesi de sadece bize aittir."
+ },
+ "sahneler": [
+  [
+   0,
+   "/home/claude/stok_sems2/cikti/s2-kum/70899.mp4",
+   0,
+   1
+  ],
+  [
+   1,
+   "/home/claude/stok_gasiye/cikti/g-duman/3068.mp4",
+   4,
+   1
+  ],
+  [
+   2,
+   "/home/claude/stok_sems2/cikti/s2-kum/70899.mp4",
+   12,
+   1
+  ],
+  [
+   3,
+   "/home/claude/stok_tin2/cikti/t2-kuru/89769.mp4",
+   0,
+   1
+  ],
+  [
+   4,
+   "/home/claude/stok_gasiye/cikti/g-lav/262905.mp4",
+   0,
+   1
+  ],
+  [
+   5,
+   "/home/claude/stok_gasiye/cikti/g-kaynar/4433.mp4",
+   0,
+   1
+  ],
+  [
+   6,
+   "/home/claude/stok_gasiye/cikti/g-diken/86847.mp4",
+   4,
+   1
+  ],
+  [
+   7,
+   "/home/claude/stok_gasiye/cikti/g-lav/165042.mp4",
+   0,
+   1
+  ],
+  [
+   8,
+   "/home/claude/stok_sems/cikti/s-kusluk/111508.mp4",
+   0,
+   1
+  ],
+  [
+   9,
+   "/home/claude/stok_sems/cikti/s-orman/189813.mp4",
+   4,
+   1
+  ],
+  [
+   10,
+   "/home/claude/stok_gasiye/cikti/g-cennet/175000.mp4",
+   0,
+   1
+  ],
+  [
+   11,
+   "/home/claude/stok_gasiye/cikti/g-gol/188595.mp4",
+   0,
+   1
+  ],
+  [
+   12,
+   "/home/claude/stok_gasiye/cikti/g-cennet/29312.mp4",
+   0,
+   1
+  ],
+  [
+   13,
+   "/home/claude/stok_gasiye/cikti/g-dag/230882.mp4",
+   0,
+   1
+  ],
+  [
+   14,
+   "/home/claude/stok_tin/cikti/t-damla/199596.mp4",
+   0,
+   1.6
+  ],
+  [
+   15,
+   "/home/claude/stok_sems/cikti/s-gok/9825.mp4",
+   4,
+   1
+  ],
+  [
+   16,
+   "/home/claude/stok_gasiye/cikti/g-hali/114984.mp4",
+   0,
+   1
+  ],
+  [
+   17,
+   "/home/claude/stok_sems2/cikti/s2-deve/112040.mp4",
+   0,
+   1
+  ],
+  [
+   18,
+   "/home/claude/stok_tin2/cikti/t2-isik/37900.mp4",
+   0,
+   1
+  ],
+  [
+   19,
+   "/home/claude/stok_gasiye/cikti/g-dag/22512.mp4",
+   0,
+   1
+  ],
+  [
+   20,
+   "/home/claude/stok_sems2/cikti/s2-col/26085.mp4",
+   10,
+   1
+  ],
+  [
+   21,
+   "/home/claude/stok_sems/cikti/s-gunes/254870.mp4",
+   2,
+   1
+  ],
+  [
+   22,
+   "/home/claude/stok_sems/cikti/s-dere/186415.mp4",
+   8,
+   1
+  ],
+  [
+   23,
+   "/home/claude/stok_sems2/cikti/s2-kum/70899.mp4",
+   8,
+   1
+  ],
+  [
+   24,
+   "/home/claude/stok_gasiye/cikti/g-duman/3068.mp4",
+   6.5,
+   1
+  ],
+  [
+   25,
+   "/home/claude/stok_sems2/cikti/s2-col/147663.mp4",
+   0,
+   1
+  ],
+  [
+   26,
+   "/home/claude/stok_sems/cikti/s-gece/22555.mp4",
+   0,
+   1
+  ],
+  [
+   "T122.4",
+   "/home/claude/stok_sems2/cikti/s2-deve/112043.mp4",
+   0,
+   1
+  ]
+ ],
+ "parcalar": {
+  "1": [
+   [
+    "(Resulüm!) Dehşeti her şeyi kaplayan",
+    4.85
+   ],
+   [
+    "kıyametin haberi sana geldi mi?",
+    6.6
+   ]
+  ],
+  "2": [
+   [
+    "O gün bir takım yüzler",
+    8.6
+   ],
+   [
+    "zelildir,",
+    11.55
+   ]
+  ],
+  "3": [
+   [
+    "durmadan çalışır, (fakat boşuna) yorulur.",
+    13.2
+   ]
+  ],
+  "4": [
+   [
+    "Kızgın ateşe girer.",
+    17.35
+   ]
+  ],
+  "5": [
+   [
+    "Onlara kaynar su pınarından içirilir.",
+    20.55
+   ]
+  ],
+  "6": [
+   [
+    "Onlar için kuru dikenden başka yemek yoktur,",
+    24.05
+   ]
+  ],
+  "7": [
+   [
+    "o ise ne besler",
+    30.3
+   ],
+   [
+    "ne de açlığı giderir.",
+    32.3
+   ]
+  ],
+  "8": [
+   [
+    "O gün bir takım yüzler de vardır ki, mutludurlar,",
+    36.05
+   ]
+  ],
+  "9": [
+   [
+    "(dünyadaki) çabalarından hoşnut olmuşlardır.",
+    41.25
+   ]
+  ],
+  "10": [
+   [
+    "Yüce bir cennettedirler.",
+    44.15
+   ]
+  ],
+  "11": [
+   [
+    "Orada boş bir söz işitmezler.",
+    47.75
+   ]
+  ],
+  "12": [
+   [
+    "Orada (cennette) devamlı akan bir pınar,",
+    51.5
+   ]
+  ],
+  "13": [
+   [
+    "yükseltilmiş tahtlar,",
+    55.7
+   ]
+  ],
+  "14": [
+   [
+    "konulmuş kadehler,",
+    59.65
+   ]
+  ],
+  "15": [
+   [
+    "sıra sıra dizilmiş yastıklar,",
+    63.85
+   ]
+  ],
+  "16": [
+   [
+    "serilmiş halılar vardır.",
+    66.2
+   ]
+  ],
+  "17": [
+   [
+    "(İnsanlar) bakmazlar mı",
+    70.4
+   ],
+   [
+    "devenin nasıl yaratıldığına?",
+    73.4
+   ]
+  ],
+  "18": [
+   [
+    "Göğe,",
+    76.55
+   ],
+   [
+    "nasıl yükseltilmiş?",
+    81.1
+   ]
+  ],
+  "19": [
+   [
+    "Dağlara,",
+    83.25
+   ],
+   [
+    "nasıl dikilmiş?",
+    84.95
+   ]
+  ],
+  "20": [
+   [
+    "Yeryüzüne,",
+    86.75
+   ],
+   [
+    "nasıl yayılmış?",
+    88.55
+   ]
+  ],
+  "21": [
+   [
+    "O halde (Resulüm), öğüt ver. Çünkü sen ancak öğüt vericisin.",
+    90.05
+   ]
+  ],
+  "22": [
+   [
+    "Onların üzerinde bir zorba değilsin.",
+    97.15
+   ]
+  ],
+  "23": [
+   [
+    "Ancak kim yüz çevirir",
+    101.35
+   ],
+   [
+    "ve inkâr ederse,",
+    104.35
+   ]
+  ],
+  "24": [
+   [
+    "işte öylesini Allah en büyük azap ile cezalandırır.",
+    105.45
+   ]
+  ],
+  "25": [
+   [
+    "Şüphesiz onların dönüşü sadece bizedir.",
+    110.05
+   ]
+  ],
+  "26": [
+   [
+    "Sonra onların sorguya çekilmesi de sadece bize aittir.",
+    115.75
+   ]
+  ]
+ },
+ "yanki": 0.32,
+ "tefekkur": {
+  "sure": 9.5,
+  "satirlar": [
+   [
+    "Deve, on dakika içinde 100 litreden fazla su içebilir.",
+    0.8
+   ],
+   [
+    "Hörgücünde su değil yağ saklar; kan hücreleri oval olduğu için bu kadar suyla patlamaz.",
+    3.4
+   ],
+   [
+    "“Devenin nasıl yaratıldığına bakmazlar mı?” (Gâşiye, 17)",
+    6.0
+   ]
+  ]
+ }
+}
