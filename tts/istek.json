@@ -1,25 +1,44 @@
 {
- "no": 21,
- "not": "Risale'den 1000 Kelime – Bölüm 26 ve 30",
+ "no": 22,
+ "not": "Bacanak 2 – Bu Sefer Kapımı O Çaldı (Schedar, satır satır)",
  "deneme": 3,
- "bekle": 20,
+ "bekle": 5,
  "modeller": [
-  "gemini-3.8-flash-tts"
+  "gemini-3.8-flash-tts",
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts"
  ],
+ "stil_yeri": "yok",
  "sesler": {
-  "tr": "Bodi"
+  "tr": "Schedar"
  },
  "stiller": {
-  "tr": "Risale-i Nur dersi okuyan, ağırbaşlı ve huzurlu bir hoca gibi oku. Ses sıcak, derin ve sakin olsun, acele etme. Osmanlıca kelimeleri doğru ve özenle telaffuz et: şapkalı harfleri uzat (â, î, û). Her kelimeyi söyledikten sonra dinleyen aklına yerleştirsin diye kısa bir ara ver, sonra anlamını yumuşak ve açık bir sesle söyle. Her satırın sonunda iki saniye sus. Giriş ve kapanışı samimi, davet eden bir tonla oku. Aşağıdaki metni, bu talimatları okumadan, sadece metnin kendisini seslendir:"
+  "tr": ""
  },
  "satirlar": [
   {
    "kim": "tr",
-   "metin": "Risale'den bin kelime. Yirmi altıncı bölüm.\n\nVesvese... Kalbe gelen kötü düşünce.\n\nTefekkür... Derin düşünme.\n\nTezekkür... Hatırlama, öğüt alma.\n\nTesbih... Allah'ı her eksiklikten uzak bilme.\n\nTahmîd... Allah'a hamd etme.\n\nTekbîr... Allah'ı yüceltme.\n\nMünâcât... Allah'a yalvarış.\n\nTazarru... Yalvarıp yakarma.\n\nİstiğfar... Bağışlanma dileme.\n\nMağfiret... Bağışlama.\n\nTekrar et, aklında kalsın. Yirmi yedinci bölümde görüşmek üzere."
+   "metin": "Sabah kapı çalındı… Kapıda bacanağım! Elinde sıcak simit."
   },
   {
    "kim": "tr",
-   "metin": "Risale'den bin kelime. Otuzuncu bölüm.\n\nRahîm... Çok merhametli.\n\nAlîm... Her şeyi bilen.\n\nHâkim... Hüküm sahibi.\n\nİsraf... Gereksiz harcama.\n\nKibir... Büyüklenme.\n\nHiddet... Öfke, şiddet.\n\nZikir... Allah'ı anma.\n\nMânâ... Anlam.\n\nDâr-ı bekâ... Sonsuzluk yurdu, âhiret.\n\nDâr-ı fenâ... Geçici dünya.\n\nTekrar et, aklında kalsın. Otuz birinci bölümde görüşmek üzere."
+   "metin": "\"Hayırdır?\" dedim. \"Hiç,\" dedi, \"seni Allah için seviyorum, görmeye geldim.\""
+  },
+  {
+   "kim": "tr",
+   "metin": "Peygamber Efendimiz anlatıyor:"
+  },
+  {
+   "kim": "tr",
+   "metin": "Bir adam, başka bir köydeki kardeşini ziyarete gitti. Allah, yolunun üzerine bir melek görevlendirdi. Melek sordu: \"Ondan elde etmek istediğin bir menfaatin mi var?\" \"Hayır,\" dedi, \"ben onu sırf Allah için seviyorum.\" Melek dedi ki: \"Sen onu nasıl seviyorsan, Allah da seni öyle seviyor. Ben bu müjdeyi vermek için Allah'ın sana gönderdiği elçiyim.\""
+  },
+  {
+   "kim": "tr",
+   "metin": "Bir kapı çalmak… ve Allah'ın sevgisini kazanmak."
+  },
+  {
+   "kim": "tr",
+   "metin": "Bugün sen kimin kapısını çalacaksın? Yoruma yaz."
   }
  ]
 }
