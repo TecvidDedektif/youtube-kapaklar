@@ -1,6 +1,6 @@
 {
- "no": 24,
- "not": "Garaj sohbet daveti (Schedar, tek istek)",
+ "no": 25,
+ "not": "Garaj sohbet daveti v2 (Schedar, gerçek sesli sürüm, Risale-i Nur)",
  "deneme": 3,
  "bekle": 5,
  "modeller": [
@@ -18,7 +18,7 @@
  "satirlar": [
   {
    "kim": "tr",
-   "metin": "Garajda Kur'an mı okunur? Okunur… hem de her Cuma!\n\nGündüz burada arabalar tamir ediliyor.\n\nHakan abi diyor ki: \"Dünya için çalışıyoruz, ama ahiretimiz için de bir şey yapmamız lazım.\"\n\nAkşam olunca kepenkler iner, çaylar demlenir, Kur'an açılır.\n\nPeygamber Efendimiz buyuruyor:\n\n\"Sizin en hayırlınız, Kur'an'ı öğrenen ve öğretendir.\"\n\nRıza abi ne güzel söylüyor: \"Mekân önemli değil; önemli olan bir araya gelmek.\"\n\nHer Cuma, saat yedi buçukta Garage De Tulp'tayız. Kur'an'ı birlikte okuyor, birlikte anlıyoruz. Sen de gel!"
+   "metin": "Garajda Kur'an mı okunur? Okunur… hem de her Cuma!\n\nGündüz burada arabalar tamir ediliyor.\n\nHakan abi diyor ki:\n\nAkşam olunca kepenkler iner, çaylar demlenir; Kur'an ve Risale-i Nur açılır.\n\nPeygamber Efendimiz buyuruyor:\n\n\"Sizin en hayırlınız, Kur'an'ı öğrenen ve öğretendir.\"\n\nRıza abi ne güzel söylüyor:\n\nHer Cuma, saat yedi buçukta Garaj De Tulp'tayız. Kur'an'ı ve Risale-i Nur'u birlikte okuyor, birlikte anlıyoruz. Sen de gel!"
   }
  ]
 }
