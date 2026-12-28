@@ -1,0 +1,332 @@
+{
+ "sure_ad": "Şems Sûresi",
+ "kari": "Mansûr es-Sâlimî",
+ "ses_son": 77.2,
+ "okuma_son": 75.6,
+ "ayet_bas": [
+  4.75,
+  7.65,
+  10.95,
+  15.2,
+  18.8,
+  24.4,
+  27.3,
+  31.25,
+  36.05,
+  40.55,
+  45.3,
+  49.85,
+  54.05,
+  60.75,
+  71.45
+ ],
+ "besmele": [
+  1.5,
+  4.4
+ ],
+ "meal": {
+  "1": "Güneşe ve kuşluk vaktindeki aydınlığına,",
+  "2": "Güneşi takip ettiğinde Ay’a,",
+  "3": "Onu açığa çıkardığında gündüze,",
+  "4": "Onu örttüğünde geceye,",
+  "5": "Gökyüzüne ve onu bina edene,",
+  "6": "Yere ve onu yapıp döşeyene,",
+  "7": "Nefse ve ona birtakım kabiliyetler verene,",
+  "8": "Sonra da ona iyilik ve kötülükleri ilham edene yemin ederim ki,",
+  "9": "Nefsini kötülüklerden arındıran kurtuluşa ermiştir.",
+  "10": "Onu kötülüklere gömen de ziyan etmiştir.",
+  "11": "Semud kavmi azgınlığı yüzünden (Allah’ın elçisini) yalanladı.",
+  "12": "Onların en bedbahtı (deveyi kesmek için) atıldığında,",
+  "13": "Allah’ın Resulü onlara: “Allah’ın devesine ve onun su hakkına dokunmayın!” dedi.",
+  "14": "Ama onlar, onu yalanladılar ve deveyi kestiler. Bunun üzerine Rableri, günahları sebebiyle onlara büyük bir felaket gönderdi ve hepsini helak etti.",
+  "15": "(Allah, bu şekilde azap etmenin) akıbetinden korkacak değil ya!"
+ },
+ "sahneler": [
+  [
+   0,
+   "/home/claude/stok_sems2/cikti/s2-col/26085.mp4",
+   2,
+   1
+  ],
+  [
+   1,
+   "/home/claude/stok_sems/cikti/s-gunes/254870.mp4",
+   0,
+   1
+  ],
+  [
+   2,
+   "/home/claude/stok_sems/cikti/s-ay/46260.mp4",
+   10,
+   1
+  ],
+  [
+   3,
+   "/home/claude/stok_sems2/cikti/s2-gunes2/43405.mp4",
+   2,
+   1
+  ],
+  [
+   4,
+   "/home/claude/stok_sems/cikti/s-gece/22555.mp4",
+   0,
+   1
+  ],
+  [
+   5,
+   "/home/claude/stok_sems/cikti/s-gok/9825.mp4",
+   0,
+   1
+  ],
+  [
+   6,
+   "/home/claude/stok_sems/cikti/s-yer/228140.mp4",
+   0,
+   1
+  ],
+  [
+   7,
+   "/home/claude/stok_sems/cikti/s-orman/189813.mp4",
+   0,
+   1
+  ],
+  [
+   8,
+   "/home/claude/stok_sems/cikti/s-kusluk/111508.mp4",
+   0,
+   1
+  ],
+  [
+   9,
+   "/home/claude/stok_sems/cikti/s-dere/186415.mp4",
+   0,
+   1
+  ],
+  [
+   10,
+   "/home/claude/stok_sems2/cikti/s2-camur/189815.mp4",
+   0,
+   1
+  ],
+  [
+   11,
+   "/home/claude/stok_sems/cikti/s-alula/137573.mp4",
+   0,
+   1
+  ],
+  [
+   12,
+   "/home/claude/stok_sems2/cikti/s2-deve/112040.mp4",
+   0,
+   1
+  ],
+  [
+   13,
+   "/home/claude/stok_sems2/cikti/s2-deve/112043.mp4",
+   0,
+   1
+  ],
+  [
+   "T57.0",
+   "/home/claude/stok_sems2/cikti/s2-deve-su/227967.mp4",
+   0,
+   1
+  ],
+  [
+   14,
+   "/home/claude/stok_sems2/cikti/s2-kum/70899.mp4",
+   0,
+   1
+  ],
+  [
+   "T63.6",
+   "/home/claude/stok_sems2/cikti/s2-simsek/226276.mp4",
+   12,
+   1
+  ],
+  [
+   "T68.8",
+   "/home/claude/stok_sems2/cikti/s2-kum/37.mp4",
+   0,
+   1
+  ],
+  [
+   15,
+   "/home/claude/stok_sems2/cikti/s2-col/147663.mp4",
+   0,
+   1
+  ],
+  [
+   "T75.8",
+   "/home/claude/stok_sems/cikti/s-gunes/370881.mp4",
+   10,
+   1
+  ]
+ ],
+ "parcalar": {
+  "1": [
+   [
+    "Güneşe ve kuşluk vaktindeki aydınlığına,",
+    4.75
+   ]
+  ],
+  "2": [
+   [
+    "Güneşi takip ettiğinde Ay’a,",
+    7.65
+   ]
+  ],
+  "3": [
+   [
+    "Onu açığa çıkardığında gündüze,",
+    10.95
+   ]
+  ],
+  "4": [
+   [
+    "Onu örttüğünde geceye,",
+    15.2
+   ]
+  ],
+  "5": [
+   [
+    "Gökyüzüne",
+    18.8
+   ],
+   [
+    "ve onu bina edene,",
+    21.9
+   ]
+  ],
+  "6": [
+   [
+    "Yere",
+    24.4
+   ],
+   [
+    "ve onu yapıp döşeyene,",
+    25.15
+   ]
+  ],
+  "7": [
+   [
+    "Nefse",
+    27.3
+   ],
+   [
+    "ve ona birtakım kabiliyetler verene,",
+    28.1
+   ]
+  ],
+  "8": [
+   [
+    "Sonra da ona",
+    31.25
+   ],
+   [
+    "iyilik ve kötülükleri ilham edene yemin ederim ki,",
+    32.8
+   ]
+  ],
+  "9": [
+   [
+    "Nefsini kötülüklerden arındıran",
+    36.05
+   ],
+   [
+    "kurtuluşa ermiştir.",
+    38.0
+   ]
+  ],
+  "10": [
+   [
+    "Onu kötülüklere gömen de",
+    40.55
+   ],
+   [
+    "ziyan etmiştir.",
+    42.4
+   ]
+  ],
+  "11": [
+   [
+    "Semud kavmi azgınlığı yüzünden",
+    45.3
+   ],
+   [
+    "(Allah’ın elçisini) yalanladı.",
+    47.1
+   ]
+  ],
+  "12": [
+   [
+    "Onların en bedbahtı",
+    49.85
+   ],
+   [
+    "(deveyi kesmek için) atıldığında,",
+    51.85
+   ]
+  ],
+  "13": [
+   [
+    "Allah’ın Resulü onlara:",
+    54.05
+   ],
+   [
+    "“Allah’ın devesine",
+    57.35
+   ],
+   [
+    "ve onun su hakkına dokunmayın!” dedi.",
+    58.45
+   ]
+  ],
+  "14": [
+   [
+    "Ama onlar, onu yalanladılar",
+    60.75
+   ],
+   [
+    "ve deveyi kestiler.",
+    62.5
+   ],
+   [
+    "Bunun üzerine Rableri,",
+    63.8
+   ],
+   [
+    "günahları sebebiyle onlara büyük bir felaket gönderdi",
+    65.7
+   ],
+   [
+    "ve hepsini helak etti.",
+    69.0
+   ]
+  ],
+  "15": [
+   [
+    "(Allah, bu şekilde azap etmenin) akıbetinden korkacak değil ya!",
+    71.45
+   ]
+  ]
+ },
+ "yanki": 0.32,
+ "tefekkur": {
+  "sure": 9.5,
+  "satirlar": [
+   [
+    "Güneş her saniye yaklaşık 4 milyon ton kütlesini ışığa ve ısıya çevirir.",
+    0.8
+   ],
+   [
+    "Bu ışık, 150 milyon kilometreyi yaklaşık 8 dakikada aşıp yeryüzüne ulaşır.",
+    3.4
+   ],
+   [
+    "“Güneşe ve kuşluk vaktindeki aydınlığına…” (Şems, 1)",
+    6.0
+   ]
+  ]
+ }
+}

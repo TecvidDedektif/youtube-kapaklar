@@ -16,8 +16,10 @@ SES_SON = AYAR['ses_son']      # kayıttan alınacak son an
 BAS = [b + OFF for b in AYAR['ayet_bas']]; N = len(BAS)
 BESMELE = [x + OFF for x in AYAR['besmele']] if AYAR.get('besmele') else None
 OKUMA_SON = AYAR['okuma_son'] + OFF
+TEF = AYAR.get('tefekkur')     # isteğe bağlı: okuma bitince "Âfâkta bir tefekkür" kartı (bilgi satırları + âyet)
+TF = TEF['sure'] if TEF else 0
 SON = SES_SON + OFF            # bitiş kartı başlangıcı
-TOPLAM = SON + 5.5
+TOPLAM = SON + 5.5 + TF
 NAKARAT = set(AYAR.get('nakarat', []))
 NAK_SIRA = {v: i + 1 for i, v in enumerate(sorted(NAKARAT))}
 MEAL = {int(k): v for k, v in AYAR['meal'].items()}
@@ -211,6 +213,22 @@ def buyuk_katman(m, renk=BEYAZ):
 def parca_ciz(c, t, m, a, b, renk=BEYAZ):
     al = min(1.0, (t - (a - 0.12)) / 0.22, (b - 0.12 - t) / 0.16)
     if al > 0: c.set_source_surface(buyuk_katman(m, renk), 0, 0); c.paint_with_alpha(ease(al))
+def tefekkur_ciz(c, t, t0):
+    """başlık, bilgi satırları sırayla belirir, en sonda âyet altın renkte; kart TF saniye sürer"""
+    t1 = t0 + TF - 0.4
+    if not (t0 - 0.1 < t < t1 + 0.6): return
+    cik = 1 - seg(t, t1 - 0.5, t1)
+    c.save(); c.set_source_rgba(0, 0, 0, 0.55 * seg(t, t0, t0 + 0.6) * cik); c.paint(); c.restore()
+    golgeli(c, TEF.get('baslik', 'ÂFÂKTA BİR TEFEKKÜR'), W / 2, 300, 48, ALTIN, seg(t, t0, t0 + 0.6) * cik, serif=False, kalin=True)
+    satirlar = TEF['satirlar']; y = 450
+    for i, (m, ts) in enumerate(satirlar):
+        al = seg(t, t0 + ts, t0 + ts + 0.7) * cik
+        boy = 66 if i < len(satirlar) - 1 else 58
+        renk = ALTIN if i == len(satirlar) - 1 else BEYAZ
+        for l in satirla(c, m, boy, 1450):
+            if al > 0: c.save(); c.translate(0, (1 - ease(min(1, al))) * 18); golgeli(c, ' '.join(l), W / 2, y, boy, renk, al, italik=(i == len(satirlar) - 1)); c.restore()
+            y += boy * 1.32
+        y += 46
 def ciz(t):
     s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H); c = cairo.Context(s)
     c.set_source_surface(VINYET, 0, 0); c.paint()
@@ -242,8 +260,10 @@ def ciz(t):
             al = min(1.0, (t - (a - 0.2)) / 0.5, (b + 0.15 - t) / 0.45)
             if nk and al > 0:
                 golgeli(c, f'{NAK_SIRA[v]} / {len(NAKARAT)}', W - 70, 82, 30, ALTIN, al, serif=False, kalin=True, hiza='sag')
+    # tefekkür kartı
+    if TEF: tefekkur_ciz(c, t, OKUMA_SON + 0.6)
     # bitiş
-    ae = seg(t, OKUMA_SON + 0.8, OKUMA_SON + 2.0)
+    ae = seg(t, OKUMA_SON + 0.8 + TF, OKUMA_SON + 2.0 + TF)
     if ae:
         golgeli(c, 'Sadakallâhü’l-azîm', W / 2, H / 2 - 40, 84, BEYAZ, ae)
         if LOGO:

@@ -127,3 +127,14 @@ Büyük harf **Bebas Neue** (OFL, `yazi-tipleri/`), beyaz, ekranın ortasında; 
 - `kisa.json` içinde `"tarz": "buyuk"` short'u da aynı tarza çevirir.
 - Rahmân: `ornek-veri/hazirla_rahman.py` parçaları saniyeye değil Arapça kelime sırasına bağlar (`"|3 metin"` = 3. kelimeden itibaren), zamanı kendisi hizalar. Yeni sûrelerde bu yol tercih edilir. Nakarat altın renkte, sağ üstte sayaçla çıkar.
 - Telif: Salam Network, Mansûr es-Sâlimî'nin Rahmân kaydına bildirim koyuyor (27 Aralık 2026: yayını engellemiyor, geliri etkileyebilir). Yükleyince Studio'da Claims sayfasına bakılır.
+
+## Tefekkür kartı (28 Aralık 2026, Şems ile başladı)
+
+`ayar.json` içine isteğe bağlı `tefekkur` eklenirse okuma bitince "ÂFÂKTA BİR TEFEKKÜR" kartı çıkar (sesi yok, yazılar sırayla belirir), sonra "Sadakallâhü'l-azîm" gelir:
+
+```json
+"tefekkur": {"sure": 9.5, "satirlar": [["bilgi cümlesi", 0.8], ["ikinci bilgi", 3.4], ["“âyet…” (Sûre, N)", 6.0]]}
+```
+
+Son satır altın renkte ve italik yazılır. Bilgiler doğrulanmış, sade cümleler olur. Örnek: `ornek-veri/ayar_sems.json`.
+Sahneler âyetin anlattığı şeye tam oturtulur (güneş → güneş, ay → ay); sahne değişimi âyet sınırında olur.
