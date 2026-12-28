@@ -1,6 +1,6 @@
 {
- "no": 20,
- "not": "Bacanak sürpriz videosu – 7 cümle tek istekte (Schedar)",
+ "no": 21,
+ "not": "Bacanak videosu – son cümle tekrar (bacanağım net)",
  "deneme": 3,
  "bekle": 5,
  "modeller": [
@@ -8,16 +8,17 @@
   "gemini-2.5-flash-preview-tts",
   "gemini-2.5-pro-preview-tts"
  ],
+ "stil_yeri": "yok",
  "sesler": {
   "tr": "Schedar"
  },
  "stiller": {
-  "tr": "Aşağıdaki Türkçe metni sıcak, samimi, hafif gülümseyen bir anlatıcı sesiyle, akıcı ve canlı bir tempoda oku. Her cümleden sonra kısa bir nefes payı bırak. Hadis kısmını saygılı ve biraz daha ağır oku. Sadece metni oku, bu talimatı okuma."
+  "tr": ""
  },
  "satirlar": [
   {
    "kim": "tr",
-   "metin": "Geçen sefer çağırdığım arkadaş gelmedi… Bu sefer bacanağımın kapısını çaldım.\n\nKapıyı açtı, \"Bekle,\" dedi, \"montumu alıyorum!\"\n\nYolda bir muhabbet, medresede bir çay… Kardeşle her yol güzel.\n\nPeygamber Efendimiz haber veriyor:\n\nAllah kıyamet günü şöyle buyurur: \"Benim celâlim için birbirini sevenler nerede? Bugün, benim gölgemden başka hiçbir gölgenin olmadığı günde, onları kendi gölgemde gölgelendireceğim.\"\n\nBir sohbet, bir selfie… ve Allah için bir kardeşlik.\n\nGeldiğin için Allah razı olsun bacanağım. Sen de bu akşam bir kardeşini sohbete götür."
+   "metin": "Geldiğin için Allah razı olsun, ba-ca-na-ğım! Sen de bu akşam bir kardeşini sohbete götür."
   }
  ]
 }
