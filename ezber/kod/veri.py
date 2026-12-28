@@ -1,0 +1,62 @@
+# her bölüm: âyet, durak no'ları, TR, NL
+P={
+'kursi':dict(ad='Âyetü’l-Kürsî · Bakara 255',pill='سُورَةُ الْبَقَرَةِ',tek=3,son=2,U=[
+ ('2:255',[0],"Allah, O’ndan başka ilâh yoktur. O, Hayy’dır, Kayyûm’dur.","Allah, er is geen god dan Hij, de Levende, de Zelfstandige."),
+ ('2:255',[1],"O’nu ne uyuklama tutar ne de uyku.","Sluimer noch slaap krijgt vat op Hem."),
+ ('2:255',[2],"Göklerdeki her şey, yerdeki her şey O’nundur.","Aan Hem behoort wat in de hemelen en wat op de aarde is."),
+ ('2:255',[3],"İzni olmadan O’nun katında kim şefaat edebilir?","Wie kan bij Hem voorspraak doen zonder Zijn toestemming?"),
+ ('2:255',[4],"O, kullarının önlerindekini de arkalarındakini de bilir.","Hij weet wat vóór hen is en wat achter hen is."),
+ ('2:255',[5],"Onlar O’nun ilminden, O’nun dilediği kadarından başka hiçbir şeyi kavrayamazlar.","En zij omvatten niets van Zijn kennis, behalve wat Hij wil."),
+ ('2:255',[6],"O’nun kürsüsü gökleri ve yeri kaplamıştır. Onları koruyup gözetmek O’na zor gelmez.","Zijn Zetel omvat de hemelen en de aarde, en het waken over beide vermoeit Hem niet."),
+ ('2:255',[7],"O, yücedir, büyüktür.","Hij is de Verhevene, de Geweldige.")],
+ B=[((0,1),2),((2,3),2),((0,1,2,3),1),((4,5),2),((6,7),2),((4,5,6,7),1)]),
+'amener':dict(ad='Âmenerrasûlü · Bakara 285–286',pill='سُورَةُ الْبَقَرَةِ',tek=3,son=2,U=[
+ ('2:285',[0],"Peygamber, Rabbinden kendisine indirilene iman etti, müminler de iman ettiler.","De Boodschapper gelooft in wat van zijn Heer naar hem is neergezonden, en ook de gelovigen."),
+ ('2:285',[1],"Her biri Allah’a, meleklerine, kitaplarına ve peygamberlerine iman etti. “O’nun peygamberlerinden hiçbiri arasında ayırım yapmayız.”","Allen geloven in Allah, Zijn engelen, Zijn boeken en Zijn boodschappers: “Wij maken geen onderscheid tussen Zijn boodschappers.”"),
+ ('2:285',[2],"Dediler ki: “İşittik, itaat ettik. Rabbimiz, affını dileriz! Dönüş ancak sanadır.”","Zij zeggen: “Wij horen en gehoorzamen. Vergeef ons, onze Heer! Tot U is de terugkeer.”"),
+ ('2:286',[0],"Allah hiç kimseye gücünün yettiğinden fazlasını yüklemez.","Allah belast niemand boven zijn vermogen."),
+ ('2:286',[1],"Herkesin kazandığı iyilik kendi lehine, işlediği kötülük kendi aleyhinedir.","Het goede dat men doet is in zijn voordeel, het kwade dat men doet is in zijn nadeel."),
+ ('2:286',[2],"Rabbimiz! Unutur veya yanılırsak bizi sorumlu tutma.","Onze Heer, reken het ons niet aan als wij vergeten of fouten maken."),
+ ('2:286',[3],"Rabbimiz! Bizden öncekilere yüklediğin gibi bize ağır bir yük yükleme.","Onze Heer, leg ons geen zware last op, zoals U die oplegde aan wie vóór ons waren."),
+ ('2:286',[4],"Rabbimiz! Gücümüzün yetmediğini bize yükleme. Bizi affet, bizi bağışla, bize acı!","Onze Heer, leg ons niet op wat wij niet kunnen dragen. Scheld ons kwijt, vergeef ons en wees ons genadig."),
+ ('2:286',[5],"Sen bizim Mevlâmızsın. Kâfirler topluluğuna karşı bize yardım et!","U bent onze Beschermer. Help ons tegen het ongelovige volk.")],
+ B=[((0,1,2),2),((3,4),1),((5,6),1),((7,8),1),((3,4,5,6,7,8),1)]),
+'bakara':dict(ad='Elif Lâm Mîm · Bakara 1–5',pill='سُورَةُ الْبَقَرَةِ',tek=3,son=3,bes=1,U=[
+ ('2:1',[0],"Elif, Lâm, Mîm.","Alif, Lâm, Mîm."),
+ ('2:2',[0,1],"İşte o kitap; onda asla şüphe yoktur. O, takvâ sahipleri için bir yol göstericidir.","Dit is het Boek, waaraan geen twijfel is, een leidraad voor de godvrezenden."),
+ ('2:3',[0],"Onlar gayba inanırlar, namazı dosdoğru kılarlar, kendilerine verdiğimiz rızıktan Allah yolunda harcarlar.","Zij die in het verborgene geloven, het gebed verrichten en uitgeven van wat Wij hun hebben geschonken."),
+ ('2:4',[0],"Onlar sana indirilene de senden önce indirilenlere de inanırlar; âhirete de kesin olarak iman ederler.","En zij die geloven in wat naar jou en in wat vóór jou is neergezonden, en die zeker zijn van het Hiernamaals."),
+ ('2:5',[0],"İşte onlar Rablerinden gelen bir hidayet üzeredirler. Kurtuluşa erenler de işte onlardır.","Zij zijn het die de leiding van hun Heer volgen, en zij zijn het die welslagen.")],
+ B=[((0,1),2),((0,1,2),2),((3,4),2)]),
+'hasr':dict(ad='Hüvallâhüllezî · Haşr 22–24',pill='سُورَةُ الْحَشْرِ',tek=4,son=3,U=[
+ ('59:22',[0],"O, kendisinden başka ilâh olmayan Allah’tır. Görülmeyeni ve görüleni bilendir. O, Rahmân’dır, Rahîm’dir.","Hij is Allah, buiten Wie er geen god is, de Kenner van het verborgene en het zichtbare. Hij is de Barmhartige, de Genadevolle."),
+ ('59:23',[0],"O, kendisinden başka ilâh olmayan Allah’tır: Melik, Kuddûs, Selâm, Mü’min, Müheymin, Azîz, Cebbâr, Mütekebbir’dir.","Hij is Allah, buiten Wie er geen god is: de Koning, de Heilige, de Vrede, de Schenker van veiligheid, de Bewaker, de Almachtige, de Dwingende, de Majesteitelijke."),
+ ('59:23',[1],"Allah, onların ortak koştukları şeylerden münezzehtir.","Verheven is Allah boven wat zij aan Hem toekennen."),
+ ('59:24',[0],"O, yaratan, yoktan var eden, şekil veren Allah’tır. En güzel isimler O’nundur.","Hij is Allah, de Schepper, de Voortbrenger, de Vormgever. Aan Hem behoren de mooiste namen."),
+ ('59:24',[1],"Göklerde ve yerde olanlar O’nu tesbih eder. O, Azîz’dir, Hakîm’dir.","Wat in de hemelen en op de aarde is, prijst Hem. Hij is de Almachtige, de Alwijze.")],
+ B=[((1,2),2),((0,1,2),2),((3,4),2)]),
+'imran':dict(ad='Kulillâhümme · Âl-i İmrân 26–27',pill='سُورَةُ اٰلِ عِمْرٰنَ',tek=4,son=2,U=[
+ ('3:26',[0],"De ki: “Ey mülkün sahibi Allah’ım! Sen mülkü dilediğine verirsin, dilediğinden de çekip alırsın.”","Zeg: “O Allah, Bezitter van de heerschappij! U geeft de heerschappij aan wie U wilt en U ontneemt haar aan wie U wilt.”"),
+ ('3:26',[1],"“Dilediğini yüceltir, dilediğini alçaltırsın. Her türlü iyilik senin elindedir.”","“U verheft wie U wilt en U vernedert wie U wilt. In Uw hand is het goede.”"),
+ ('3:26',[2],"“Şüphesiz sen her şeye kadirsin.”","“Voorwaar, U bent tot alles in staat.”"),
+ ('3:27',[0],"“Geceyi gündüze katarsın, gündüzü de geceye katarsın.”","“U laat de nacht overgaan in de dag en U laat de dag overgaan in de nacht.”"),
+ ('3:27',[1],"“Ölüden diriyi çıkarırsın, diriden de ölüyü çıkarırsın.”","“U brengt het levende voort uit het dode en U brengt het dode voort uit het levende.”"),
+ ('3:27',[2],"“Dilediğine de hesapsız rızık verirsin.”","“En U voorziet wie U wilt, zonder afrekening.”")],
+ B=[((0,1),1),((0,1,2),2),((3,4),1),((3,4,5),2)]),
+'tevbe':dict(ad='Lekad câeküm · Tevbe 128–129',pill='سُورَةُ التَّوْبَةِ',tek=5,son=3,U=[
+ ('9:128',[0],"Andolsun, size kendi içinizden öyle bir peygamber gelmiştir ki, sıkıntıya uğramanız ona çok ağır gelir.","Er is tot jullie een Boodschapper uit jullie eigen midden gekomen; het valt hem zwaar als jullie lijden."),
+ ('9:128',[1],"O, size çok düşkün, müminlere karşı çok şefkatli, çok merhametlidir.","Hij is vol zorg voor jullie, en voor de gelovigen liefdevol en barmhartig."),
+ ('9:129',[0],"Yüz çevirirlerse de ki: “Allah bana yeter. O’ndan başka ilâh yoktur. Ben yalnız O’na tevekkül ettim. O, büyük Arş’ın Rabbidir.”","Als zij zich afkeren, zeg dan: “Allah is mij genoeg. Er is geen god dan Hij. Op Hem vertrouw ik, en Hij is de Heer van de geweldige Troon.”")],
+ B=[((0,1),3)]),
+'nur':dict(ad='Allâhü nûru’s-semâvât · Nûr 35',pill='سُورَةُ النُّورِ',tek=3,son=2,U=[
+ ('24:35',[0],"Allah, göklerin ve yerin nurudur.","Allah is het Licht van de hemelen en de aarde."),
+ ('24:35',[1],"O’nun nurunun misali, içinde lamba bulunan bir kandillik gibidir. O lamba bir cam içindedir; o cam da sanki…","Zijn licht is als een nis met een lamp erin. De lamp staat in een glas; het glas is alsof het…"),
+ ('24:35',[2],"…inci gibi parlayan bir yıldızdır. O lamba, doğuya da batıya da ait olmayan mübarek bir ağaçtan, zeytinden yakılır.","…een stralende ster is, ontstoken van een gezegende boom, een olijfboom, niet van het oosten en niet van het westen."),
+ ('24:35',[3],"Onun yağı, kendisine ateş değmese bile neredeyse ışık verir.","Zijn olie geeft bijna licht, ook al heeft geen vuur haar aangeraakt."),
+ ('24:35',[4],"Nur üstüne nurdur.","Licht op licht."),
+ ('24:35',[5],"Allah, dilediği kimseyi nuruna eriştirir.","Allah leidt naar Zijn licht wie Hij wil."),
+ ('24:35',[6],"Allah insanlara misaller verir.","En Allah geeft de mensen gelijkenissen."),
+ ('24:35',[7],"Allah her şeyi hakkıyla bilendir.","En Allah is Alwetend over alle zaken.")],
+ B=[((0,1),1),((1,2),2),((3,4),2),((0,1,2,3,4),1),((5,6,7),2)]),
+}
+BES=('1:1',[0],"Rahmân ve Rahîm olan Allah’ın adıyla.","In de naam van Allah, de Barmhartige, de Genadevolle.")
