@@ -1,24 +1,57 @@
 {
- "no": 21,
- "not": "Bacanak videosu – son cümle tekrar (bacanağım net)",
- "deneme": 3,
+ "no": 20,
+ "not": "Risale'den 1000 Kelime – Bölüm 21-30 (1. bölüm stili)",
+ "deneme": 2,
  "bekle": 5,
  "modeller": [
-  "gemini-3.8-flash-tts",
-  "gemini-2.5-flash-preview-tts",
-  "gemini-2.5-pro-preview-tts"
+  "gemini-3.8-flash-tts"
  ],
- "stil_yeri": "yok",
  "sesler": {
-  "tr": "Schedar"
+  "tr": "Bodi"
  },
  "stiller": {
-  "tr": ""
+  "tr": "Risale-i Nur dersi okuyan, ağırbaşlı ve huzurlu bir hoca gibi oku. Ses sıcak, derin ve sakin olsun, acele etme. Osmanlıca kelimeleri doğru ve özenle telaffuz et: şapkalı harfleri uzat (â, î, û). Her kelimeyi söyledikten sonra dinleyen aklına yerleştirsin diye kısa bir ara ver, sonra anlamını yumuşak ve açık bir sesle söyle. Her satırın sonunda iki saniye sus. Giriş ve kapanışı samimi, davet eden bir tonla oku. Aşağıdaki metni, bu talimatları okumadan, sadece metnin kendisini seslendir:"
  },
  "satirlar": [
   {
    "kim": "tr",
-   "metin": "Geldiğin için Allah razı olsun, ba-ca-na-ğım! Sen de bu akşam bir kardeşini sohbete götür."
+   "metin": "Risale'den bin kelime. Yirmi birinci bölüm.\n\nAcz... Güçsüzlük, çaresizlik.\n\nFakr... İhtiyaç, muhtaçlık.\n\nHulûs... Samimiyet, içtenlik.\n\nİhlâs... Her işi yalnız Allah için yapmak.\n\nİnayet... Allah'ın yardımı, lütfu.\n\nİnsaf... Adalet, vicdanlı davranma.\n\nİstiğna... Kimseye muhtaç olmama.\n\nKanaat... Elindekiyle yetinme.\n\nMihnet... Sıkıntı, eziyet.\n\nMükâfat... Ödül.\n\nTekrar et, aklında kalsın. Yirmi ikinci bölümde görüşmek üzere."
+  },
+  {
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. Yirmi ikinci bölüm.\n\nMücâzat... Ceza.\n\nSehâvet... Cömertlik.\n\nTahammül... Dayanma, katlanma.\n\nTevekkül... Allah'a dayanıp güvenme.\n\nTevâzu... Alçakgönüllülük.\n\nUcub... Kendini beğenme.\n\nRiyâ... Gösteriş.\n\nHased... Çekememezlik.\n\nHırs... Açgözlülük, aşırı istek.\n\nGıybet... Arkadan çekiştirme.\n\nTekrar et, aklında kalsın. Yirmi üçüncü bölümde görüşmek üzere."
+  },
+  {
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. Yirmi üçüncü bölüm.\n\nHüsn-i zan... İyi düşünme, güzel zan.\n\nSû-i zan... Kötü düşünme.\n\nİtminan... Kalbin huzura ermesi.\n\nHidayet... Doğru yolu bulma.\n\nZulmet... Karanlık.\n\nEbedî... Sonsuz.\n\nEzelî... Başlangıcı olmayan.\n\nFânî... Geçici, yok olacak.\n\nHâlık... Yaratıcı.\n\nHakîm... Her işi hikmetli olan.\n\nTekrar et, aklında kalsın. Yirmi dördüncü bölümde görüşmek üzere."
+  },
+  {
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. Yirmi dördüncü bölüm.\n\nKadîr... Her şeye gücü yeten.\n\nBasîr... Her şeyi gören.\n\nSemî... Her şeyi işiten.\n\nVâhid... Bir, tek.\n\nEhad... Eşi benzeri olmayan tek.\n\nSamed... Hiçbir şeye muhtaç olmayan.\n\nKayyûm... Her şeyi ayakta tutan.\n\nTevhid... Allah'ın birliği.\n\nŞirk... Allah'a ortak koşma.\n\nMârifet... Allah'ı tanıma.\n\nTekrar et, aklında kalsın. Yirmi beşinci bölümde görüşmek üzere."
+  },
+  {
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. Yirmi beşinci bölüm.\n\nMuhabbet... Sevgi.\n\nHaşir... Diriliş, toplanma.\n\nUkbâ... Âhiret.\n\nBekâ... Kalıcılık, sonsuzluk.\n\nFenâ... Yok oluş.\n\nMelâike... Melekler.\n\nErvâh... Ruhlar.\n\nCismânî... Bedene ait.\n\nRûhânî... Ruha ait.\n\nLâtife... İnsandaki manevî duygu.\n\nTekrar et, aklında kalsın. Yirmi altıncı bölümde görüşmek üzere."
+  },
+  {
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. Yirmi altıncı bölüm.\n\nVesvese... Kalbe gelen kötü düşünce.\n\nTefekkür... Derin düşünme.\n\nTezekkür... Hatırlama, öğüt alma.\n\nTesbih... Allah'ı her eksiklikten uzak bilme.\n\nTahmîd... Allah'a hamd etme.\n\nTekbîr... Allah'ı yüceltme.\n\nMünâcât... Allah'a yalvarış.\n\nTazarru... Yalvarıp yakarma.\n\nİstiğfar... Bağışlanma dileme.\n\nMağfiret... Bağışlama.\n\nTekrar et, aklında kalsın. Yirmi yedinci bölümde görüşmek üzere."
+  },
+  {
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. Yirmi yedinci bölüm.\n\nHasenât... İyilikler.\n\nSeyyiât... Kötülükler.\n\nEcir... Karşılık, sevap.\n\nMuhâkeme... Akıl yürütme.\n\nBürhan... Kesin delil.\n\nHüccet... Delil, belge.\n\nMânevî... Manaya ait.\n\nMaddî... Maddeye ait.\n\nİhtiyar... Seçme, tercih.\n\nİrade... İsteme gücü.\n\nTekrar et, aklında kalsın. Yirmi sekizinci bölümde görüşmek üzere."
+  },
+  {
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. Yirmi sekizinci bölüm.\n\nCüz'î... Küçük, parçaya ait.\n\nKazâ... Kaderin gerçekleşmesi.\n\nTakdir... Ölçüp biçme.\n\nHâdise... Olay.\n\nKâinat... Evren.\n\nNebâtât... Bitkiler.\n\nHayvânât... Hayvanlar.\n\nEşcâr... Ağaçlar.\n\nEzhâr... Çiçekler.\n\nEsmâr... Meyveler.\n\nTekrar et, aklında kalsın. Yirmi dokuzuncu bölümde görüşmek üzere."
+  },
+  {
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. Yirmi dokuzuncu bölüm.\n\nHubûbât... Tahıllar, taneler.\n\nZerre... En küçük parça.\n\nŞems... Güneş.\n\nKamer... Ay.\n\nNücûm... Yıldızlar.\n\nArz... Yer, dünya.\n\nBahr... Deniz.\n\nSehâb... Bulut.\n\nLütuf... İyilik, ihsan.\n\nRezzâk... Rızık veren.\n\nTekrar et, aklında kalsın. Otuzuncu bölümde görüşmek üzere."
+  },
+  {
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. Otuzuncu bölüm.\n\nRahîm... Çok merhametli.\n\nAlîm... Her şeyi bilen.\n\nHâkim... Hüküm sahibi.\n\nİsraf... Gereksiz harcama.\n\nKibir... Büyüklenme.\n\nHiddet... Öfke, şiddet.\n\nZikir... Allah'ı anma.\n\nMânâ... Anlam.\n\nDâr-ı bekâ... Sonsuzluk yurdu, âhiret.\n\nDâr-ı fenâ... Geçici dünya.\n\nTekrar et, aklında kalsın. Otuz birinci bölümde görüşmek üzere."
   }
  ]
 }
