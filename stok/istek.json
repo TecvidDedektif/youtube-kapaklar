@@ -1,59 +1,44 @@
 {
- "no": 27,
+ "no": 28,
  "istekler": [
   {
-   "ad": "s-gunes",
-   "sorgu": "sun shining sky",
+   "ad": "s2-deve",
+   "sorgu": "camel desert",
+   "adet": 3
+  },
+  {
+   "ad": "s2-deve-su",
+   "sorgu": "camel drinking water",
    "adet": 2
   },
   {
-   "ad": "s-kusluk",
-   "sorgu": "morning sunlight meadow",
-   "adet": 1
-  },
-  {
-   "ad": "s-ay",
-   "sorgu": "full moon rising",
+   "ad": "s2-kum",
+   "sorgu": "sandstorm desert",
    "adet": 2
   },
   {
-   "ad": "s-gunduz",
-   "sorgu": "sunrise timelapse landscape",
+   "ad": "s2-simsek",
+   "sorgu": "lightning storm night",
    "adet": 2
   },
   {
-   "ad": "s-gece",
-   "sorgu": "night falling timelapse",
+   "ad": "s2-hegra",
+   "sorgu": "hegra saudi",
    "adet": 2
   },
   {
-   "ad": "s-gok",
-   "sorgu": "clouds timelapse blue sky",
-   "adet": 1
-  },
-  {
-   "ad": "s-yer",
-   "sorgu": "aerial view plains landscape",
+   "ad": "s2-col",
+   "sorgu": "desert sunset dunes",
    "adet": 2
   },
   {
-   "ad": "s-gol",
-   "sorgu": "calm lake reflection mountains",
+   "ad": "s2-camur",
+   "sorgu": "muddy water",
    "adet": 1
   },
   {
-   "ad": "s-orman",
-   "sorgu": "sun rays forest",
-   "adet": 1
-  },
-  {
-   "ad": "s-dere",
-   "sorgu": "clear mountain stream",
-   "adet": 1
-  },
-  {
-   "ad": "s-alula",
-   "sorgu": "al ula rocks",
+   "ad": "s2-gunes2",
+   "sorgu": "sun flare clouds",
    "adet": 2
   }
  ]
