@@ -1,0 +1,6 @@
+anahtar uzunlugu 53 bas AQ.
+1 tr gemini-2.5-flash-preview-tts sn 5.69
+2 tr gemini-2.5-flash-preview-tts sn 7.29
+3 tr gemini-2.5-flash-preview-tts sn 9.77
+4 tr gemini-2.5-flash-preview-tts sn 9.77
+4 / 4 satir
