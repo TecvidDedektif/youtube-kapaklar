@@ -1,10 +1,10 @@
 {
- "no": 19,
- "not": "Efendimiz'in Tavsiyeleri 4 – İnsanların eziyetine sabır (Öfkelenme kalıbı)",
- "deneme": 3,
+ "no": 20,
+ "not": "Efendimiz'in Tavsiyeleri 4 – İnsanların eziyetine sabır (Öfkelenme kalıbı) – 2.5 flash ile (3.8 günlük kota doldu)",
+ "deneme": 2,
  "bekle": 6,
  "modeller": [
-  "gemini-3.8-flash-tts"
+  "gemini-2.5-flash-preview-tts"
  ],
  "sesler": {
   "hoca": "Schedar",
