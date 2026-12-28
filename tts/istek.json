@@ -1,45 +1,23 @@
 {
- "no": 19,
- "not": "Risale'den 1000 Kelime – Bölüm 14-20 (1. bölüm stili)",
+ "no": 20,
+ "not": "Bacanak sürpriz videosu – 7 cümle tek istekte (Schedar)",
  "deneme": 3,
  "bekle": 5,
  "modeller": [
-  "gemini-3.8-flash-tts"
+  "gemini-3.8-flash-tts",
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts"
  ],
  "sesler": {
-  "tr": "Bodi"
+  "tr": "Schedar"
  },
  "stiller": {
-  "tr": "Risale-i Nur dersi okuyan, ağırbaşlı ve huzurlu bir hoca gibi oku. Ses sıcak, derin ve sakin olsun, acele etme. Osmanlıca kelimeleri doğru ve özenle telaffuz et: şapkalı harfleri uzat (â, î, û). Her kelimeyi söyledikten sonra dinleyen aklına yerleştirsin diye kısa bir ara ver, sonra anlamını yumuşak ve açık bir sesle söyle. Her satırın sonunda iki saniye sus. Giriş ve kapanışı samimi, davet eden bir tonla oku. Aşağıdaki metni, bu talimatları okumadan, sadece metnin kendisini seslendir:"
+  "tr": "Aşağıdaki Türkçe metni sıcak, samimi, hafif gülümseyen bir anlatıcı sesiyle, akıcı ve canlı bir tempoda oku. Her cümleden sonra kısa bir nefes payı bırak. Hadis kısmını saygılı ve biraz daha ağır oku. Sadece metni oku, bu talimatı okuma."
  },
  "satirlar": [
   {
    "kim": "tr",
-   "metin": "Risale'den bin kelime. On dördüncü bölüm.\n\nEsmâ... İsimler.\n\nEvliyâ... Veliler.\n\nFermân... Buyruk.\n\nFukarâ... Fakirler.\n\nFâide... Fayda.\n\nHademe... Hizmetçiler.\n\nHalketmek... Yaratmak.\n\nHarekât... Hareketler, davranışlar.\n\nHevâ... Nefsin arzuları.\n\nHimâye... Koruma.\n\nTekrar et, aklında kalsın. On beşinci bölümde görüşmek üzere."
-  },
-  {
-   "kim": "tr",
-   "metin": "Risale'den bin kelime. On beşinci bölüm.\n\nHisse... Pay.\n\nHâmid... Hamd eden.\n\nHâvî... İçine alan, taşıyan.\n\nİcâd... Var etme, yaratma.\n\nİdâme... Sürdürme.\n\nİfrat... Aşırıya gitme.\n\nİkâme... Yerine koyma.\n\nİntizam... Düzen.\n\nİstidat... Kabiliyet.\n\nİstihdam... Çalıştırma, görevlendirme.\n\nTekrar et, aklında kalsın. On altıncı bölümde görüşmek üzere."
-  },
-  {
-   "kim": "tr",
-   "metin": "Risale'den bin kelime. On altıncı bölüm.\n\nİstîlâ... İşgal, kaplama.\n\nİzâhat... Açıklamalar.\n\nİçtimâî... Toplumsal.\n\nKâide... Kural.\n\nKelimât... Sözler.\n\nKeşif... Gizli olanı görme.\n\nKuvâ... Güçler.\n\nMahbûbiyet... Sevilme, sevgiye erme.\n\nMahsulât... Ürünler.\n\nMaksûd... Amaçlanan.\n\nTekrar et, aklında kalsın. On yedinci bölümde görüşmek üzere."
-  },
-  {
-   "kim": "tr",
-   "metin": "Risale'den bin kelime. On yedinci bölüm.\n\nMazhar... Bir şeye erişen, onu gösteren.\n\nMenzil... Konak, durak.\n\nMenşe... Kaynak, köken.\n\nMevcûdiyet... Varlık.\n\nMukaddime... Giriş, başlangıç.\n\nMusîbet... Belâ, sıkıntı.\n\nMutlak... Tam, kayıtsız şartsız.\n\nMâlik... Sahip.\n\nMüfessir... Kur'an'ı açıklayan âlim.\n\nNazar... Bakış, göz.\n\nTekrar et, aklında kalsın. On sekizinci bölümde görüşmek üzere."
-  },
-  {
-   "kim": "tr",
-   "metin": "Risale'den bin kelime. On sekizinci bölüm.\n\nNisbeten... Göre, oranla.\n\nNüfus... Nefisler.\n\nRivâyât... Nakledilen haberler.\n\nSelîm... Sağlam, temiz.\n\nSevketmek... Yöneltmek, sürüklemek.\n\nSâfî... Saf, temiz.\n\nSâir... Diğer.\n\nTaassup... Bağnazlık, tutuculuk.\n\nTedbir... Düzenleme, işini görme.\n\nTefrik... Ayırt etme.\n\nTekrar et, aklında kalsın. On dokuzuncu bölümde görüşmek üzere."
-  },
-  {
-   "kim": "tr",
-   "metin": "Risale'den bin kelime. On dokuzuncu bölüm.\n\nTenvir... Aydınlatma.\n\nTerbiye... Yetiştirme, olgunlaştırma.\n\nTerhis... Görevden ayrılma.\n\nTeşkilât... Kuruluş, düzen.\n\nTâife... Topluluk.\n\nUlemâ... Âlimler.\n\nUmumen... Hepsi birden.\n\nVehim... Kuruntu.\n\nZelzele... Sarsıntı, deprem.\n\nZâil... Geçici, yok olan.\n\nTekrar et, aklında kalsın. Yirminci bölümde görüşmek üzere."
-  },
-  {
-   "kim": "tr",
-   "metin": "Risale'den bin kelime. Yirminci bölüm.\n\nZâika... Tat alma duyusu.\n\nÂsap... Sinirler.\n\nÂyine... Ayna.\n\nÂzam... En büyük.\n\nÎkaz... Uyarma, uyandırma.\n\nŞimâl... Kuzey.\n\nŞükrâniye... Şükür vazifesi.\n\nŞühedâ... Şehitler.\n\nÂrif... Allah'ı tanımış veli.\n\nÂrıza... Engel, aksaklık.\n\nTekrar et, aklında kalsın. Yirmi birinci bölümde görüşmek üzere."
+   "metin": "Geçen sefer çağırdığım arkadaş gelmedi… Bu sefer bacanağımın kapısını çaldım.\n\nKapıyı açtı, \"Bekle,\" dedi, \"montumu alıyorum!\"\n\nYolda bir muhabbet, medresede bir çay… Kardeşle her yol güzel.\n\nPeygamber Efendimiz haber veriyor:\n\nAllah kıyamet günü şöyle buyurur: \"Benim celâlim için birbirini sevenler nerede? Bugün, benim gölgemden başka hiçbir gölgenin olmadığı günde, onları kendi gölgemde gölgelendireceğim.\"\n\nBir sohbet, bir selfie… ve Allah için bir kardeşlik.\n\nGeldiğin için Allah razı olsun bacanağım. Sen de bu akşam bir kardeşini sohbete götür."
   }
  ]
 }
