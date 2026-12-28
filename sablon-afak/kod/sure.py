@@ -79,12 +79,23 @@ def arka():
     os.makedirs(D + '/arka', exist_ok=True)
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(2) as ex: res = list(ex.map(arka_parca, range(len(SAHNE))))
-    args = []; [args.extend(['-i', o]) for o, _ in res]
-    fg = []; prev = '[0:v]'; acc = res[0][1]
-    for i in range(1, len(res)):
-        fg.append(f'{prev}[{i}:v]xfade=transition=fade:duration={XF}:offset={acc - XF:.3f}[x{i}]'); prev = f'[x{i}]'; acc += res[i][1] - XF
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', *args, '-filter_complex', ';'.join(fg), '-map', prev,
-                    '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-g', '30', D + '/arka.tmp.mp4'], check=True)
+    def xf(parca, cikti):
+        """parçaları geçişle birleştirir; uzun sûrelerde bellek dolmasın diye en fazla 12'şerli gruplar halinde"""
+        if len(parca) > 12:
+            ara = []
+            for g in range(0, len(parca), 12):
+                o = f'{D}/arka/grup{g // 12:02d}.mp4'; ara.append((o, xf(parca[g:g + 12], o)))
+            return xf(ara, cikti)
+        if len(parca) == 1:
+            subprocess.run(['cp', parca[0][0], cikti], check=True); return parca[0][1]
+        args = []; [args.extend(['-i', o]) for o, _ in parca]
+        fg = []; prev = '[0:v]'; acc = parca[0][1]
+        for i in range(1, len(parca)):
+            fg.append(f'{prev}[{i}:v]xfade=transition=fade:duration={XF}:offset={acc - XF:.3f}[x{i}]'); prev = f'[x{i}]'; acc += parca[i][1] - XF
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', *args, '-filter_complex', ';'.join(fg), '-map', prev,
+                        '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-g', '30', cikti], check=True)
+        return acc
+    xf(res, D + '/arka.tmp.mp4')
     os.replace(D + '/arka.tmp.mp4', D + '/arka.mp4')
     print('arka', sure(D + '/arka.mp4'), 'toplam', TOPLAM)
 
@@ -198,6 +209,14 @@ def buyuk_katman(m, renk=BEYAZ):
     for b, gen in ((168, 1250), (150, 1400), (128, 1500), (108, 1600)):
         sat = _bol(c, M, b, gen)
         if sat: break
+    else:   # uzun parça: 3 satıra küçülerek dengeli böl
+        for b in (100, 90, 80, 70):
+            c.set_font_size(b); w = M.split(); en = None
+            for i in range(1, len(w) - 1):
+                for j in range(i + 1, len(w)):
+                    x = ' '.join(w[:i]), ' '.join(w[i:j]), ' '.join(w[j:]); g = max(c.text_extents(q)[4] for q in x)
+                    if g <= 1650 and (en is None or g < en[0]): en = (g, list(x))
+            if en: sat = en[1]; break
     ara = b * 1.02; y0 = H / 2 - (len(sat) - 1) * ara / 2 + b * 0.35; bos = c.text_extents('A A')[4] - c.text_extents('AA')[4]
     for gecis in range(3):
         for i, l in enumerate(sat):

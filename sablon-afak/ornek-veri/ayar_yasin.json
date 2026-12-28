@@ -1,0 +1,1576 @@
+{
+ "sure_ad": "Yâsîn Sûresi",
+ "kari": "Mansûr es-Sâlimî",
+ "ses_son": 1084.6,
+ "okuma_son": 1082.9,
+ "ayet_bas": [
+  5.0,
+  10.8,
+  15.3,
+  20.05,
+  25.35,
+  31.4,
+  45.85,
+  55.75,
+  69.45,
+  83.65,
+  96.55,
+  115.1,
+  133.65,
+  145.2,
+  169.6,
+  191.05,
+  201.55,
+  208.9,
+  230.95,
+  248.5,
+  263.7,
+  272.55,
+  282.2,
+  305.75,
+  314.45,
+  324.7,
+  334.4,
+  342.05,
+  363.3,
+  375.5,
+  390.65,
+  403.45,
+  412.6,
+  428.85,
+  443.8,
+  454.7,
+  475.7,
+  486.2,
+  496.45,
+  505.35,
+  524.65,
+  534.5,
+  543.2,
+  552.95,
+  561.9,
+  572.95,
+  586.65,
+  618.05,
+  627.8,
+  640.6,
+  655.3,
+  666.95,
+  682.45,
+  696.2,
+  710.2,
+  721.15,
+  731.8,
+  740.6,
+  748.25,
+  754.1,
+  771.6,
+  780.2,
+  791.4,
+  800.45,
+  808.0,
+  831.75,
+  847.4,
+  864.4,
+  873.35,
+  888.0,
+  906.0,
+  923.55,
+  932.65,
+  940.5,
+  950.95,
+  961.1,
+  973.9,
+  989.25,
+  1001.55,
+  1017.4,
+  1035.1,
+  1053.05,
+  1070.55
+ ],
+ "besmele": [
+  0.9,
+  3.4
+ ],
+ "meal": {
+  "1": "Yâsîn.",
+  "2": "Hikmet dolu Kur’ân hakkı için,",
+  "3": "Sen şüphesiz peygamberlerdensin,",
+  "4": "dosdoğru bir yol üzerindesin.",
+  "5": "(Bu Kur’ân) üstün ve çok merhametli Allah tarafından indirilmiştir.",
+  "6": "Ataları uyarılmamış, bu yüzden kendileri de gaflet içinde kalmış bir toplumu uyarman için indirilmiştir.",
+  "7": "Andolsun, onların çoğu hakkında o söz gerçekleşmiştir; artık onlar iman etmezler.",
+  "8": "Biz, onların boyunlarına halkalar geçirdik. O halkalar çenelere kadar dayanmaktadır. Bu yüzden kafaları yukarı kalkıktır.",
+  "9": "Önlerinden bir set ve arkalarından bir set çektik de onları kapattık, artık göremezler.",
+  "10": "Onları uyarsan da uyarmasan da onlar için birdir, inanmazlar.",
+  "11": "Sen ancak zikre (Kur’ân’a) uyan ve görmeden Rahmân’dan korkan kimseyi uyarabilirsin. İşte böylesini bir mağfiret ve güzel bir mükâfatla müjdele.",
+  "12": "Şüphesiz ölüleri ancak biz diriltiriz. Onların yaptıkları her işi, bıraktıkları her izi yazarız. Biz her şeyi apaçık bir kitapta (Levh-i Mahfûz’da) sayıp yazmışızdır.",
+  "13": "Onlara, şu şehir halkını misal getir: Hani onlara elçiler gelmişti.",
+  "14": "İşte o zaman biz onlara iki elçi göndermiştik. Onları yalanladılar. Bunun üzerine üçüncü bir elçi gönderdik. Onlar: “Biz size gönderilmiş elçileriz!” dediler.",
+  "15": "Elçilere dediler ki: “Siz de ancak bizim gibi birer insansınız. Rahmân herhangi bir şey indirmedi. Siz ancak yalan söylüyorsunuz.”",
+  "16": "(Elçiler) dediler ki: “Rabbimiz biliyor; biz gerçekten size gönderilmiş elçileriz.”",
+  "17": "“Bizim vazifemiz, açık bir şekilde tebliğ etmekten başka bir şey değildir.”",
+  "18": "(Bunun üzerine onlar:) “Doğrusu siz bize uğursuz geldiniz. Eğer bu işten vazgeçmezseniz andolsun sizi taşlarız ve bizden size mutlaka acı bir azap dokunur” dediler.",
+  "19": "Elçiler şöyle cevap verdi: “Sizin uğursuzluğunuz sizinle beraberdir. Size nasihat ediliyorsa bu uğursuzluk mudur? Bilakis siz aşırı giden bir milletsiniz.”",
+  "20": "Derken şehrin öbür ucundan bir adam koşarak geldi. “Ey kavmim!” dedi, “bu elçilere uyunuz.",
+  "21": "Sizden hiçbir ücret istemeyen bu kimselere uyun; çünkü onlar hidayete ermiş kimselerdir.",
+  "22": "Bana ne olmuş ki beni yaratana ibadet etmeyecekmişim! Hâlbuki hepiniz O’na döndürüleceksiniz.",
+  "23": "O’ndan başka ilâhlar mı edineyim? Rahmân bana bir zarar dilerse onların şefaati bana hiçbir fayda vermez, beni kurtaramazlar.",
+  "24": "İşte o zaman ben apaçık bir sapıklığın içine düşmüş olurum.",
+  "25": "Şüphesiz ben Rabbinize inandım; beni dinleyin.”",
+  "26": "Ona: “Cennete gir!” denildi. “Keşke kavmim bilseydi” dedi,",
+  "27": "“Rabbimin beni bağışladığını ve beni ikram edilenlerden kıldığını.”",
+  "28": "Biz ondan sonra onun kavmini helak etmek için üzerlerine gökten herhangi bir ordu indirmedik, indirecek de değildik.",
+  "29": "(Onları helak eden) korkunç bir sesten başka bir şey değildi. Birdenbire sönüverdiler.",
+  "30": "Ne yazık şu kullara! Onlara bir peygamber gelmeyegörsün, mutlaka onunla alay ederlerdi.",
+  "31": "Müşrikler görmüyorlar mı ki, onlardan önce nice kavimler helak ettik. Onlar tekrar dönüp de bunlara gelmezler.",
+  "32": "Elbette onların hepsi (kıyamet gününde) karşımızda hazır bulunacaklar.",
+  "33": "(Bu hususta) ölü toprak onlar için mühim bir delildir. Biz ona yağmurla hayat verdik ve ondan dane çıkardık. İşte onlar bundan yerler.",
+  "34": "Biz, yeryüzünde nice nice hurma bahçeleri, üzüm bağları yarattık ve oralarda birçok pınarlar fışkırttık.",
+  "35": "Ta ki onun meyvelerinden ve elleriyle yaptıklarından yesinler. Hâlâ şükretmeyecekler mi?",
+  "36": "Yerin bitirdiklerinden, insanların kendilerinden ve henüz bilmedikleri şeylerden bütün çiftleri yaratan Allah’ın şanı yücedir.",
+  "37": "Gece de onlar için bir ibret alâmetidir. Biz ondan gündüzü sıyırıp çekeriz de onlar karanlıklara gömülürler.",
+  "38": "Güneş de kendisi için belirlenen yerde akıp gitmektedir. İşte bu, mutlak güç sahibi ve her şeyi bilen Allah’ın takdiridir.",
+  "39": "Ay için de birtakım menziller tayin ettik. Nihayet o, eğri hurma dalı gibi (hilâl) olur da geri döner.",
+  "40": "Ne güneş aya yetişebilir, ne de gece gündüzü geçebilir. Her biri bir yörüngede yüzerler.",
+  "41": "Onların zürriyetlerini dopdolu bir gemide taşımamız da onlar için büyük bir ibrettir.",
+  "42": "Onlar için, bunun gibi binecekleri başka şeyler de yarattık.",
+  "43": "Dilesek onları suda boğarız. O zaman ne onların imdadına koşan olur, ne de onlar kurtarılırlar.",
+  "44": "Ancak bizim tarafımızdan bir rahmet ve belli bir zamana kadar dünyadan faydalandırmamız müstesnadır.",
+  "45": "Onlara: “Önünüzdekinden ve arkanızdakinden sakının ki size merhamet edilsin” denildiğinde (yüz çevirirler).",
+  "46": "Onlara Rablerinin âyetlerinden bir âyet gelmeyedursun, mutlaka ondan yüz çevirirler.",
+  "47": "Onlara: “Allah’ın size verdiği rızıktan infak edin” denildiğinde, inkâr edenler iman edenlere: “Allah’ın dilediği takdirde doyuracağı kimseleri biz mi doyuracağız? Siz ancak apaçık bir sapıklık içindesiniz” derler.",
+  "48": "“Eğer doğru söylüyorsanız, bu tehdit ne zaman gerçekleşecek?” derler.",
+  "49": "Onlar, birbirleriyle çekişip dururken kendilerini ansızın yakalayacak korkunç bir sesi bekliyorlar.",
+  "50": "İşte o anda onlar ne bir vasiyyette bulunabilirler, ne de ailelerine dönebilirler.",
+  "51": "Nihayet Sûr’a üfürülecek. Bir de bakarsın ki onlar kabirlerinden kalkıp koşarak Rablerine giderler.",
+  "52": "“Eyvah bize! Bizi uykumuzdan kim kaldırdı?” derler. “Bu, Rahmân’ın vaad ettiğidir; peygamberler doğru söylemiş!”",
+  "53": "Sadece korkunç bir ses olur; bunun üzerine onların hepsi hemen huzurumuza getirilirler.",
+  "54": "O gün hiçbir kimse en ufak bir haksızlığa uğramaz. Siz orada ancak yaptıklarınızın karşılığını alırsınız.",
+  "55": "O gün cennetlikler, gerçekten nimetler içinde safa sürerler.",
+  "56": "Onlar ve eşleri gölgeler altında tahtlara kurulurlar.",
+  "57": "Orada onlar için her çeşit meyve vardır. Bütün arzuları yerine getirilir.",
+  "58": "Onlara çok merhametli Rab’den bir de söz olarak “selâm” vardır.",
+  "59": "“Ey suçlular! Bugün bir tarafa ayrılın!”",
+  "60": "“Ey Âdemoğulları! Size şeytana kulluk etmeyin, çünkü o sizin apaçık bir düşmanınızdır demedim mi?",
+  "61": "Ve bana kulluk edin, doğru yol budur, demedim mi?",
+  "62": "Andolsun o, sizden pek çok nesli saptırdı. Hâlâ akıl erdiremiyor musunuz?",
+  "63": "İşte bu, size vaad edilen cehennemdir.",
+  "64": "İnkârınız sebebiyle bugün girin oraya!”",
+  "65": "O gün onların ağızlarını mühürleriz; yaptıklarını bize elleri anlatır, ayakları da şahitlik eder.",
+  "66": "Dilesek onların gözlerini büsbütün kör ederdik de yolu bulmak için koşuşurlardı; ama nasıl görebilirlerdi?",
+  "67": "Eğer dilesek oldukları yerde onların şekillerini değiştirirdik; ne ileriye gitmeye güçleri yeterdi ne de geri gelmeye.",
+  "68": "Kime uzun ömür verirsek, onun yaratılışını tersine çeviririz. Hâlâ akıllarını kullanmıyorlar mı?",
+  "69": "Biz ona (Peygamber’e) şiir öğretmedik; zaten ona yaraşmaz da. Onun söyledikleri ancak bir öğüt ve apaçık bir Kur’ân’dır.",
+  "70": "Diri olanları uyarsın ve kâfirler hakkındaki söz gerçekleşsin diye.",
+  "71": "Görmüyorlar mı ki, ellerimizin yaptıklarından onlar için birçok hayvan yarattık da onlar bunlara sahip oluyorlar.",
+  "72": "Bu hayvanları onların emrine verdik. Onların bazısını binek olarak kullanırlar, bazısını besin olarak yerler.",
+  "73": "Bu hayvanlarda onlar için nice faydalar ve içecekler vardır. Hâlâ şükretmeyecekler mi?",
+  "74": "Onlar, yardım göreceklerini umarak Allah’tan başka ilâhlar edindiler.",
+  "75": "Hâlbuki onlar onlara yardım edemezler; aksine kendileri, onlar için hazır bulundurulan askerlerdir.",
+  "76": "(Resulüm!) Onların sözleri seni üzmesin. Şüphesiz biz, onların gizlediklerini de açığa vurduklarını da biliyoruz.",
+  "77": "İnsan görmez mi ki, biz onu meniden yarattık. Bir de bakıyorsun ki apaçık bir düşman kesilmiş!",
+  "78": "Kendi yaratılışını unutarak bize karşı misal getirmeye kalkışıyor ve: “Şu çürümüş kemikleri kim diriltecek?” diyor.",
+  "79": "De ki: Onları ilk defa yaratmış olan diriltecek. Çünkü O, her türlü yaratmayı gayet iyi bilir.",
+  "80": "Yeşil ağaçtan sizin için ateş çıkaran O’dur. İşte siz ateşi ondan yakıyorsunuz.",
+  "81": "Gökleri ve yeri yaratan, onların benzerlerini yaratmaya kadir değil midir? Evet! Elbette kadirdir. O, her şeyi hakkıyla bilen yaratıcıdır.",
+  "82": "Bir şey yaratmak istediği zaman O’nun yaptığı, sadece “Ol!” demektir. Hemen oluverir.",
+  "83": "Her şeyin mülkü kendi elinde olan Allah’ın şanı ne yücedir! Siz de O’na döneceksiniz."
+ },
+ "sahneler": [
+  [
+   0,
+   "/home/claude/stok_y1/cikti/a-dogus/7127.mp4",
+   0,
+   1
+  ],
+  [
+   1,
+   "/home/claude/stok_y1/cikti/a-dogus/153821.mp4",
+   0,
+   1
+  ],
+  [
+   2,
+   "/home/claude/stok_y4/cikti/d-isik/4753.mp4",
+   0,
+   1
+  ],
+  [
+   3,
+   "/home/claude/stok_y4/cikti/d-nehir/216058.mp4",
+   0,
+   1
+  ],
+  [
+   5,
+   "/home/claude/stok_y4/cikti/d-isik/229685.mp4",
+   0,
+   1
+  ],
+  [
+   6,
+   "/home/claude/stok_y1/cikti/a-sis/83708.mp4",
+   0,
+   1
+  ],
+  [
+   7,
+   "/home/claude/stok_y1/cikti/a-sis/49981.mp4",
+   0,
+   1
+  ],
+  [
+   8,
+   "/home/claude/stok_y1/cikti/a-zincir/46308.mp4",
+   0,
+   1
+  ],
+  [
+   9,
+   "/home/claude/stok_gasiye/cikti/g-duman/3068.mp4",
+   2,
+   1
+  ],
+  [
+   10,
+   "/home/claude/stok_y1/cikti/a-ruzgar/641.mp4",
+   0,
+   1
+  ],
+  [
+   11,
+   "/home/claude/stok_y4/cikti/d-sabah/163911.mp4",
+   0,
+   1
+  ],
+  [
+   12,
+   "/home/claude/stok_y2/cikti/b-filiz/22761.mp4",
+   0,
+   1
+  ],
+  [
+   "T123.50",
+   "/home/claude/stok_yasin/cikti/y-yildiz/232408.mp4",
+   2,
+   1
+  ],
+  [
+   13,
+   "/home/claude/stok_y1/cikti/a-koy/127449.mp4",
+   0,
+   1
+  ],
+  [
+   14,
+   "/home/claude/stok_y4/cikti/d-tapinak/172472.mp4",
+   0,
+   1
+  ],
+  [
+   15,
+   "/home/claude/stok_y1/cikti/a-ruzgar/32659.mp4",
+   0,
+   1
+  ],
+  [
+   16,
+   "/home/claude/stok_y4/cikti/d-isik/4753.mp4",
+   15,
+   1
+  ],
+  [
+   18,
+   "/home/claude/stok_gasiye/cikti/g-lav/165042.mp4",
+   0,
+   1
+  ],
+  [
+   19,
+   "/home/claude/stok_sems2/cikti/s2-kum/70899.mp4",
+   6,
+   1
+  ],
+  [
+   20,
+   "/home/claude/stok_y4/cikti/d-sabah/143753.mp4",
+   0,
+   1
+  ],
+  [
+   21,
+   "/home/claude/stok_sems/cikti/s-orman/189813.mp4",
+   0,
+   1
+  ],
+  [
+   22,
+   "/home/claude/stok_y1/cikti/a-dogus/7127.mp4",
+   8,
+   1
+  ],
+  [
+   23,
+   "/home/claude/stok_y4/cikti/d-tapinak/172472.mp4",
+   5,
+   1
+  ],
+  [
+   24,
+   "/home/claude/stok_y1/cikti/a-sis/83708.mp4",
+   8,
+   1
+  ],
+  [
+   25,
+   "/home/claude/stok_y4/cikti/d-isik/229685.mp4",
+   12,
+   1
+  ],
+  [
+   26,
+   "/home/claude/stok_gasiye/cikti/g-cennet/175000.mp4",
+   0,
+   1
+  ],
+  [
+   27,
+   "/home/claude/stok_y3/cikti/c-selale/178732.mp4",
+   0,
+   1
+  ],
+  [
+   28,
+   "/home/claude/stok_sems/cikti/s-gok/9825.mp4",
+   0,
+   1
+  ],
+  [
+   29,
+   "/home/claude/stok_sems2/cikti/s2-kum/70899.mp4",
+   10,
+   1
+  ],
+  [
+   "T369.40",
+   "/home/claude/stok_y4/cikti/d-ates/175213.mp4",
+   0,
+   1
+  ],
+  [
+   30,
+   "/home/claude/stok_y1/cikti/a-ruzgar/641.mp4",
+   3,
+   1
+  ],
+  [
+   31,
+   "/home/claude/stok_gasiye/cikti/g-lav/165042.mp4",
+   6,
+   1
+  ],
+  [
+   32,
+   "/home/claude/stok_sems/cikti/s-gece/22555.mp4",
+   0,
+   1
+  ],
+  [
+   33,
+   "/home/claude/stok_tin2/cikti/t2-kuru/89769.mp4",
+   0,
+   1
+  ],
+  [
+   "T418.78",
+   "/home/claude/stok_y1/cikti/a-yagmur/119064.mp4",
+   0,
+   1
+  ],
+  [
+   "T423.98",
+   "/home/claude/stok_y2/cikti/b-tarla/121876.mp4",
+   0,
+   1
+  ],
+  [
+   34,
+   "/home/claude/stok_y2/cikti/b-hurma/136384.mp4",
+   0,
+   1
+  ],
+  [
+   "T434.23",
+   "/home/claude/stok_y2/cikti/b-uzum/180365.mp4",
+   0,
+   1
+  ],
+  [
+   "T439.02",
+   "/home/claude/stok_y2/cikti/b-pinar/45707.mp4",
+   0,
+   1
+  ],
+  [
+   35,
+   "/home/claude/stok_y3/cikti/c-meyve/27461.mp4",
+   0,
+   1
+  ],
+  [
+   36,
+   "/home/claude/stok_y2/cikti/b-kugu/204747.mp4",
+   0,
+   1
+  ],
+  [
+   37,
+   "/home/claude/stok_y2/cikti/b-batim/1844.mp4",
+   0,
+   1
+  ],
+  [
+   "T481.47",
+   "/home/claude/stok_sems/cikti/s-gece/22555.mp4",
+   4,
+   1
+  ],
+  [
+   38,
+   "/home/claude/stok_sems/cikti/s-gunes/254870.mp4",
+   0,
+   1
+  ],
+  [
+   39,
+   "/home/claude/stok_sems/cikti/s-ay/46260.mp4",
+   8,
+   1
+  ],
+  [
+   "T501.35",
+   "/home/claude/stok_y2/cikti/b-gezegen/20763.mp4",
+   0,
+   1
+  ],
+  [
+   40,
+   "/home/claude/stok_y2/cikti/b-gezegen/106311.mp4",
+   0,
+   1
+  ],
+  [
+   41,
+   "/home/claude/stok_y3/cikti/c-gemi/360429.mp4",
+   0,
+   1
+  ],
+  [
+   42,
+   "/home/claude/stok_y4/cikti/d-deve/149780.mp4",
+   0,
+   1
+  ],
+  [
+   43,
+   "/home/claude/stok_y3/cikti/c-dalga/201766.mp4",
+   0,
+   1
+  ],
+  [
+   44,
+   "/home/claude/stok_y3/cikti/c-deniz/33194.mp4",
+   0,
+   1
+  ],
+  [
+   45,
+   "/home/claude/stok_sems2/cikti/s2-simsek/16160.mp4",
+   10,
+   1
+  ],
+  [
+   46,
+   "/home/claude/stok_y1/cikti/a-ruzgar/32659.mp4",
+   6,
+   1
+  ],
+  [
+   47,
+   "/home/claude/stok_y2/cikti/b-tarla/17285.mp4",
+   0,
+   1
+  ],
+  [
+   "T602.35",
+   "/home/claude/stok_y3/cikti/c-meyve/92377.mp4",
+   0,
+   1
+  ],
+  [
+   48,
+   "/home/claude/stok_y4/cikti/d-isik/229685.mp4",
+   20,
+   1
+  ],
+  [
+   49,
+   "/home/claude/stok_gasiye/cikti/g-duman/3068.mp4",
+   6,
+   1
+  ],
+  [
+   50,
+   "/home/claude/stok_sems2/cikti/s2-kum/70899.mp4",
+   14,
+   1
+  ],
+  [
+   51,
+   "/home/claude/stok_y4/cikti/d-sabah/163911.mp4",
+   8,
+   1
+  ],
+  [
+   52,
+   "/home/claude/stok_y3/cikti/c-dalga/197525.mp4",
+   0,
+   1
+  ],
+  [
+   53,
+   "/home/claude/stok_y4/cikti/d-isik/4753.mp4",
+   30,
+   1
+  ],
+  [
+   54,
+   "/home/claude/stok_gasiye/cikti/g-gol/188595.mp4",
+   0,
+   1
+  ],
+  [
+   55,
+   "/home/claude/stok_y3/cikti/c-selale/37088.mp4",
+   0,
+   1
+  ],
+  [
+   56,
+   "/home/claude/stok_y3/cikti/c-golge/253423.mp4",
+   0,
+   1
+  ],
+  [
+   57,
+   "/home/claude/stok_y3/cikti/c-meyve/27461.mp4",
+   6,
+   1
+  ],
+  [
+   58,
+   "/home/claude/stok_gasiye/cikti/g-cennet/29312.mp4",
+   0,
+   1
+  ],
+  [
+   59,
+   "/home/claude/stok_y4/cikti/d-yanardag/152174.mp4",
+   0,
+   1
+  ],
+  [
+   60,
+   "/home/claude/stok_y4/cikti/d-yanardag/152085.mp4",
+   0,
+   1
+  ],
+  [
+   61,
+   "/home/claude/stok_y4/cikti/d-nehir/216058.mp4",
+   18,
+   1
+  ],
+  [
+   62,
+   "/home/claude/stok_y1/cikti/a-sis/49981.mp4",
+   20,
+   1
+  ],
+  [
+   63,
+   "/home/claude/stok_gasiye/cikti/g-lav/262905.mp4",
+   0,
+   1
+  ],
+  [
+   64,
+   "/home/claude/stok_y4/cikti/d-yanardag/152174.mp4",
+   10,
+   1
+  ],
+  [
+   65,
+   "/home/claude/stok_gasiye/cikti/g-duman/3068.mp4",
+   8,
+   1
+  ],
+  [
+   66,
+   "/home/claude/stok_y1/cikti/a-sis/83708.mp4",
+   2,
+   1
+  ],
+  [
+   67,
+   "/home/claude/stok_sems2/cikti/s2-col/147663.mp4",
+   0,
+   1
+  ],
+  [
+   68,
+   "/home/claude/stok_y1/cikti/a-yaprak/51961.mp4",
+   12,
+   1
+  ],
+  [
+   69,
+   "/home/claude/stok_y4/cikti/d-isik/4753.mp4",
+   40,
+   1
+  ],
+  [
+   70,
+   "/home/claude/stok_y2/cikti/b-filiz/22761.mp4",
+   22,
+   1
+  ],
+  [
+   71,
+   "/home/claude/stok_y3/cikti/c-koyun/79168.mp4",
+   0,
+   1
+  ],
+  [
+   72,
+   "/home/claude/stok_y4/cikti/d-deve/149780.mp4",
+   8,
+   1
+  ],
+  [
+   "T928.10",
+   "/home/claude/stok_y3/cikti/c-inek/213713.mp4",
+   0,
+   1
+  ],
+  [
+   73,
+   "/home/claude/stok_y3/cikti/c-inek/186195.mp4",
+   0,
+   1
+  ],
+  [
+   74,
+   "/home/claude/stok_y4/cikti/d-tapinak/172472.mp4",
+   2,
+   1
+  ],
+  [
+   75,
+   "/home/claude/stok_gasiye/cikti/g-lav/165042.mp4",
+   10,
+   1
+  ],
+  [
+   76,
+   "/home/claude/stok_gasiye/cikti/g-gol/188595.mp4",
+   8,
+   1
+  ],
+  [
+   77,
+   "/home/claude/stok_yasin/cikti/y-damla/199596.mp4",
+   0,
+   1.6
+  ],
+  [
+   "T983.40",
+   "/home/claude/stok_sems2/cikti/s2-kum/70899.mp4",
+   0,
+   1
+  ],
+  [
+   78,
+   "/home/claude/stok_sems2/cikti/s2-col/147663.mp4",
+   0,
+   1
+  ],
+  [
+   "T994.75",
+   "/home/claude/stok_tin2/cikti/t2-kuru/89769.mp4",
+   0,
+   1
+  ],
+  [
+   79,
+   "/home/claude/stok_yasin/cikti/y-tohum/23263.mp4",
+   0,
+   1
+  ],
+  [
+   "T1012.05",
+   "/home/claude/stok_yasin/cikti/y-cicek/343300.mp4",
+   2,
+   1
+  ],
+  [
+   80,
+   "/home/claude/stok_yasin/cikti/y-yaprak/169991.mp4",
+   0,
+   1
+  ],
+  [
+   "T1024.90",
+   "/home/claude/stok_yasin/cikti/y-ates/192687.mp4",
+   0,
+   1
+  ],
+  [
+   81,
+   "/home/claude/stok_yasin/cikti/y-dunya/204738.mp4",
+   0,
+   1
+  ],
+  [
+   "T1047.85",
+   "/home/claude/stok_yasin/cikti/y-yildiz/232408.mp4",
+   4,
+   1
+  ],
+  [
+   82,
+   "/home/claude/stok_sems/cikti/s-gunes/254870.mp4",
+   0,
+   1
+  ],
+  [
+   "T1066.80",
+   "/home/claude/stok_yasin/cikti/y-cicek/34826.mp4",
+   45,
+   1
+  ],
+  [
+   83,
+   "/home/claude/stok_sems/cikti/s-gece/22555.mp4",
+   0,
+   1
+  ],
+  [
+   "T1076.20",
+   "/home/claude/stok_gasiye/cikti/g-gol/188595.mp4",
+   0,
+   1
+  ],
+  [
+   "T1083.60",
+   "/home/claude/stok_yasin/cikti/y-yildiz/232408.mp4",
+   6,
+   1
+  ]
+ ],
+ "parcalar": {
+  "1": [
+   [
+    "Yâsîn.",
+    5.0
+   ]
+  ],
+  "2": [
+   [
+    "Hikmet dolu Kur’ân hakkı için,",
+    10.8
+   ]
+  ],
+  "3": [
+   [
+    "Sen şüphesiz peygamberlerdensin,",
+    15.3
+   ]
+  ],
+  "4": [
+   [
+    "dosdoğru bir yol üzerindesin.",
+    20.05
+   ]
+  ],
+  "5": [
+   [
+    "(Bu Kur’ân) üstün ve çok merhametli Allah tarafından indirilmiştir.",
+    25.35
+   ]
+  ],
+  "6": [
+   [
+    "Ataları uyarılmamış,",
+    31.4
+   ],
+   [
+    "bu yüzden kendileri de gaflet içinde kalmış bir toplumu uyarman için indirilmiştir.",
+    33.85
+   ]
+  ],
+  "7": [
+   [
+    "Andolsun, onların çoğu hakkında o söz gerçekleşmiştir;",
+    45.85
+   ],
+   [
+    "artık onlar iman etmezler.",
+    51.7
+   ]
+  ],
+  "8": [
+   [
+    "Biz, onların boyunlarına halkalar geçirdik.",
+    55.75
+   ],
+   [
+    "O halkalar çenelere kadar dayanmaktadır.",
+    60.9
+   ],
+   [
+    "Bu yüzden kafaları yukarı kalkıktır.",
+    63.55
+   ]
+  ],
+  "9": [
+   [
+    "Önlerinden bir set ve arkalarından bir set çektik de onları kapattık,",
+    69.45
+   ],
+   [
+    "artık göremezler.",
+    80.2
+   ]
+  ],
+  "10": [
+   [
+    "Onları uyarsan da uyarmasan da onlar için birdir, inanmazlar.",
+    83.65
+   ]
+  ],
+  "11": [
+   [
+    "Sen ancak zikre (Kur’ân’a) uyan ve görmeden",
+    96.55
+   ],
+   [
+    "Rahmân’dan korkan kimseyi uyarabilirsin.",
+    101.55
+   ],
+   [
+    "İşte böylesini bir mağfiret ve güzel bir mükâfatla müjdele.",
+    106.95
+   ]
+  ],
+  "12": [
+   [
+    "Şüphesiz ölüleri ancak biz diriltiriz. Onların yaptıkları her işi,",
+    115.1
+   ],
+   [
+    "bıraktıkları her izi yazarız.",
+    123.5
+   ],
+   [
+    "Biz her şeyi apaçık bir kitapta (Levh-i Mahfûz’da) sayıp yazmışızdır.",
+    125.3
+   ]
+  ],
+  "13": [
+   [
+    "Onlara, şu şehir halkını misal getir: Hani onlara elçiler gelmişti.",
+    133.65
+   ]
+  ],
+  "14": [
+   [
+    "İşte o zaman biz onlara iki elçi göndermiştik. Onları yalanladılar.",
+    145.2
+   ],
+   [
+    "Bunun üzerine üçüncü bir elçi gönderdik. Onlar:",
+    155.4
+   ],
+   [
+    "“Biz size gönderilmiş elçileriz!” dediler.",
+    161.35
+   ]
+  ],
+  "15": [
+   [
+    "Elçilere dediler ki: “Siz de ancak bizim gibi birer insansınız.",
+    169.6
+   ],
+   [
+    "Rahmân herhangi bir şey indirmedi. Siz ancak yalan söylüyorsunuz.”",
+    179.9
+   ]
+  ],
+  "16": [
+   [
+    "(Elçiler) dediler ki: “Rabbimiz biliyor;",
+    191.05
+   ],
+   [
+    "biz gerçekten size gönderilmiş elçileriz.”",
+    195.45
+   ]
+  ],
+  "17": [
+   [
+    "“Bizim vazifemiz, açık bir şekilde tebliğ etmekten başka bir şey değildir.”",
+    201.55
+   ]
+  ],
+  "18": [
+   [
+    "(Bunun üzerine onlar:) “Doğrusu siz bize uğursuz geldiniz.",
+    208.9
+   ],
+   [
+    "Eğer bu işten vazgeçmezseniz andolsun sizi taşlarız",
+    215.4
+   ],
+   [
+    "ve bizden size mutlaka acı bir azap dokunur” dediler.",
+    222.4
+   ]
+  ],
+  "19": [
+   [
+    "Elçiler şöyle cevap verdi: “Sizin uğursuzluğunuz sizinle beraberdir.",
+    230.95
+   ],
+   [
+    "Size nasihat ediliyorsa bu uğursuzluk mudur?",
+    240.8
+   ],
+   [
+    "Bilakis siz aşırı giden bir milletsiniz.”",
+    243.85
+   ]
+  ],
+  "20": [
+   [
+    "Derken şehrin öbür ucundan bir adam koşarak geldi.",
+    248.5
+   ],
+   [
+    "“Ey kavmim!” dedi, “bu elçilere uyunuz.",
+    257.6
+   ]
+  ],
+  "21": [
+   [
+    "Sizden hiçbir ücret istemeyen bu kimselere uyun;",
+    263.7
+   ],
+   [
+    "çünkü onlar hidayete ermiş kimselerdir.",
+    268.6
+   ]
+  ],
+  "22": [
+   [
+    "Bana ne olmuş ki beni yaratana ibadet etmeyecekmişim!",
+    272.55
+   ],
+   [
+    "Hâlbuki hepiniz O’na döndürüleceksiniz.",
+    276.75
+   ]
+  ],
+  "23": [
+   [
+    "O’ndan başka ilâhlar mı edineyim? Rahmân bana bir zarar dilerse",
+    282.2
+   ],
+   [
+    "onların şefaati bana hiçbir fayda vermez, beni kurtaramazlar.",
+    295.4
+   ]
+  ],
+  "24": [
+   [
+    "İşte o zaman ben apaçık bir sapıklığın içine düşmüş olurum.",
+    305.75
+   ]
+  ],
+  "25": [
+   [
+    "Şüphesiz ben Rabbinize inandım; beni dinleyin.”",
+    314.45
+   ]
+  ],
+  "26": [
+   [
+    "Ona: “Cennete gir!” denildi. “Keşke kavmim bilseydi” dedi,",
+    324.7
+   ]
+  ],
+  "27": [
+   [
+    "“Rabbimin beni bağışladığını ve beni ikram edilenlerden kıldığını.”",
+    334.4
+   ]
+  ],
+  "28": [
+   [
+    "Biz ondan sonra onun kavmini helak etmek için üzerlerine gökten herhangi bir ordu indirmedik,",
+    342.05
+   ],
+   [
+    "indirecek de değildik.",
+    358.25
+   ]
+  ],
+  "29": [
+   [
+    "(Onları helak eden) korkunç bir sesten başka bir şey değildi.",
+    363.3
+   ],
+   [
+    "Birdenbire sönüverdiler.",
+    371.2
+   ]
+  ],
+  "30": [
+   [
+    "Ne yazık şu kullara!",
+    375.5
+   ],
+   [
+    "Onlara bir peygamber gelmeyegörsün, mutlaka onunla alay ederlerdi.",
+    381.4
+   ]
+  ],
+  "31": [
+   [
+    "Müşrikler görmüyorlar mı ki, onlardan önce nice kavimler helak ettik.",
+    390.65
+   ],
+   [
+    "Onlar tekrar dönüp de bunlara gelmezler.",
+    399.2
+   ]
+  ],
+  "32": [
+   [
+    "Elbette onların hepsi (kıyamet gününde) karşımızda hazır bulunacaklar.",
+    403.45
+   ]
+  ],
+  "33": [
+   [
+    "(Bu hususta) ölü toprak onlar için mühim bir delildir.",
+    412.6
+   ],
+   [
+    "Biz ona yağmurla hayat verdik ve ondan dane çıkardık.",
+    420.45
+   ],
+   [
+    "İşte onlar bundan yerler.",
+    425.7
+   ]
+  ],
+  "34": [
+   [
+    "Biz, yeryüzünde nice nice hurma bahçeleri,",
+    428.85
+   ],
+   [
+    "üzüm bağları yarattık ve oralarda birçok pınarlar fışkırttık.",
+    435.2
+   ]
+  ],
+  "35": [
+   [
+    "Ta ki onun meyvelerinden ve elleriyle yaptıklarından yesinler.",
+    443.8
+   ],
+   [
+    "Hâlâ şükretmeyecekler mi?",
+    450.45
+   ]
+  ],
+  "36": [
+   [
+    "Yerin bitirdiklerinden,",
+    454.7
+   ],
+   [
+    "insanların kendilerinden ve henüz bilmedikleri",
+    464.3
+   ],
+   [
+    "şeylerden bütün çiftleri yaratan Allah’ın şanı yücedir.",
+    470.25
+   ]
+  ],
+  "37": [
+   [
+    "Gece de onlar için bir ibret alâmetidir.",
+    475.7
+   ],
+   [
+    "Biz ondan gündüzü sıyırıp çekeriz de onlar karanlıklara gömülürler.",
+    478.6
+   ]
+  ],
+  "38": [
+   [
+    "Güneş de kendisi için belirlenen yerde akıp gitmektedir.",
+    486.2
+   ],
+   [
+    "İşte bu, mutlak güç sahibi ve her şeyi bilen Allah’ın takdiridir.",
+    490.7
+   ]
+  ],
+  "39": [
+   [
+    "Ay için de birtakım menziller tayin ettik. Nihayet o,",
+    496.45
+   ],
+   [
+    "eğri hurma dalı gibi (hilâl) olur da geri döner.",
+    500.2
+   ]
+  ],
+  "40": [
+   [
+    "Ne güneş aya yetişebilir, ne de gece gündüzü geçebilir.",
+    505.35
+   ],
+   [
+    "Her biri bir yörüngede yüzerler.",
+    518.05
+   ]
+  ],
+  "41": [
+   [
+    "Onların zürriyetlerini dopdolu bir gemide",
+    524.65
+   ],
+   [
+    "taşımamız da onlar için büyük bir ibrettir.",
+    529.9
+   ]
+  ],
+  "42": [
+   [
+    "Onlar için, bunun gibi binecekleri başka şeyler de yarattık.",
+    534.5
+   ]
+  ],
+  "43": [
+   [
+    "Dilesek onları suda boğarız.",
+    543.2
+   ],
+   [
+    "O zaman ne onların imdadına koşan olur, ne de onlar kurtarılırlar.",
+    545.7
+   ]
+  ],
+  "44": [
+   [
+    "Ancak bizim tarafımızdan bir rahmet ve belli bir",
+    552.95
+   ],
+   [
+    "zamana kadar dünyadan faydalandırmamız müstesnadır.",
+    557.75
+   ]
+  ],
+  "45": [
+   [
+    "Onlara: “Önünüzdekinden ve arkanızdakinden sakının ki",
+    561.9
+   ],
+   [
+    "size merhamet edilsin” denildiğinde (yüz çevirirler).",
+    566.8
+   ]
+  ],
+  "46": [
+   [
+    "Onlara Rablerinin âyetlerinden bir âyet gelmeyedursun,",
+    572.95
+   ],
+   [
+    "mutlaka ondan yüz çevirirler.",
+    582.05
+   ]
+  ],
+  "47": [
+   [
+    "Onlara: “Allah’ın size verdiği rızıktan infak edin” denildiğinde,",
+    586.65
+   ],
+   [
+    "inkâr edenler iman edenlere:",
+    596.1
+   ],
+   [
+    "“Allah’ın dilediği takdirde doyuracağı kimseleri biz mi doyuracağız?",
+    599.9
+   ],
+   [
+    "Siz ancak apaçık bir sapıklık içindesiniz” derler.",
+    609.9
+   ]
+  ],
+  "48": [
+   [
+    "“Eğer doğru söylüyorsanız, bu tehdit ne zaman gerçekleşecek?” derler.",
+    618.05
+   ]
+  ],
+  "49": [
+   [
+    "Onlar, birbirleriyle çekişip dururken kendilerini",
+    627.8
+   ],
+   [
+    "ansızın yakalayacak korkunç bir sesi bekliyorlar.",
+    634.15
+   ]
+  ],
+  "50": [
+   [
+    "İşte o anda onlar ne bir vasiyyette bulunabilirler,",
+    640.6
+   ],
+   [
+    "ne de ailelerine dönebilirler.",
+    648.65
+   ]
+  ],
+  "51": [
+   [
+    "Nihayet Sûr’a üfürülecek.",
+    655.3
+   ],
+   [
+    "Bir de bakarsın ki onlar kabirlerinden kalkıp koşarak Rablerine giderler.",
+    657.25
+   ]
+  ],
+  "52": [
+   [
+    "“Eyvah bize! Bizi uykumuzdan kim kaldırdı?” derler. “Bu,",
+    666.95
+   ],
+   [
+    "Rahmân’ın vaad ettiğidir; peygamberler doğru söylemiş!”",
+    675.05
+   ]
+  ],
+  "53": [
+   [
+    "Sadece korkunç bir ses olur;",
+    682.45
+   ],
+   [
+    "bunun üzerine onların hepsi hemen huzurumuza getirilirler.",
+    686.3
+   ]
+  ],
+  "54": [
+   [
+    "O gün hiçbir kimse en ufak bir haksızlığa uğramaz.",
+    696.2
+   ],
+   [
+    "Siz orada ancak yaptıklarınızın karşılığını alırsınız.",
+    702.75
+   ]
+  ],
+  "55": [
+   [
+    "O gün cennetlikler, gerçekten nimetler içinde safa sürerler.",
+    710.2
+   ]
+  ],
+  "56": [
+   [
+    "Onlar ve eşleri gölgeler altında tahtlara kurulurlar.",
+    721.15
+   ]
+  ],
+  "57": [
+   [
+    "Orada onlar için her çeşit meyve vardır. Bütün arzuları yerine getirilir.",
+    731.8
+   ]
+  ],
+  "58": [
+   [
+    "Onlara çok merhametli Rab’den bir de söz olarak “selâm” vardır.",
+    740.6
+   ]
+  ],
+  "59": [
+   [
+    "“Ey suçlular! Bugün bir tarafa ayrılın!”",
+    748.25
+   ]
+  ],
+  "60": [
+   [
+    "“Ey Âdemoğulları! Size şeytana kulluk etmeyin,",
+    754.1
+   ],
+   [
+    "çünkü o sizin apaçık bir düşmanınızdır demedim mi?",
+    765.0
+   ]
+  ],
+  "61": [
+   [
+    "Ve bana kulluk edin, doğru yol budur, demedim mi?",
+    771.6
+   ]
+  ],
+  "62": [
+   [
+    "Andolsun o, sizden pek çok nesli saptırdı. Hâlâ akıl erdiremiyor musunuz?",
+    780.2
+   ]
+  ],
+  "63": [
+   [
+    "İşte bu, size vaad edilen cehennemdir.",
+    791.4
+   ]
+  ],
+  "64": [
+   [
+    "İnkârınız sebebiyle bugün girin oraya!”",
+    800.45
+   ]
+  ],
+  "65": [
+   [
+    "O gün onların ağızlarını mühürleriz;",
+    808.0
+   ],
+   [
+    "yaptıklarını bize elleri anlatır, ayakları da şahitlik eder.",
+    819.3
+   ]
+  ],
+  "66": [
+   [
+    "Dilesek onların gözlerini büsbütün kör ederdik de yolu bulmak için koşuşurlardı;",
+    831.75
+   ],
+   [
+    "ama nasıl görebilirlerdi?",
+    842.85
+   ]
+  ],
+  "67": [
+   [
+    "Eğer dilesek oldukları yerde onların şekillerini değiştirirdik;",
+    847.4
+   ],
+   [
+    "ne ileriye gitmeye güçleri yeterdi ne de geri gelmeye.",
+    857.8
+   ]
+  ],
+  "68": [
+   [
+    "Kime uzun ömür verirsek, onun yaratılışını tersine çeviririz.",
+    864.4
+   ],
+   [
+    "Hâlâ akıllarını kullanmıyorlar mı?",
+    869.4
+   ]
+  ],
+  "69": [
+   [
+    "Biz ona (Peygamber’e) şiir öğretmedik; zaten ona yaraşmaz da.",
+    873.35
+   ],
+   [
+    "Onun söyledikleri ancak bir öğüt ve apaçık bir Kur’ân’dır.",
+    880.05
+   ]
+  ],
+  "70": [
+   [
+    "Diri olanları uyarsın",
+    888.0
+   ],
+   [
+    "ve kâfirler hakkındaki söz gerçekleşsin diye.",
+    893.7
+   ]
+  ],
+  "71": [
+   [
+    "Görmüyorlar mı ki,",
+    906.0
+   ],
+   [
+    "ellerimizin yaptıklarından onlar için birçok hayvan yarattık da onlar bunlara sahip oluyorlar.",
+    909.45
+   ]
+  ],
+  "72": [
+   [
+    "Bu hayvanları onların emrine verdik.",
+    923.55
+   ],
+   [
+    "Onların bazısını binek olarak kullanırlar,",
+    927.4
+   ],
+   [
+    "bazısını besin olarak yerler.",
+    929.95
+   ]
+  ],
+  "73": [
+   [
+    "Bu hayvanlarda onlar için nice faydalar ve içecekler vardır.",
+    932.65
+   ],
+   [
+    "Hâlâ şükretmeyecekler mi?",
+    937.95
+   ]
+  ],
+  "74": [
+   [
+    "Onlar, yardım göreceklerini umarak Allah’tan başka ilâhlar edindiler.",
+    940.5
+   ]
+  ],
+  "75": [
+   [
+    "Hâlbuki onlar onlara yardım edemezler; aksine kendileri,",
+    950.95
+   ],
+   [
+    "onlar için hazır bulundurulan askerlerdir.",
+    955.6
+   ]
+  ],
+  "76": [
+   [
+    "(Resulüm!) Onların sözleri seni üzmesin.",
+    961.1
+   ],
+   [
+    "Şüphesiz biz, onların gizlediklerini de açığa vurduklarını da biliyoruz.",
+    965.7
+   ]
+  ],
+  "77": [
+   [
+    "İnsan görmez mi ki, biz onu meniden yarattık.",
+    973.9
+   ],
+   [
+    "Bir de bakıyorsun ki apaçık bir düşman kesilmiş!",
+    983.4
+   ]
+  ],
+  "78": [
+   [
+    "Kendi yaratılışını unutarak bize karşı misal getirmeye kalkışıyor",
+    989.25
+   ],
+   [
+    "ve: “Şu çürümüş kemikleri kim diriltecek?” diyor.",
+    994.75
+   ]
+  ],
+  "79": [
+   [
+    "De ki: Onları ilk defa yaratmış olan diriltecek.",
+    1001.55
+   ],
+   [
+    "Çünkü O, her türlü yaratmayı gayet iyi bilir.",
+    1012.05
+   ]
+  ],
+  "80": [
+   [
+    "Yeşil ağaçtan sizin için ateş çıkaran O’dur.",
+    1017.4
+   ],
+   [
+    "İşte siz ateşi ondan yakıyorsunuz.",
+    1024.9
+   ]
+  ],
+  "81": [
+   [
+    "Gökleri ve yeri yaratan, onların benzerlerini yaratmaya kadir değil midir?",
+    1035.1
+   ],
+   [
+    "Evet! Elbette kadirdir. O, her şeyi hakkıyla bilen yaratıcıdır.",
+    1047.85
+   ]
+  ],
+  "82": [
+   [
+    "Bir şey yaratmak istediği zaman O’nun yaptığı, sadece “Ol!” demektir.",
+    1053.05
+   ],
+   [
+    "Hemen oluverir.",
+    1066.8
+   ]
+  ],
+  "83": [
+   [
+    "Her şeyin mülkü kendi elinde olan Allah’ın şanı ne yücedir!",
+    1070.55
+   ],
+   [
+    "Siz de O’na döneceksiniz.",
+    1076.2
+   ]
+  ]
+ },
+ "yanki": 0.32,
+ "tefekkur": {
+  "sure": 9.5,
+  "satirlar": [
+   [
+    "Güneş, Samanyolu’nun merkezi etrafında saniyede yaklaşık 230 kilometre hızla akıp gider.",
+    0.8
+   ],
+   [
+    "Bu yolculukta bir turunu yaklaşık 230 milyon yılda tamamlar.",
+    3.4
+   ],
+   [
+    "“Güneş de kendisi için belirlenen yerde akıp gitmektedir.” (Yâsîn, 38)",
+    6.0
+   ]
+  ]
+ }
+}
