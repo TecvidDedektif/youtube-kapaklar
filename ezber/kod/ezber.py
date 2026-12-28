@@ -16,8 +16,9 @@ for j,(v,dn,tr,nl) in enumerate(U):
     h=HZ[v]; us=h['u']; ws=[w for q in dn for w in us[q][2]]; t0=us[dn[0]][0]; t1=us[dn[-1]][1]
     t0=max(0,t0-.15); nx=us[dn[-1]+1][0] if dn[-1]+1<len(us) else 1e9; t1=min(t1+.45,(t1+nx)/2)
     s_,a_=v.split(':'); x=np.fromfile(f'a/{int(s_):03d}{int(a_):03d}.pcm',np.float32)*KZ[v]; D[j]=x[int(t0*SR):int(t1*SR)]
-    HQ[j]=[(h['k'][w][0],h['k'][w][1]-t0,h['k'][w][2]-t0) for w in ws]
-    BIL.append(dict(v=v,k=v.replace(':','_'),w=ws,gul=dn[-1]==len(us)-1 and v!='1:1'))
+    if str(dn[0]) in h.get('q',{}): R_[j]=h['q'][str(dn[0])]; ws=[z[0] for z in R_[j]]
+    HQ[j]=[(z[0],z[1]-t0,z[2]-t0) for z in R_[j]] if R_[j] else [(h['k'][w][0],h['k'][w][1]-t0,h['k'][w][2]-t0) for w in ws]
+    BIL.append(dict(tek=sum(z[3] for z in R_[j]) if R_[j] else 0,v=v,k=v.replace(':','_'),w=ws,gul=dn[-1]==len(us)-1 and v!='1:1'))
 def sar(t,n,fs,it=0,k=0,mx=1560):   # dengeli satır böl
     c=cairo.Context(cairo.ImageSurface(cairo.FORMAT_ARGB32,8,8)); 
     while True:
@@ -85,6 +86,8 @@ def yerles(j):
     n,o,L=sec; TBs={1:(530,),2:(414,612),3:(382,521,660)}[n]; out=[]; ara=73*o
     for li,(l,tb) in enumerate(zip(L,TBs)):
         par=[(i,)+pw(k,b['w'][i],o) for i in l]; par=[(i,p,tb-u) for i,p,u in par]
+        for i,p,_ in par:
+            if i<b['tek']: p[:,:,3]=(p[:,:,3]*.42).astype(np.uint8)
         if b['gul'] and li==n-1: d=round(178*o); par.append(('g',gulr(k,d),tb-round(62*o)-d//2))
         top=sum(p.shape[1] for _,p,_ in par)+ara*(len(par)-1); x=W/2+top/2
         for i,p,y in par: x-=p.shape[1]; out.append((i,p,round(x),y,tb,li)); x-=ara
@@ -124,7 +127,7 @@ def kutular(v):   # kelime vurgu kutuları (sağ, sol, satır)
     return K
 KUT={v:kutular(v) for v in YER}; Y0=lambda v,li:round(BIL[v]['TB'][li]-222*BIL[v]['o']); Y1=lambda v,li:round(BIL[v]['TB'][li]+91*BIL[v]['o'])
 def dinle(v,etiket,sol,nokta,renk=YESIL):
-    a=uzeri(Z,lambda c:(ust(c,v,etiket,renk),meal(c,v),alt(c,sol,nokta)))
+    a=uzeri(Z,lambda c:(ust(c,v,etiket,renk),meal(c,v),alt(c,sol,nokta),tekn(c,v)))
     b=a.copy()
     for i,(r,l,li) in KUT[v].items():
         y0,y1=Y0(v,li),Y1(v,li); yy=np.arange(y0,y1); al=np.clip(np.minimum(yy-y0,y1-yy)/14,0,1)[:,None,None]*.95
@@ -142,15 +145,17 @@ def yuru(a,b,v,t):   # t: âyet içi saniye
             e=r-(r-l+18)*k; xx=np.arange(l,r); m=(np.clip((xx-e)/18,0,1)*256).astype(np.uint16)[None,:,None]
             A=a[y0:y1,l:r].astype(np.uint16);B=b[y0:y1,l:r].astype(np.uint16); o[y0:y1,l:r]=((B*m+A*(256-m))>>8).astype(np.uint8)
     return o
+def tekn(c,v):
+    if BIL[v]['tek']: yaz(c,'Soluk kelimeler: kârînin bağlamak için tekrar okuduğu yer',W/2,952,23,(.45,.33,.16),it=1)
 def bar(c,x,y,w,h): yuv(c,x,y,w,h,h/2); c.set_source_rgba(.70,.53,.24,.28); c.fill()
 def oku(v,etiket='ŞİMDİ SEN OKU'):
     def ciz(c):
-        ust(c,v,etiket,(.62,.16,.17)); meal(c,v); alt(c,'Ezberden')
+        ust(c,v,etiket,(.62,.16,.17)); meal(c,v); alt(c,'Ezberden'); tekn(c,v)
         for i,p,x,y,tb,li in YER[v]:
-            if i not in(0,'g'): bar(c,x,tb-50,p.shape[1],40)
+            if i!='g' and i>BIL[v]['tek']: bar(c,x,tb-50,p.shape[1],40)
     a=uzeri(Z,ciz)
     for i,p,x,y,_,_ in YER[v]:
-        if i in (0,'g'): koy(a,p,x,y)
+        if i=='g' or i<=BIL[v]['tek']: koy(a,p,x,y)
     return a
 def okuhepsi():
     iki=N>4; sat=(N+1)//2 if iki else N; adim=min(140,480//sat); o=.40 if adim>105 else .32; y0=300+adim*.72; H_=[]
@@ -162,11 +167,11 @@ def okuhepsi():
             c.new_path(); c.arc(x-24,y-20,24,0,7); c.set_source_rgb(*YESIL); c.fill(); yaz(c,str(q+1),x-24,y-10,28,(.98,.93,.80),k=1)
         yaz(c,'Hepsini baştan sona ezberden oku. Her bölümün yalnız ilk kelimesi görünüyor.',W/2,860,34,k=1)
         for q,x,y,gen in H_:
-            b=BIL[q]; p,_=pw(b['k'],b['w'][0],o); r_=x-70-p.shape[1]-28; l_=x-gen
+            b=BIL[q]; p,_=pw(b['k'],b['w'][b['tek']],o); r_=x-70-p.shape[1]-28; l_=x-gen
             if len(b['w'])>1: bar(c,l_,y-36,r_-l_,30)
     a=uzeri(Z,ciz)
     for q,x,y,gen in H_:
-        b=BIL[q]; p,u=pw(b['k'],b['w'][0],o); koy(a,p,round(x-70-p.shape[1]),round(y-u))
+        b=BIL[q]; p,u=pw(b['k'],b['w'][b['tek']],o); koy(a,p,round(x-70-p.shape[1]),round(y-u))
     return a
 def sure_(a,k):  # kalan süre çizgisi
     o=a.copy(); w=int(560*(1-k)); o[272:278,680:1240]=(170,205,225); o[272:278,960-w//2:960+w//2]=(60,45,160); return o

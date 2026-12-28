@@ -36,7 +36,7 @@ P={
  ('59:24',[1],"Göklerde ve yerde olanlar O’nu tesbih eder. O, Azîz’dir, Hakîm’dir.","Wat in de hemelen en op de aarde is, prijst Hem. Hij is de Almachtige, de Alwijze.")],
  B=[((1,2),2),((0,1,2),2),((3,4),2)]),
 'imran':dict(ad='Kulillâhümme · Âl-i İmrân 26–27',pill='سُورَةُ اٰلِ عِمْرٰنَ',tek=4,son=2,U=[
- ('3:26',[0],"De ki: “Ey mülkün sahibi Allah’ım! Sen mülkü dilediğine verirsin, dilediğinden de çekip alırsın.”","Zeg: “O Allah, Bezitter van de heerschappij! U geeft de heerschappij aan wie U wilt en U ontneemt haar aan wie U wilt.”"),
+ ('3:26',[0],"De ki: “Ey mülkün sahibi Allah’ım! Sen mülkü dilediğine verirsin, dilediğinden de çekip alırsın; dilediğini yüceltirsin…”","Zeg: “O Allah, Bezitter van de heerschappij! U geeft de heerschappij aan wie U wilt en ontneemt haar aan wie U wilt; U verheft wie U wilt…”"),
  ('3:26',[1],"“Dilediğini yüceltir, dilediğini alçaltırsın. Her türlü iyilik senin elindedir.”","“U verheft wie U wilt en U vernedert wie U wilt. In Uw hand is het goede.”"),
  ('3:26',[2],"“Şüphesiz sen her şeye kadirsin.”","“Voorwaar, U bent tot alles in staat.”"),
  ('3:27',[0],"“Geceyi gündüze katarsın, gündüzü de geceye katarsın.”","“U laat de nacht overgaan in de dag en U laat de dag overgaan in de nacht.”"),
@@ -50,8 +50,8 @@ P={
  B=[((0,1),3)]),
 'nur':dict(ad='Allâhü nûru’s-semâvât · Nûr 35',pill='سُورَةُ النُّورِ',tek=3,son=2,U=[
  ('24:35',[0],"Allah, göklerin ve yerin nurudur.","Allah is het Licht van de hemelen en de aarde."),
- ('24:35',[1],"O’nun nurunun misali, içinde lamba bulunan bir kandillik gibidir. O lamba bir cam içindedir; o cam da sanki…","Zijn licht is als een nis met een lamp erin. De lamp staat in een glas; het glas is alsof het…"),
- ('24:35',[2],"…inci gibi parlayan bir yıldızdır. O lamba, doğuya da batıya da ait olmayan mübarek bir ağaçtan, zeytinden yakılır.","…een stralende ster is, ontstoken van een gezegende boom, een olijfboom, niet van het oosten en niet van het westen."),
+ ('24:35',[1],"O’nun nurunun misali, içinde lamba bulunan bir kandillik gibidir. O lamba bir cam içindedir; o cam da sanki bir yıldızdır…","Zijn licht is als een nis met een lamp erin. De lamp staat in een glas; het glas is als een ster…"),
+ ('24:35',[2],"…inci gibi parlayan bir yıldız! O lamba, doğuya da batıya da ait olmayan mübarek bir ağaçtan, zeytinden yakılır.","…een stralende ster! Zij brandt van een gezegende boom, een olijfboom, niet van het oosten en niet van het westen."),
  ('24:35',[3],"Onun yağı, kendisine ateş değmese bile neredeyse ışık verir.","Zijn olie geeft bijna licht, ook al heeft geen vuur haar aangeraakt."),
  ('24:35',[4],"Nur üstüne nurdur.","Licht op licht."),
  ('24:35',[5],"Allah, dilediği kimseyi nuruna eriştirir.","Allah leidt naar Zijn licht wie Hij wil."),
