@@ -1,44 +1,59 @@
 {
- "no": 26,
+ "no": 27,
  "istekler": [
   {
-   "ad": "t2-solma",
-   "sorgu": "dead rose",
+   "ad": "s-gunes",
+   "sorgu": "sun shining sky",
    "adet": 2
   },
   {
-   "ad": "t2-yaprak",
-   "sorgu": "falling autumn leaves",
+   "ad": "s-kusluk",
+   "sorgu": "morning sunlight meadow",
+   "adet": 1
+  },
+  {
+   "ad": "s-ay",
+   "sorgu": "full moon rising",
    "adet": 2
   },
   {
-   "ad": "t2-kuru",
-   "sorgu": "drought cracked earth",
+   "ad": "s-gunduz",
+   "sorgu": "sunrise timelapse landscape",
    "adet": 2
   },
   {
-   "ad": "t2-cig",
-   "sorgu": "dew drops leaf macro",
+   "ad": "s-gece",
+   "sorgu": "night falling timelapse",
    "adet": 2
   },
   {
-   "ad": "t2-isik",
-   "sorgu": "sun rays clouds timelapse",
+   "ad": "s-gok",
+   "sorgu": "clouds timelapse blue sky",
+   "adet": 1
+  },
+  {
+   "ad": "s-yer",
+   "sorgu": "aerial view plains landscape",
    "adet": 2
   },
   {
-   "ad": "t2-galaksi",
-   "sorgu": "milky way timelapse",
-   "adet": 2
+   "ad": "s-gol",
+   "sorgu": "calm lake reflection mountains",
+   "adet": 1
   },
   {
-   "ad": "t2-sinai",
-   "sorgu": "sinai mountains",
-   "adet": 2
+   "ad": "s-orman",
+   "sorgu": "sun rays forest",
+   "adet": 1
   },
   {
-   "ad": "t2-kum",
-   "sorgu": "desert dunes sunrise",
+   "ad": "s-dere",
+   "sorgu": "clear mountain stream",
+   "adet": 1
+  },
+  {
+   "ad": "s-alula",
+   "sorgu": "al ula rocks",
    "adet": 2
   }
  ]
