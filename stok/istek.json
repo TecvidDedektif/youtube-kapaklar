@@ -1,59 +1,44 @@
 {
- "no": 29,
+ "no": 30,
  "istekler": [
   {
-   "ad": "g-lav",
-   "sorgu": "lava flow",
+   "ad": "y-ates",
+   "sorgu": "campfire wood burning",
    "adet": 2
   },
   {
-   "ad": "g-kaynar",
-   "sorgu": "hot spring boiling",
+   "ad": "y-yaprak",
+   "sorgu": "green leaves sunlight",
    "adet": 2
   },
   {
-   "ad": "g-diken",
-   "sorgu": "thorny desert shrub",
+   "ad": "y-dunya",
+   "sorgu": "earth from space",
    "adet": 2
   },
   {
-   "ad": "g-duman",
-   "sorgu": "dark smoke clouds",
-   "adet": 1
-  },
-  {
-   "ad": "g-cennet",
-   "sorgu": "green valley waterfall",
+   "ad": "y-kemik",
+   "sorgu": "animal skull desert",
    "adet": 2
   },
   {
-   "ad": "g-pinar",
-   "sorgu": "spring water source rocks",
-   "adet": 1
-  },
-  {
-   "ad": "g-tepe",
-   "sorgu": "green hills aerial",
-   "adet": 1
-  },
-  {
-   "ad": "g-hali",
-   "sorgu": "flower field aerial",
+   "ad": "y-cicek",
+   "sorgu": "flower blooming timelapse",
    "adet": 2
   },
   {
-   "ad": "g-gol",
-   "sorgu": "lake mountains sunrise",
-   "adet": 1
-  },
-  {
-   "ad": "g-deve-gun",
-   "sorgu": "camel silhouette sunset",
+   "ad": "y-tohum",
+   "sorgu": "seed germination timelapse",
    "adet": 2
   },
   {
-   "ad": "g-dag",
-   "sorgu": "mountain peaks aerial",
+   "ad": "y-yildiz",
+   "sorgu": "milky way stars night timelapse",
+   "adet": 2
+  },
+  {
+   "ad": "y-damla",
+   "sorgu": "water drop slow motion",
    "adet": 2
   }
  ]
