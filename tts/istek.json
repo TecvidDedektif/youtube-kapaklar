@@ -1,10 +1,9 @@
 {
- "no": 22,
- "not": "Bacanak 2 – Bu Sefer Kapımı O Çaldı (Schedar, satır satır)",
+ "no": 23,
+ "not": "Bacanak 2 – 3. satır tekrar",
  "deneme": 3,
  "bekle": 5,
  "modeller": [
-  "gemini-3.8-flash-tts",
   "gemini-2.5-flash-preview-tts",
   "gemini-2.5-pro-preview-tts"
  ],
@@ -18,27 +17,11 @@
  "satirlar": [
   {
    "kim": "tr",
-   "metin": "Sabah kapı çalındı… Kapıda bacanağım! Elinde sıcak simit."
+   "metin": "Peygamber Efendimiz şöyle anlatıyor:"
   },
   {
    "kim": "tr",
-   "metin": "\"Hayırdır?\" dedim. \"Hiç,\" dedi, \"seni Allah için seviyorum, görmeye geldim.\""
-  },
-  {
-   "kim": "tr",
-   "metin": "Peygamber Efendimiz anlatıyor:"
-  },
-  {
-   "kim": "tr",
-   "metin": "Bir adam, başka bir köydeki kardeşini ziyarete gitti. Allah, yolunun üzerine bir melek görevlendirdi. Melek sordu: \"Ondan elde etmek istediğin bir menfaatin mi var?\" \"Hayır,\" dedi, \"ben onu sırf Allah için seviyorum.\" Melek dedi ki: \"Sen onu nasıl seviyorsan, Allah da seni öyle seviyor. Ben bu müjdeyi vermek için Allah'ın sana gönderdiği elçiyim.\""
-  },
-  {
-   "kim": "tr",
-   "metin": "Bir kapı çalmak… ve Allah'ın sevgisini kazanmak."
-  },
-  {
-   "kim": "tr",
-   "metin": "Bugün sen kimin kapısını çalacaksın? Yoruma yaz."
+   "metin": "Peygamber Efendimiz bize anlatıyor:"
   }
  ]
 }
