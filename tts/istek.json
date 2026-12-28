@@ -1,6 +1,6 @@
 {
- "no": 26,
- "not": "Garaj v2: satır 4 (iki deneme) ve satır 8 tek tek",
+ "no": 27,
+ "not": "Garaj v3: Rıza ve İbrahim abi giriş cümleleri (ikişer deneme)",
  "deneme": 3,
  "bekle": 5,
  "modeller": [
@@ -18,19 +18,19 @@
  "satirlar": [
   {
    "kim": "tr",
-   "metin": "Akşam olunca kepenkler iner, çaylar demlenir; Kur'an ve Risale-i Nur açılır."
+   "metin": "Rıza abinin hatırlattığı gibi, Peygamber Efendimiz buyuruyor:"
   },
   {
    "kim": "tr",
-   "metin": "Akşam olunca kepenkler iner… çaylar demlenir… Kur'an ve Risale-i Nur açılır."
+   "metin": "Rıza abinin hatırlattığı gibi, Peygamber Efendimiz buyuruyor:"
   },
   {
    "kim": "tr",
-   "metin": "Her Cuma, saat yedi buçukta Garaj De Tulp'tayız. Kur'an'ı ve Risale-i Nur'u birlikte okuyor, birlikte anlıyoruz. Sen de gel!"
+   "metin": "İbrahim abi ne güzel söylüyor:"
   },
   {
    "kim": "tr",
-   "metin": "Her Cuma, saat yedi buçukta Garaj De Tulp'tayız. Kur'an'ı ve Risale-i Nur'u birlikte okuyor, birlikte anlıyoruz. Sen de gel!"
+   "metin": "İbrahim abi ne güzel söylüyor:"
   }
  ]
 }
