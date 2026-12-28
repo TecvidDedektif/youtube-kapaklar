@@ -1,0 +1,212 @@
+{
+ "sure_ad": "Yâsîn 77-83",
+ "kari": "Mansûr es-Sâlimî",
+ "ses_son": 111.2,
+ "okuma_son": 109.5,
+ "ayet_bas": [
+  0.5,
+  15.85,
+  28.15,
+  44.0,
+  61.7,
+  79.65,
+  97.15
+ ],
+ "meal": {
+  "1": "İnsan görmez mi ki, biz onu meniden yarattık. Bir de bakıyorsun ki apaçık bir düşman kesilmiş!",
+  "2": "Kendi yaratılışını unutarak bize karşı misal getirmeye kalkışıyor ve: “Şu çürümüş kemikleri kim diriltecek?” diyor.",
+  "3": "De ki: Onları ilk defa yaratmış olan diriltecek. Çünkü O, her türlü yaratmayı gayet iyi bilir.",
+  "4": "Yeşil ağaçtan sizin için ateş çıkaran O’dur. İşte siz ateşi ondan yakıyorsunuz.",
+  "5": "Gökleri ve yeri yaratan, onların benzerlerini yaratmaya kadir değil midir? Evet! Elbette kadirdir. O, her şeyi hakkıyla bilen yaratıcıdır.",
+  "6": "Bir şey yaratmak istediği zaman O’nun yaptığı, sadece “Ol!” demektir. Hemen oluverir.",
+  "7": "Her şeyin mülkü kendi elinde olan Allah’ın şanı ne yücedir! Siz de O’na döneceksiniz."
+ },
+ "sahneler": [
+  [
+   0,
+   "/home/claude/stok_yasin/cikti/y-yildiz/232408.mp4",
+   0,
+   1
+  ],
+  [
+   1,
+   "/home/claude/stok_yasin/cikti/y-damla/199596.mp4",
+   0,
+   1.6
+  ],
+  [
+   "T10.0",
+   "/home/claude/stok_sems2/cikti/s2-kum/70899.mp4",
+   0,
+   1
+  ],
+  [
+   2,
+   "/home/claude/stok_sems2/cikti/s2-col/147663.mp4",
+   0,
+   1
+  ],
+  [
+   "T21.35",
+   "/home/claude/stok_tin2/cikti/t2-kuru/89769.mp4",
+   0,
+   1
+  ],
+  [
+   3,
+   "/home/claude/stok_yasin/cikti/y-tohum/23263.mp4",
+   0,
+   1
+  ],
+  [
+   "T38.65",
+   "/home/claude/stok_yasin/cikti/y-cicek/343300.mp4",
+   2,
+   1
+  ],
+  [
+   4,
+   "/home/claude/stok_yasin/cikti/y-yaprak/169991.mp4",
+   0,
+   1
+  ],
+  [
+   "T51.5",
+   "/home/claude/stok_yasin/cikti/y-ates/192687.mp4",
+   0,
+   1
+  ],
+  [
+   5,
+   "/home/claude/stok_yasin/cikti/y-dunya/204738.mp4",
+   0,
+   1
+  ],
+  [
+   "T74.45",
+   "/home/claude/stok_yasin/cikti/y-yildiz/232408.mp4",
+   4,
+   1
+  ],
+  [
+   6,
+   "/home/claude/stok_sems/cikti/s-gunes/254870.mp4",
+   0,
+   1
+  ],
+  [
+   "T93.4",
+   "/home/claude/stok_yasin/cikti/y-cicek/34826.mp4",
+   45,
+   1
+  ],
+  [
+   7,
+   "/home/claude/stok_sems/cikti/s-gece/22555.mp4",
+   0,
+   1
+  ],
+  [
+   "T102.8",
+   "/home/claude/stok_gasiye/cikti/g-gol/188595.mp4",
+   0,
+   1
+  ],
+  [
+   "T110.2",
+   "/home/claude/stok_yasin/cikti/y-yaprak/240320.mp4",
+   0,
+   1
+  ]
+ ],
+ "parcalar": {
+  "1": [
+   [
+    "İnsan görmez mi ki, biz onu meniden yarattık.",
+    0.5
+   ],
+   [
+    "Bir de bakıyorsun ki apaçık bir düşman kesilmiş!",
+    10.0
+   ]
+  ],
+  "2": [
+   [
+    "Kendi yaratılışını unutarak bize karşı misal getirmeye kalkışıyor",
+    15.85
+   ],
+   [
+    "ve: “Şu çürümüş kemikleri kim diriltecek?” diyor.",
+    21.35
+   ]
+  ],
+  "3": [
+   [
+    "De ki: Onları ilk defa yaratmış olan diriltecek.",
+    28.15
+   ],
+   [
+    "Çünkü O, her türlü yaratmayı gayet iyi bilir.",
+    38.65
+   ]
+  ],
+  "4": [
+   [
+    "Yeşil ağaçtan sizin için ateş çıkaran O’dur.",
+    44.0
+   ],
+   [
+    "İşte siz ateşi ondan yakıyorsunuz.",
+    51.5
+   ]
+  ],
+  "5": [
+   [
+    "Gökleri ve yeri yaratan, onların benzerlerini yaratmaya kadir değil midir?",
+    61.7
+   ],
+   [
+    "Evet! Elbette kadirdir. O, her şeyi hakkıyla bilen yaratıcıdır.",
+    74.45
+   ]
+  ],
+  "6": [
+   [
+    "Bir şey yaratmak istediği zaman O’nun yaptığı, sadece “Ol!” demektir.",
+    79.65
+   ],
+   [
+    "Hemen oluverir.",
+    93.4
+   ]
+  ],
+  "7": [
+   [
+    "Her şeyin mülkü kendi elinde olan Allah’ın şanı ne yücedir!",
+    97.15
+   ],
+   [
+    "Siz de O’na döneceksiniz.",
+    102.8
+   ]
+  ]
+ },
+ "yanki": 0.32,
+ "tefekkur": {
+  "sure": 9.5,
+  "satirlar": [
+   [
+    "Yeşil yaprak, güneş ışığını fotosentezle yakalayıp odunda biriktirir.",
+    0.8
+   ],
+   [
+    "Odun yandığında çıkan ısı ve ışık, ağacın yıllarca topladığı güneş enerjisidir.",
+    3.4
+   ],
+   [
+    "“Yeşil ağaçtan sizin için ateş çıkaran O’dur.” (Yâsîn, 80)",
+    6.0
+   ]
+  ]
+ }
+}
