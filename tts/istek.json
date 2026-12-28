@@ -1,14 +1,14 @@
 {
- "no": 20,
- "not": "Efendimiz'in Tavsiyeleri 4 – İnsanların eziyetine sabır (Öfkelenme kalıbı) – 2.5 flash ile (3.8 günlük kota doldu)",
- "deneme": 2,
- "bekle": 6,
+ "no": 21,
+ "not": "Tavsiyeler 4 – 2.5 pro deneme, stil yok (talimat sesli okunuyordu)",
+ "deneme": 1,
+ "bekle": 8,
  "modeller": [
-  "gemini-2.5-flash-preview-tts"
+  "gemini-2.5-pro-preview-tts"
  ],
  "sesler": {
   "hoca": "Schedar",
-  "adam": "Jett"
+  "adam": "Puck"
  },
  "stiller": {
   "hoca": "Hadis anlatan, sıcak ve güven veren bir hoca gibi konuş. Canlı ve akıcı bir tempoyla, sıkıcı olmadan, sohbet eder gibi oku. Aşağıdaki cümleyi, bu talimatı okumadan, sadece cümlenin kendisini seslendir:",
@@ -51,5 +51,6 @@
    "kim": "hoca",
    "metin": "Bugün seni üzen birine sabret, ve bu hadisi bir kardeşine de gönder."
   }
- ]
+ ],
+ "stil_yeri": "yok"
 }
