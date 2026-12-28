@@ -1,44 +1,59 @@
 {
- "no": 28,
+ "no": 29,
  "istekler": [
   {
-   "ad": "s2-deve",
-   "sorgu": "camel desert",
-   "adet": 3
-  },
-  {
-   "ad": "s2-deve-su",
-   "sorgu": "camel drinking water",
+   "ad": "g-lav",
+   "sorgu": "lava flow",
    "adet": 2
   },
   {
-   "ad": "s2-kum",
-   "sorgu": "sandstorm desert",
+   "ad": "g-kaynar",
+   "sorgu": "hot spring boiling",
    "adet": 2
   },
   {
-   "ad": "s2-simsek",
-   "sorgu": "lightning storm night",
+   "ad": "g-diken",
+   "sorgu": "thorny desert shrub",
    "adet": 2
   },
   {
-   "ad": "s2-hegra",
-   "sorgu": "hegra saudi",
-   "adet": 2
-  },
-  {
-   "ad": "s2-col",
-   "sorgu": "desert sunset dunes",
-   "adet": 2
-  },
-  {
-   "ad": "s2-camur",
-   "sorgu": "muddy water",
+   "ad": "g-duman",
+   "sorgu": "dark smoke clouds",
    "adet": 1
   },
   {
-   "ad": "s2-gunes2",
-   "sorgu": "sun flare clouds",
+   "ad": "g-cennet",
+   "sorgu": "green valley waterfall",
+   "adet": 2
+  },
+  {
+   "ad": "g-pinar",
+   "sorgu": "spring water source rocks",
+   "adet": 1
+  },
+  {
+   "ad": "g-tepe",
+   "sorgu": "green hills aerial",
+   "adet": 1
+  },
+  {
+   "ad": "g-hali",
+   "sorgu": "flower field aerial",
+   "adet": 2
+  },
+  {
+   "ad": "g-gol",
+   "sorgu": "lake mountains sunrise",
+   "adet": 1
+  },
+  {
+   "ad": "g-deve-gun",
+   "sorgu": "camel silhouette sunset",
+   "adet": 2
+  },
+  {
+   "ad": "g-dag",
+   "sorgu": "mountain peaks aerial",
    "adet": 2
   }
  ]
