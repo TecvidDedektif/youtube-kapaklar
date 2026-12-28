@@ -1,49 +1,49 @@
 {
- "no": 33,
+ "no": 34,
  "istekler": [
   {
-   "ad": "c-gemi",
-   "sorgu": "sailing ship ocean",
+   "ad": "d-yanardag",
+   "sorgu": "volcano eruption",
    "adet": 2
   },
   {
-   "ad": "c-dalga",
-   "sorgu": "stormy ocean waves",
+   "ad": "d-ates",
+   "sorgu": "flames dark background",
    "adet": 2
   },
   {
-   "ad": "c-deniz",
-   "sorgu": "calm sea aerial",
+   "ad": "d-tapinak",
+   "sorgu": "ancient temple ruins",
    "adet": 2
   },
   {
-   "ad": "c-golge",
-   "sorgu": "tree shade sunlight",
+   "ad": "d-deve",
+   "sorgu": "camels herd desert",
    "adet": 2
   },
   {
-   "ad": "c-meyve",
-   "sorgu": "fruit orchard trees",
+   "ad": "d-simsek",
+   "sorgu": "lightning storm clouds",
    "adet": 2
   },
   {
-   "ad": "c-selale",
-   "sorgu": "tropical waterfall",
+   "ad": "d-sabah",
+   "sorgu": "misty morning valley",
    "adet": 2
   },
   {
-   "ad": "c-kus",
-   "sorgu": "birds flock sky",
+   "ad": "d-nehir",
+   "sorgu": "river aerial",
    "adet": 2
   },
   {
-   "ad": "c-koyun",
-   "sorgu": "sheep grazing",
+   "ad": "d-kitap",
+   "sorgu": "old book pages",
    "adet": 2
   },
   {
-   "ad": "c-inek",
-   "sorgu": "cows grazing meadow",
+   "ad": "d-isik",
+   "sorgu": "light rays clouds",
    "adet": 2
   }
  ]
