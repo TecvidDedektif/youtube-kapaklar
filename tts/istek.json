@@ -1,56 +1,45 @@
 {
- "no": 21,
- "not": "Tavsiyeler 4 – 2.5 pro deneme, stil yok (talimat sesli okunuyordu)",
- "deneme": 1,
- "bekle": 8,
+ "no": 19,
+ "not": "Risale'den 1000 Kelime – Bölüm 14-20 (1. bölüm stili)",
+ "deneme": 3,
+ "bekle": 5,
  "modeller": [
-  "gemini-2.5-pro-preview-tts"
+  "gemini-3.8-flash-tts"
  ],
  "sesler": {
-  "hoca": "Schedar",
-  "adam": "Puck"
+  "tr": "Bodi"
  },
  "stiller": {
-  "hoca": "Hadis anlatan, sıcak ve güven veren bir hoca gibi konuş. Canlı ve akıcı bir tempoyla, sıkıcı olmadan, sohbet eder gibi oku. Aşağıdaki cümleyi, bu talimatı okumadan, sadece cümlenin kendisini seslendir:",
-  "adam": "Derdini anlatan, biraz bıkmış ama samimi bir genç gibi konuş. Doğal ve akıcı bir tempoyla oku. Aşağıdaki cümleyi, bu talimatı okumadan, sadece cümlenin kendisini seslendir:"
+  "tr": "Risale-i Nur dersi okuyan, ağırbaşlı ve huzurlu bir hoca gibi oku. Ses sıcak, derin ve sakin olsun, acele etme. Osmanlıca kelimeleri doğru ve özenle telaffuz et: şapkalı harfleri uzat (â, î, û). Her kelimeyi söyledikten sonra dinleyen aklına yerleştirsin diye kısa bir ara ver, sonra anlamını yumuşak ve açık bir sesle söyle. Her satırın sonunda iki saniye sus. Giriş ve kapanışı samimi, davet eden bir tonla oku. Aşağıdaki metni, bu talimatları okumadan, sadece metnin kendisini seslendir:"
  },
  "satirlar": [
   {
-   "kim": "hoca",
-   "metin": "İnsanlardan uzak durmak mı daha hayırlı, yoksa onların arasında yaşamak mı?"
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. On dördüncü bölüm.\n\nEsmâ... İsimler.\n\nEvliyâ... Veliler.\n\nFermân... Buyruk.\n\nFukarâ... Fakirler.\n\nFâide... Fayda.\n\nHademe... Hizmetçiler.\n\nHalketmek... Yaratmak.\n\nHarekât... Hareketler, davranışlar.\n\nHevâ... Nefsin arzuları.\n\nHimâye... Koruma.\n\nTekrar et, aklında kalsın. On beşinci bölümde görüşmek üzere."
   },
   {
-   "kim": "adam",
-   "metin": "Komşum beni çok üzüyor. Akrabam da, iş arkadaşım da. Herkesten uzaklaşsam daha iyi olmaz mı?"
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. On beşinci bölüm.\n\nHisse... Pay.\n\nHâmid... Hamd eden.\n\nHâvî... İçine alan, taşıyan.\n\nİcâd... Var etme, yaratma.\n\nİdâme... Sürdürme.\n\nİfrat... Aşırıya gitme.\n\nİkâme... Yerine koyma.\n\nİntizam... Düzen.\n\nİstidat... Kabiliyet.\n\nİstihdam... Çalıştırma, görevlendirme.\n\nTekrar et, aklında kalsın. On altıncı bölümde görüşmek üzere."
   },
   {
-   "kim": "hoca",
-   "metin": "Efendimiz bunun cevabını tek bir cümlede verdi:"
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. On altıncı bölüm.\n\nİstîlâ... İşgal, kaplama.\n\nİzâhat... Açıklamalar.\n\nİçtimâî... Toplumsal.\n\nKâide... Kural.\n\nKelimât... Sözler.\n\nKeşif... Gizli olanı görme.\n\nKuvâ... Güçler.\n\nMahbûbiyet... Sevilme, sevgiye erme.\n\nMahsulât... Ürünler.\n\nMaksûd... Amaçlanan.\n\nTekrar et, aklında kalsın. On yedinci bölümde görüşmek üzere."
   },
   {
-   "kim": "hoca",
-   "metin": "İnsanların arasına karışıp, onların eziyetlerine sabreden mümin…"
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. On yedinci bölüm.\n\nMazhar... Bir şeye erişen, onu gösteren.\n\nMenzil... Konak, durak.\n\nMenşe... Kaynak, köken.\n\nMevcûdiyet... Varlık.\n\nMukaddime... Giriş, başlangıç.\n\nMusîbet... Belâ, sıkıntı.\n\nMutlak... Tam, kayıtsız şartsız.\n\nMâlik... Sahip.\n\nMüfessir... Kur'an'ı açıklayan âlim.\n\nNazar... Bakış, göz.\n\nTekrar et, aklında kalsın. On sekizinci bölümde görüşmek üzere."
   },
   {
-   "kim": "hoca",
-   "metin": "…insanlara karışmayan ve eziyetlerine sabretmeyen müminden daha büyük ecir alır."
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. On sekizinci bölüm.\n\nNisbeten... Göre, oranla.\n\nNüfus... Nefisler.\n\nRivâyât... Nakledilen haberler.\n\nSelîm... Sağlam, temiz.\n\nSevketmek... Yöneltmek, sürüklemek.\n\nSâfî... Saf, temiz.\n\nSâir... Diğer.\n\nTaassup... Bağnazlık, tutuculuk.\n\nTedbir... Düzenleme, işini görme.\n\nTefrik... Ayırt etme.\n\nTekrar et, aklında kalsın. On dokuzuncu bölümde görüşmek üzere."
   },
   {
-   "kim": "adam",
-   "metin": "Yani beni üzen şeyler bile sevaba mı dönüşüyor?"
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. On dokuzuncu bölüm.\n\nTenvir... Aydınlatma.\n\nTerbiye... Yetiştirme, olgunlaştırma.\n\nTerhis... Görevden ayrılma.\n\nTeşkilât... Kuruluş, düzen.\n\nTâife... Topluluk.\n\nUlemâ... Âlimler.\n\nUmumen... Hepsi birden.\n\nVehim... Kuruntu.\n\nZelzele... Sarsıntı, deprem.\n\nZâil... Geçici, yok olan.\n\nTekrar et, aklında kalsın. Yirminci bölümde görüşmek üzere."
   },
   {
-   "kim": "hoca",
-   "metin": "Evet. Komşunun gürültüsü, kırıcı bir söz, haksız bir bakış… Sabrettiğin her biri, Allah katında ecir olarak yazılır."
-  },
-  {
-   "kim": "hoca",
-   "metin": "Kaçmak kolay. Asıl güzel olan, insanların arasında kalıp güzel ahlâkını korumak."
-  },
-  {
-   "kim": "hoca",
-   "metin": "Bugün seni üzen birine sabret, ve bu hadisi bir kardeşine de gönder."
+   "kim": "tr",
+   "metin": "Risale'den bin kelime. Yirminci bölüm.\n\nZâika... Tat alma duyusu.\n\nÂsap... Sinirler.\n\nÂyine... Ayna.\n\nÂzam... En büyük.\n\nÎkaz... Uyarma, uyandırma.\n\nŞimâl... Kuzey.\n\nŞükrâniye... Şükür vazifesi.\n\nŞühedâ... Şehitler.\n\nÂrif... Allah'ı tanımış veli.\n\nÂrıza... Engel, aksaklık.\n\nTekrar et, aklında kalsın. Yirmi birinci bölümde görüşmek üzere."
   }
- ],
- "stil_yeri": "yok"
+ ]
 }
