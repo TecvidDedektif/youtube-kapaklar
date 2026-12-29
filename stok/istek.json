@@ -1,44 +1,34 @@
 {
- "no": 35,
+ "no": 36,
  "istekler": [
   {
-   "ad": "e-mihrab",
-   "sorgu": "mosque interior light",
+   "ad": "h-salyangoz",
+   "sorgu": "nautilus shell",
    "adet": 2
   },
   {
-   "ad": "e-camigece",
-   "sorgu": "mosque night",
+   "ad": "h-kanyon",
+   "sorgu": "deep canyon aerial",
    "adet": 2
   },
   {
-   "ad": "e-kuran",
-   "sorgu": "quran book",
+   "ad": "h-kumsaati",
+   "sorgu": "hourglass",
    "adet": 2
   },
   {
-   "ad": "e-tesbih",
-   "sorgu": "islamic lantern",
+   "ad": "h-terazi",
+   "sorgu": "balance scale",
    "adet": 2
   },
   {
-   "ad": "e-hilal",
-   "sorgu": "crescent moon night sky",
+   "ad": "h-incir",
+   "sorgu": "fig fruit tree",
    "adet": 2
   },
   {
-   "ad": "e-toz",
-   "sorgu": "gold dust particles black",
-   "adet": 2
-  },
-  {
-   "ad": "e-isik",
-   "sorgu": "light rays dust dark",
-   "adet": 2
-  },
-  {
-   "ad": "e-safak",
-   "sorgu": "mosque sunrise",
+   "ad": "h-zeytin",
+   "sorgu": "olive tree",
    "adet": 2
   }
  ]
