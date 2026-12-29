@@ -1,5 +1,5 @@
 {
- "no": 28,
+ "no": 29,
  "not": "Efendimiz'in Tavsiyeleri 4 – eziyete sabır (stil yok)",
  "deneme": 2,
  "bekle": 8,
@@ -48,5 +48,9 @@
    "kim": "hoca",
    "metin": "Bugün seni üzen birine sabret, ve bu hadisi bir kardeşine de gönder."
   }
- ]
+ ],
+ "stiller": {
+  "hoca": "",
+  "adam": ""
+ }
 }
