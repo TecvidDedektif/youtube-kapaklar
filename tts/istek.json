@@ -1,48 +1,50 @@
 {
- "no": 30,
- "not": "Tavsiyeler 4 – kalan satırlar 2,4,5,6,7,8,9",
- "deneme": 2,
+ "no": 31,
+ "not": "Ezber videoları tanıtım Short'u (Schedar)",
+ "deneme": 3,
  "bekle": 8,
  "stil_yeri": "yok",
  "modeller": [
   "gemini-3.8-flash-tts"
  ],
  "sesler": {
-  "hoca": "Schedar",
-  "adam": "Jett"
+  "hoca": "Schedar"
  },
  "satirlar": [
   {
-   "kim": "adam",
-   "metin": "Komşum beni çok üzüyor. Akrabam da, iş arkadaşım da. Herkesten uzaklaşsam daha iyi olmaz mı?"
+   "kim": "hoca",
+   "metin": "Bu âyetin devamını ezberden okuyabilir misin?"
   },
   {
    "kim": "hoca",
-   "metin": "İnsanların arasına karışıp, onların eziyetlerine sabreden mümin…"
+   "metin": "Okuyabildiysen, mâşallah! Takıldıysan, bu videolar tam sana göre."
   },
   {
    "kim": "hoca",
-   "metin": "…insanlara karışmayan ve eziyetlerine sabretmeyen müminden daha büyük ecir alır."
-  },
-  {
-   "kim": "adam",
-   "metin": "Yani beni üzen şeyler bile sevaba mı dönüşüyor?"
+   "metin": "Hikmetin Dönüşü kanalında artık ezber videoları var!"
   },
   {
    "kim": "hoca",
-   "metin": "Evet. Komşunun gürültüsü, kırıcı bir söz, haksız bir bakış… Sabrettiğin her biri, Allah katında ecir olarak yazılır."
+   "metin": "Önce dinliyorsun. Okunan her kelime sarı yanıyor."
   },
   {
    "kim": "hoca",
-   "metin": "Kaçmak kolay. Asıl güzel olan, insanların arasında kalıp güzel ahlâkını korumak."
+   "metin": "Sonra ses susuyor, âyet kapanıyor… ve sıra sana geliyor."
   },
   {
    "kim": "hoca",
-   "metin": "Bugün seni üzen birine sabret, ve bu hadisi bir kardeşine de gönder."
+   "metin": "Ardından kendini kontrol ediyor, âyetleri birleştiriyorsun."
+  },
+  {
+   "kim": "hoca",
+   "metin": "Fâtiha'dan Duhâ'ya bütün kısa sûreler, Âyetü'l-Kürsî, Âmenerrasûlü… Her gün bir yenisi geliyor!"
+  },
+  {
+   "kim": "hoca",
+   "metin": "Peki sen ilk hangisini ezberleyeceksin? Yoruma yaz, hadi başlayalım!"
   }
  ],
  "stiller": {
-  "hoca": "",
-  "adam": ""
+  "hoca": ""
  }
 }
