@@ -1,0 +1,47 @@
+# Nebe (78) – üç bölüm
+N78=[
+("Birbirlerine neyi soruyorlar?","Waarover vragen zij elkaar?"),
+("O büyük haberi mi?","Over het geweldige bericht,"),
+("Hakkında ayrılığa düştükleri haberi?","waarover zij het oneens zijn."),
+("Hayır! Yakında bilecekler.","Welnee! Zij zullen het weten."),
+("Yine hayır! Yakında bilecekler.","Nogmaals: welnee! Zij zullen het weten."),
+("Biz yeryüzünü bir döşek yapmadık mı?","Hebben Wij de aarde niet tot een rustplaats gemaakt,"),
+("Dağları da birer kazık?","en de bergen tot pinnen?"),
+("Sizi çift çift yarattık.","En Wij hebben jullie in paren geschapen,"),
+("Uykunuzu bir dinlenme kıldık.","en Wij maakten jullie slaap tot rust,"),
+("Geceyi bir örtü yaptık.","en Wij maakten de nacht tot een bedekking,"),
+("Gündüzü de geçim vakti kıldık.","en Wij maakten de dag om in het levensonderhoud te voorzien."),
+("Üstünüzde yedi sağlam gök bina ettik.","En Wij bouwden boven jullie zeven stevige hemelen,"),
+("Parıl parıl yanan bir kandil yarattık.","en Wij plaatsten een schitterende lamp."),
+("Yoğun bulutlardan şarıl şarıl akan su indirdik,","En Wij zonden uit de regenwolken stromend water neer,"),
+("onunla taneler ve bitkiler çıkaralım diye,","om daarmee graan en planten voort te brengen,"),
+("sarmaş dolaş bahçeler de.","en dichtbegroeide tuinen."),
+("Şüphesiz hüküm günü, belirlenmiş bir vakittir.","Voorwaar, de Dag van de Beslissing is een vastgesteld tijdstip:"),
+("Sûr’a üfürüldüğü gün bölük bölük gelirsiniz.","de Dag waarop op de Bazuin wordt geblazen en jullie in groepen komen,"),
+("Gök açılır, kapı kapı olur.","en de hemel wordt geopend en tot poorten wordt,"),
+("Dağlar yürütülür, serap olur.","en de bergen worden bewogen en tot een luchtspiegeling worden."),
+("Şüphesiz cehennem bir gözetleme yeridir,","Voorwaar, de Hel ligt op de loer,"),
+("azgınların varacağı yerdir.","een terugkeerplaats voor de overtreders,"),
+("Orada çağlar boyu kalırlar.","waarin zij eeuwenlang verblijven."),
+("Orada ne bir serinlik tadarlar ne de bir içecek;","Zij proeven daarin geen koelte en geen drank,"),
+("ancak kaynar su ve irin.","behalve kokend water en etter,"),
+("Yaptıklarına uygun bir karşılık olarak.","een passende vergelding."),
+("Çünkü onlar hesaba çekileceklerini ummuyorlardı.","Voorwaar, zij verwachtten geen afrekening,"),
+("Âyetlerimizi de yalanladıkça yalanladılar.","en zij loochenden Onze Tekenen volkomen."),
+("Biz ise her şeyi yazıp saydık.","En alles hebben Wij in een Boek opgetekend."),
+("Tadın! Artık size azaptan başka bir şey artırmayacağız.","Proeft dan! Wij zullen jullie niets vermeerderen dan de bestraffing."),
+("Şüphesiz takvâ sahipleri için kurtuluş vardır:","Voorwaar, voor de godvrezenden is er een overwinning:"),
+("bahçeler ve üzüm bağları,","tuinen en druiven,"),
+("hep aynı yaşta genç kızlar,","en jonge vrouwen van gelijke leeftijd,"),
+("dolu dolu kadehler.","en een volle beker."),
+("Orada ne boş bir söz işitirler ne de bir yalan.","Zij horen daarin geen onzin en geen leugens,"),
+("Bu, Rabbinden bir karşılık, yeterli bir ihsandır.","als beloning van jouw Heer, een toereikende gift."),
+("O, göklerin, yerin ve ikisi arasındakilerin Rabbidir, Rahmân’dır. O’nun huzurunda söz söylemeye güçleri yetmez.","De Heer van de hemelen en de aarde en wat daartussen is, de Barmhartige. Zij zijn niet bij machte Hem toe te spreken."),
+("O gün Rûh (Cebrâil) ve melekler saf saf durur; Rahmân’ın izin verdiklerinden başkası konuşamaz, o da doğruyu söyler.","De Dag waarop de Geest (Djibriel) en de engelen in rijen staan. Zij spreken niet, behalve wie de Barmhartige toestemming geeft en die het juiste zegt."),
+("İşte bu, hak olan gündür. Artık dileyen, Rabbine varan bir yol tutsun.","Dat is de ware Dag. Wie wil, neemt dan een weg terug naar zijn Heer."),
+("Biz sizi yakın bir azapla uyardık. O gün kişi ellerinin önceden yaptığına bakar; kâfir de: “Keşke toprak olsaydım!” der.","Wij hebben jullie gewaarschuwd voor een nabije bestraffing, op de Dag waarop de mens ziet wat zijn handen vooruit hebben gestuurd en de ongelovige zegt: “Was ik maar stof!”")]
+assert len(N78)==40
+def ekle(P,birlesim):
+    for ad,a,b,tek,son in (('nebe1',1,16,3,2),('nebe2',17,30,3,2),('nebe3',31,40,4,2)):
+        n=b-a+1
+        P[ad]=dict(s=78,ad=f'Nebe Sûresi · {a}–{b}',pill='سُورَةُ النَّبَاِ',tek=tek,son=son,bes=1,of=a-1,U=[(f'78:{i}',[0],*N78[i-1]) for i in range(a,b+1)],et=[f'{i}. âyet / 40' for i in range(a,b+1)],B=birlesim(n),kelime='âyet')

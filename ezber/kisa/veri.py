@@ -27,6 +27,7 @@ for s,ad in AD2.items():
     else: a_,pill,L=M2[s]; U=[(f'{s}:{i+1}',[0],tr,nl) for i,(tr,nl) in enumerate(L)]; et=[f'{i+1}. âyet / {len(L)}' for i in range(len(L))]
     n=len(U); uz=s in(98,96)
     P[ad]=dict(s=s,ad=a_,pill=pill,tek=3 if uz else 4 if n>8 else 5,son=2 if uz else 3,bes=1,U=U,et=et,B=birlesim(n),kelime='bölüm' if s==98 else 'âyet')
+from veri3 import ekle as _e; _e(P,birlesim)
 BES=('1:1',[0],"Rahmân ve Rahîm olan Allah’ın adıyla.","In de naam van Allah, de Barmhartige, de Genadevolle.")
 if __name__=='__main__':
     for k,v in P.items(): print(k,v['B'])

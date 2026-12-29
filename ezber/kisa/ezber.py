@@ -83,7 +83,7 @@ def yerles(j):
             m,L=bol(gs,n,73*o)
             if m<=MX: sec=(n,o,L); break
         if sec: break
-    n,o,L=sec; TBs={1:(530,),2:(414,612),3:(382,521,660)}[n]; out=[]; ara=73*o
+    n,o,L=sec; TBs=({1:(530,),2:(400,617),3:(372,507,642)} if PK['s']==78 else {1:(530,),2:(414,612),3:(382,521,660)})[n]; out=[]; ara=73*o
     for li,(l,tb) in enumerate(zip(L,TBs)):
         par=[(i,)+pw(k,b['w'][i],o) for i in l]; par=[(i,p,tb-u) for i,p,u in par]
         for i,p,_ in par:
