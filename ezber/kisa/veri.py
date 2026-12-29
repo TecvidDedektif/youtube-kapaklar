@@ -18,6 +18,13 @@ P={}
 for s,ad in AD.items():
     a_,pill,L=M[s]; n=len(L)
     P[ad]=dict(s=s,ad=a_,pill=pill,tek=5,son=3,bes=int(s!=1),U=[(f'{s}:{i+1}',[0],tr,nl) for i,(tr,nl) in enumerate(L)],et=[f'{i+1}. âyet / {n}' for i in range(n)],B=birlesim(n))
+from veri2 import M2,B98
+AD2={102:'tekasur',101:'karia',100:'adiyat',99:'zilzal',98:'beyyine',97:'kadir',96:'alak',95:'tin',94:'insirah',93:'duha'}
+for s,ad in AD2.items():
+    if s==98: a_,pill,Q=B98; U=[(v_,[d_],tr,nl) for v_,d_,tr,nl in Q]; et=[]; ay=[u[0].split(':')[1] for u in U]; et=[f"{y}. âyet / 8"+(f" · {ay[:i+1].count(y)}. kısım" if ay.count(y)>1 else '') for i,y in enumerate(ay)]
+    else: a_,pill,L=M2[s]; U=[(f'{s}:{i+1}',[0],tr,nl) for i,(tr,nl) in enumerate(L)]; et=[f'{i+1}. âyet / {len(L)}' for i in range(len(L))]
+    n=len(U); uz=s in(98,96)
+    P[ad]=dict(s=s,ad=a_,pill=pill,tek=3 if uz else 4 if n>8 else 5,son=2 if uz else 3,bes=1,U=U,et=et,B=birlesim(n),kelime='bölüm' if s==98 else 'âyet')
 BES=('1:1',[0],"Rahmân ve Rahîm olan Allah’ın adıyla.","In de naam van Allah, de Barmhartige, de Genadevolle.")
 if __name__=='__main__':
     for k,v in P.items(): print(k,v['B'])

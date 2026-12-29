@@ -158,14 +158,14 @@ def oku(v,etiket='ŞİMDİ SEN OKU'):
         if i=='g' or i<=BIL[v]['tek']: koy(a,p,x,y)
     return a
 def okuhepsi():
-    iki=N>4; sat=(N+1)//2 if iki else N; adim=min(140,480//sat); o=.40 if adim>105 else .32; y0=300+adim*.72; H_=[]
+    uc=N>12; iki=N>4; sat=(N+2)//3 if uc else (N+1)//2 if iki else N; adim=min(140,(510 if N>10 else 480)//sat); o=.40 if adim>105 else .32 if adim>=95 else .27; y0=300+adim*.72; H_=[]
     for q in range(N):
-        kol=q//sat; x=(1740 if kol==0 else 900) if iki else 1500; gen=780 if iki else 1080; H_.append((q,x,y0+(q%sat)*adim,gen))
+        kol=q//sat; x=(1770-kol*565) if uc else (1740 if kol==0 else 900) if iki else 1500; gen=530 if uc else 780 if iki else 1080; H_.append((q,x,y0+(q%sat)*adim,gen))
     def ciz(c):
         ust(c,0,'ŞİMDİ SEN OKU',(.62,.16,.17),'Baştan sona'); alt(c,'Ezberden')
         for q,x,y,gen in H_:
             c.new_path(); c.arc(x-24,y-20,24,0,7); c.set_source_rgb(*YESIL); c.fill(); yaz(c,str(q+1),x-24,y-10,28,(.98,.93,.80),k=1)
-        yaz(c,'Hepsini baştan sona ezberden oku. Her âyetin yalnız ilk kelimesi görünüyor.',W/2,860,34,k=1)
+        yaz(c,'Hepsini baştan sona ezberden oku. Her '+('bölümün' if AD=='beyyine' else 'âyetin')+' yalnız ilk kelimesi görünüyor.',W/2,860,34,k=1)
         for q,x,y,gen in H_:
             b=BIL[q]; p,_=pw(b['k'],b['w'][b['tek']],o); r_=x-70-p.shape[1]-28; l_=x-gen
             if len(b['w'])>1: bar(c,l_,y-36,r_-l_,30)
@@ -193,9 +193,9 @@ BOL=[]
 if PK.get('bes'): d(N,'BESMELE','Dinle',None,1.0)
 kal=list(PK['B']); 
 for v in range(N):
-    BOL.append((t,f'{v+1}. âyet')); tek(v,PK['tek'])
+    BOL.append((t,f'{v+1}. '+('bölüm' if AD=='beyyine' else 'âyet'))); tek(v,PK['tek'])
     while kal and max(kal[0][0])==v:
-        L,n=kal.pop(0); BOL.append((t,f'Birleştir: {L[0]+1}–{L[-1]+1}. âyet')); birlestir(L,n,f'BİRLEŞTİR: {L[0]+1} – {L[-1]+1}. ÂYET')
+        L,n=kal.pop(0); BOL.append((t,f'Birleştir: {L[0]+1}–{L[-1]+1}. '+('bölüm' if AD=='beyyine' else 'âyet'))); birlestir(L,n,f'BİRLEŞTİR: {L[0]+1} – {L[-1]+1}. '+('BÖLÜM' if AD=='beyyine' else 'ÂYET'))
 BOL.append((t,'Baştan sona dinle')); birlestir(range(N),PK['son'],'BAŞTAN SONA')
 BOL.append((t,'Şimdi sen oku')); s('h',sum(len(D[v]) for v in range(N))/SR*1.25+3)
 BOL.append((t,'Son kontrol'))
