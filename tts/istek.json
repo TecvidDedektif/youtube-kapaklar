@@ -1,50 +1,24 @@
 {
- "no": 31,
- "not": "Ezber videoları tanıtım Short'u (Schedar)",
+ "no": 32,
+ "not": "Hafıza Oyunu tanıtım Short'u (Schedar)",
  "deneme": 3,
  "bekle": 8,
  "stil_yeri": "yok",
  "modeller": [
-  "gemini-3.8-flash-tts"
+  "gemini-3.8-flash-tts",
+  "gemini-2.5-flash-preview-tts",
+  "gemini-2.5-pro-preview-tts"
  ],
  "sesler": {
   "hoca": "Schedar"
  },
+ "stiller": {
+  "hoca": ""
+ },
  "satirlar": [
   {
    "kim": "hoca",
-   "metin": "Bu âyetin devamını ezberden okuyabilir misin?"
-  },
-  {
-   "kim": "hoca",
-   "metin": "Okuyabildiysen, mâşallah! Takıldıysan, bu videolar tam sana göre."
-  },
-  {
-   "kim": "hoca",
-   "metin": "Hikmetin Dönüşü kanalında artık ezber videoları var!"
-  },
-  {
-   "kim": "hoca",
-   "metin": "Önce dinliyorsun. Okunan her kelime sarı yanıyor."
-  },
-  {
-   "kim": "hoca",
-   "metin": "Sonra ses susuyor, âyet kapanıyor… ve sıra sana geliyor."
-  },
-  {
-   "kim": "hoca",
-   "metin": "Ardından kendini kontrol ediyor, âyetleri birleştiriyorsun."
-  },
-  {
-   "kim": "hoca",
-   "metin": "Fâtiha'dan Duhâ'ya bütün kısa sûreler, Âyetü'l-Kürsî, Âmenerrasûlü… Her gün bir yenisi geliyor!"
-  },
-  {
-   "kim": "hoca",
-   "metin": "Peki sen ilk hangisini ezberleyeceksin? Yoruma yaz, hadi başlayalım!"
+   "metin": "Bir sûreyi oyun oynar gibi ezberleyebilir misin? Her âyet bir seviye. Önce oku, sonra tamamla, sonra ezberden söyle. Kelimelerin anlamı ve kısa tefsiri de yanında. Mini sınavlarla puan topla, finalde sûrenin tamamını ezberden oku. Hafıza Oyunu, yakında Hikmetin Dönüşü'nde! İlk sûreler: Tîn ve İnşirâh. Abone ol, kaçırma!"
   }
- ],
- "stiller": {
-  "hoca": ""
- }
+ ]
 }
