@@ -1,6 +1,6 @@
 {
- "no": 32,
- "not": "Hafıza Oyunu tanıtım Short'u (Schedar)",
+ "no": 33,
+ "not": "Hafıza Oyunu tanıtımı v2 (adım adım)",
  "deneme": 3,
  "bekle": 8,
  "stil_yeri": "yok",
@@ -18,7 +18,7 @@
  "satirlar": [
   {
    "kim": "hoca",
-   "metin": "Bir sûreyi oyun oynar gibi ezberleyebilir misin? Her âyet bir seviye. Önce oku, sonra tamamla, sonra ezberden söyle. Kelimelerin anlamı ve kısa tefsiri de yanında. Mini sınavlarla puan topla, finalde sûrenin tamamını ezberden oku. Hafıza Oyunu, yakında Hikmetin Dönüşü'nde! İlk sûreler: Tîn ve İnşirâh. Abone ol, kaçırma!"
+   "metin": "Bir sûreyi adım adım, kolayca ezberlemek ister misin? Her âyet bir seviye. Önce oku, sonra tamamla, sonra ezberden söyle. Kelimelerin anlamı ve kısa tefsiri de yanında. Mini sınavlarla puan topla, finalde sûrenin tamamını ezberden oku. Hafıza Oyunu, yakında Hikmetin Dönüşü'nde! İlk sûreler: Tîn ve İnşirâh. Abone ol, kaçırma!"
   }
  ]
 }
