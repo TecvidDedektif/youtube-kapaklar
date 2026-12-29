@@ -1,36 +1,52 @@
 {
- "no": 27,
- "not": "Garaj v3: Rıza ve İbrahim abi giriş cümleleri (ikişer deneme)",
- "deneme": 3,
- "bekle": 5,
+ "no": 28,
+ "not": "Efendimiz'in Tavsiyeleri 4 – eziyete sabır (stil yok)",
+ "deneme": 2,
+ "bekle": 8,
+ "stil_yeri": "yok",
  "modeller": [
-  "gemini-2.5-flash-preview-tts",
-  "gemini-2.5-pro-preview-tts",
   "gemini-3.8-flash-tts"
  ],
- "stil_yeri": "yok",
  "sesler": {
-  "tr": "Schedar"
- },
- "stiller": {
-  "tr": ""
+  "hoca": "Schedar",
+  "adam": "Jett"
  },
  "satirlar": [
   {
-   "kim": "tr",
-   "metin": "Rıza abinin hatırlattığı gibi, Peygamber Efendimiz buyuruyor:"
+   "kim": "hoca",
+   "metin": "İnsanlardan uzak durmak mı daha hayırlı, yoksa onların arasında yaşamak mı?"
   },
   {
-   "kim": "tr",
-   "metin": "Rıza abinin hatırlattığı gibi, Peygamber Efendimiz buyuruyor:"
+   "kim": "adam",
+   "metin": "Komşum beni çok üzüyor. Akrabam da, iş arkadaşım da. Herkesten uzaklaşsam daha iyi olmaz mı?"
   },
   {
-   "kim": "tr",
-   "metin": "İbrahim abi ne güzel söylüyor:"
+   "kim": "hoca",
+   "metin": "Efendimiz bunun cevabını tek bir cümlede verdi:"
   },
   {
-   "kim": "tr",
-   "metin": "İbrahim abi ne güzel söylüyor:"
+   "kim": "hoca",
+   "metin": "İnsanların arasına karışıp, onların eziyetlerine sabreden mümin…"
+  },
+  {
+   "kim": "hoca",
+   "metin": "…insanlara karışmayan ve eziyetlerine sabretmeyen müminden daha büyük ecir alır."
+  },
+  {
+   "kim": "adam",
+   "metin": "Yani beni üzen şeyler bile sevaba mı dönüşüyor?"
+  },
+  {
+   "kim": "hoca",
+   "metin": "Evet. Komşunun gürültüsü, kırıcı bir söz, haksız bir bakış… Sabrettiğin her biri, Allah katında ecir olarak yazılır."
+  },
+  {
+   "kim": "hoca",
+   "metin": "Kaçmak kolay. Asıl güzel olan, insanların arasında kalıp güzel ahlâkını korumak."
+  },
+  {
+   "kim": "hoca",
+   "metin": "Bugün seni üzen birine sabret, ve bu hadisi bir kardeşine de gönder."
   }
  ]
 }
