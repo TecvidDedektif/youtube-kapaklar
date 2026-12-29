@@ -1,24 +1,78 @@
 {
- "no": 29,
- "not": "Bacanak 3: Son El (Schedar)",
+ "no": 30,
+ "not": "Fatma & Gülseren telefon skeci (iki kadın sesi)",
  "deneme": 3,
  "bekle": 8,
- "stil_yeri": "yok",
+ "stil_yeri": "onek",
  "modeller": [
   "gemini-3.8-flash-tts",
   "gemini-2.5-flash-preview-tts",
   "gemini-2.5-pro-preview-tts"
  ],
  "sesler": {
-  "hoca": "Schedar"
+  "fatma_1": "Laomedeia",
+  "gul_2": "Sulafat",
+  "gul_3": "Sulafat",
+  "fatma_4": "Laomedeia",
+  "gul_5": "Sulafat",
+  "fatma_6": "Laomedeia",
+  "fatma2_7": "Aoede",
+  "gul2_8": "Gacrux",
+  "fatma2_9": "Aoede",
+  "gul2_10": "Gacrux"
  },
  "stiller": {
-  "hoca": ""
+  "fatma_1": "Read this in Turkish as a lively, warm Turkish woman talking on the phone with her older sister, natural and expressive, casual tempo:",
+  "gul_2": "Read this in Turkish as a calm, kind Turkish woman around fifty talking on the phone with her younger sister, warm and reassuring:",
+  "gul_3": "Read this in Turkish as a calm, kind Turkish woman around fifty talking on the phone with her younger sister, warm and reassuring:",
+  "fatma_4": "Read this in Turkish as a Turkish woman on the phone, genuinely shocked and amazed, very surprised and a little naive, funny comic timing, drawn-out 'Aaaa':",
+  "gul_5": "Read this in Turkish as a Turkish woman around fifty who bursts out laughing helplessly on the phone, real laughter, then says the words while still laughing:",
+  "fatma_6": "Read this in Turkish as a Turkish woman who just realized she said something silly, laughing embarrassed and giggling:",
+  "fatma2_7": "Read this in Turkish as a lively, warm Turkish woman talking on the phone with her older sister, natural and expressive, casual tempo:",
+  "gul2_8": "Read this in Turkish as a calm, kind Turkish woman around fifty talking on the phone with her younger sister, warm and reassuring:",
+  "fatma2_9": "Read this in Turkish as a Turkish woman on the phone, genuinely shocked and amazed, very surprised and a little naive, funny comic timing, drawn-out 'Aaaa':",
+  "gul2_10": "Read this in Turkish as a Turkish woman around fifty who bursts out laughing helplessly on the phone, real laughter, then says the words while still laughing:"
  },
  "satirlar": [
   {
-   "kim": "hoca",
-   "metin": "Bacanağımın en sevdiği yer neresi, biliyor musun?\n\nKahve! Okey masası, çaylar, kahkahalar…\n\nAma bu akşam başka bir randevumuz var.\n\n\"Bir el daha!\" dedi. Ben de oturdum, çayını tazeledim.\n\nSonra taşları bıraktı, beraber yola çıktık.\n\nSohbette Kur'an açıldı, kalpler yumuşadı.\n\nPeygamber Efendimiz buyuruyor:\n\n\"Bir topluluk Allah'ın evlerinden birinde toplanıp Kur'an okur ve onu aralarında müzakere ederse, üzerlerine huzur iner, rahmet onları kuşatır.\"\n\nOkey masası yarın da orada… Ama böyle bir akşam, insanın kalbinde kalıyor.\n\nBu akşam sen de bir dostunu sohbete götür!"
+   "kim": "fatma_1",
+   "metin": "Abla, eee? Nasıl geçti? Annem nasıl?"
+  },
+  {
+   "kim": "gul_2",
+   "metin": "Çok şükür, çok iyi geçti. Doktor da memnun, şimdi dinleniyor."
+  },
+  {
+   "kim": "gul_3",
+   "metin": "Dur, telefonu anneme vereyim."
+  },
+  {
+   "kim": "fatma_4",
+   "metin": "Aaaa! Konuşabiliyor mu abla?!"
+  },
+  {
+   "kim": "gul_5",
+   "metin": "Ahahahaha! Fatmaaa! Kolay bir ameliyattı kızım!"
+  },
+  {
+   "kim": "fatma_6",
+   "metin": "Hihihi… Ay, ben ne dedim?!"
+  },
+  {
+   "kim": "fatma2_7",
+   "metin": "Abla, eee? Nasıl geçti? Annem nasıl?"
+  },
+  {
+   "kim": "gul2_8",
+   "metin": "Çok şükür, çok iyi geçti. Doktor da memnun, şimdi dinleniyor."
+  },
+  {
+   "kim": "fatma2_9",
+   "metin": "Aaaa! Konuşabiliyor mu abla?!"
+  },
+  {
+   "kim": "gul2_10",
+   "metin": "Ahahahaha! Fatmaaa! Kolay bir ameliyattı kızım!"
   }
  ]
 }
