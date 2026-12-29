@@ -1,6 +1,6 @@
 {
- "no": 34,
- "not": "Hafıza Oyunu tanıtımı v3",
+ "no": 28,
+ "not": "Bacanak 3: Son El (Schedar)",
  "deneme": 3,
  "bekle": 8,
  "stil_yeri": "yok",
@@ -17,8 +17,8 @@
  },
  "satirlar": [
   {
-   "kim": "hoca",
-   "metin": "Bir sûreyi adım adım, kolayca ezberlemek ister misin? Her âyet bir seviye. Önce oku. Sonra tamamla. Sonra ezberden söyle. Kelimelerin anlamı ve kısa tefsiri de yanında. Mini sınavlarla puan topla, finalde sûrenin tamamını ezberden oku. Hafıza Oyunu, yakında Hikmetin Dönüşü'nde! İlk sûreler: Tîn ve İnşirâh. Abone ol, kaçırma!"
+   "kim": "tr",
+   "metin": "Bacanağımın en sevdiği yer neresi, biliyor musun?\n\nKahve! Okey masası, çaylar, kahkahalar…\n\nAma bu akşam başka bir randevumuz var.\n\n\"Bir el daha!\" dedi. Ben de oturdum, çayını tazeledim.\n\nSonra taşları bıraktı, beraber yola çıktık.\n\nSohbette Kur'an açıldı, kalpler yumuşadı.\n\nPeygamber Efendimiz buyuruyor:\n\n\"Bir topluluk Allah'ın evlerinden birinde toplanıp Kur'an okur ve onu aralarında müzakere ederse, üzerlerine huzur iner, rahmet onları kuşatır.\"\n\nOkey masası yarın da orada… Ama böyle bir akşam, insanın kalbinde kalıyor.\n\nBu akşam sen de bir dostunu sohbete götür!"
   }
  ]
 }
