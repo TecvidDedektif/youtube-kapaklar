@@ -1,49 +1,44 @@
 {
- "no": 34,
+ "no": 35,
  "istekler": [
   {
-   "ad": "d-yanardag",
-   "sorgu": "volcano eruption",
+   "ad": "e-mihrab",
+   "sorgu": "mosque interior light",
    "adet": 2
   },
   {
-   "ad": "d-ates",
-   "sorgu": "flames dark background",
+   "ad": "e-camigece",
+   "sorgu": "mosque night",
    "adet": 2
   },
   {
-   "ad": "d-tapinak",
-   "sorgu": "ancient temple ruins",
+   "ad": "e-kuran",
+   "sorgu": "quran book",
    "adet": 2
   },
   {
-   "ad": "d-deve",
-   "sorgu": "camels herd desert",
+   "ad": "e-tesbih",
+   "sorgu": "islamic lantern",
    "adet": 2
   },
   {
-   "ad": "d-simsek",
-   "sorgu": "lightning storm clouds",
+   "ad": "e-hilal",
+   "sorgu": "crescent moon night sky",
    "adet": 2
   },
   {
-   "ad": "d-sabah",
-   "sorgu": "misty morning valley",
+   "ad": "e-toz",
+   "sorgu": "gold dust particles black",
    "adet": 2
   },
   {
-   "ad": "d-nehir",
-   "sorgu": "river aerial",
+   "ad": "e-isik",
+   "sorgu": "light rays dust dark",
    "adet": 2
   },
   {
-   "ad": "d-kitap",
-   "sorgu": "old book pages",
-   "adet": 2
-  },
-  {
-   "ad": "d-isik",
-   "sorgu": "light rays clouds",
+   "ad": "e-safak",
+   "sorgu": "mosque sunrise",
    "adet": 2
   }
  ]
