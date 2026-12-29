@@ -1,6 +1,6 @@
 {
- "no": 29,
- "not": "Efendimiz'in Tavsiyeleri 4 – eziyete sabır (stil yok)",
+ "no": 30,
+ "not": "Tavsiyeler 4 – kalan satırlar 2,4,5,6,7,8,9",
  "deneme": 2,
  "bekle": 8,
  "stil_yeri": "yok",
@@ -13,16 +13,8 @@
  },
  "satirlar": [
   {
-   "kim": "hoca",
-   "metin": "İnsanlardan uzak durmak mı daha hayırlı, yoksa onların arasında yaşamak mı?"
-  },
-  {
    "kim": "adam",
    "metin": "Komşum beni çok üzüyor. Akrabam da, iş arkadaşım da. Herkesten uzaklaşsam daha iyi olmaz mı?"
-  },
-  {
-   "kim": "hoca",
-   "metin": "Efendimiz bunun cevabını tek bir cümlede verdi:"
   },
   {
    "kim": "hoca",
