@@ -4,7 +4,7 @@ from PIL import Image,ImageDraw,ImageFont
 W,H,FPS=1920,1080,30; SR=48000
 M=json.load(open('w/meta.json')); HZ=json.load(open('hiz.json'))
 from veri import P as PP,BES
-AD=sys.argv[1]; PK=PP[AD]; U=list(PK['U']); N=len(U)
+AD=sys.argv[1]; PK=PP[AD]; U=list(PK['U']); N=len(U); OF=PK.get('of',0)
 if PK.get('bes'): U.append(BES)      # son sırada besmele ekranı
 R_=['']*len(U)
 def lufs(v):
@@ -18,7 +18,7 @@ for j,(v,dn,tr,nl) in enumerate(U):
     s_,a_=v.split(':'); x=np.fromfile(f'a/{int(s_):03d}{int(a_):03d}.pcm',np.float32)*KZ[v]; D[j]=x[int(t0*SR):int(t1*SR)]
     if str(dn[0]) in h.get('q',{}): R_[j]=h['q'][str(dn[0])]; ws=[z[0] for z in R_[j]]
     HQ[j]=[(z[0],z[1]-t0,z[2]-t0) for z in R_[j]] if R_[j] else [(h['k'][w][0],h['k'][w][1]-t0,h['k'][w][2]-t0) for w in ws]
-    BIL.append(dict(tek=sum(z[3] for z in R_[j]) if R_[j] else 0,v=v,k=v.replace(':','_'),w=ws,gul=dn[-1]==len(us)-1 and v!='x' and j<N))
+    BIL.append(dict(tek=sum(z[3] for z in R_[j]) if R_[j] else 0,v=v,k=v.replace(':','_'),w=ws,gul=dn[-1]==len(us)-1 and (j<N or AD=='fatiha')))
 def sar(t,n,fs,it=0,k=0,mx=1560):   # dengeli satır böl
     c=cairo.Context(cairo.ImageSurface(cairo.FORMAT_ARGB32,8,8)); 
     while True:
@@ -164,7 +164,7 @@ def okuhepsi():
     def ciz(c):
         ust(c,0,'ŞİMDİ SEN OKU',(.62,.16,.17),'Baştan sona'); alt(c,'Ezberden')
         for q,x,y,gen in H_:
-            c.new_path(); c.arc(x-24,y-20,24,0,7); c.set_source_rgb(*YESIL); c.fill(); yaz(c,str(q+1),x-24,y-10,28,(.98,.93,.80),k=1)
+            c.new_path(); c.arc(x-24,y-20,24,0,7); c.set_source_rgb(*YESIL); c.fill(); yaz(c,str(q+1+OF),x-24,y-10,28,(.98,.93,.80),k=1)
         yaz(c,'Hepsini baştan sona ezberden oku. Her '+('bölümün' if AD=='beyyine' else 'âyetin')+' yalnız ilk kelimesi görünüyor.',W/2,860,34,k=1)
         for q,x,y,gen in H_:
             b=BIL[q]; p,_=pw(b['k'],b['w'][b['tek']],o); r_=x-70-p.shape[1]-28; l_=x-gen
@@ -193,9 +193,9 @@ BOL=[]
 if PK.get('bes'): d(N,'BESMELE','Dinle',None,1.0)
 kal=list(PK['B']); 
 for v in range(N):
-    BOL.append((t,f'{v+1}. '+('bölüm' if AD=='beyyine' else 'âyet'))); tek(v,PK['tek'])
+    BOL.append((t,f'{v+1+OF}. '+('bölüm' if AD=='beyyine' else 'âyet'))); tek(v,PK['tek'])
     while kal and max(kal[0][0])==v:
-        L,n=kal.pop(0); BOL.append((t,f'Birleştir: {L[0]+1}–{L[-1]+1}. '+('bölüm' if AD=='beyyine' else 'âyet'))); birlestir(L,n,f'BİRLEŞTİR: {L[0]+1} – {L[-1]+1}. '+('BÖLÜM' if AD=='beyyine' else 'ÂYET'))
+        L,n=kal.pop(0); BOL.append((t,f'Birleştir: {L[0]+1+OF}–{L[-1]+1+OF}. '+('bölüm' if AD=='beyyine' else 'âyet'))); birlestir(L,n,f'BİRLEŞTİR: {L[0]+1+OF} – {L[-1]+1+OF}. '+('BÖLÜM' if AD=='beyyine' else 'ÂYET'))
 BOL.append((t,'Baştan sona dinle')); birlestir(range(N),PK['son'],'BAŞTAN SONA')
 BOL.append((t,'Şimdi sen oku')); s('h',sum(len(D[v]) for v in range(N))/SR*1.25+3)
 BOL.append((t,'Son kontrol'))

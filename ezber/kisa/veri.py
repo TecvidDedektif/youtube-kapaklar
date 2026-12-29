@@ -18,6 +18,8 @@ P={}
 for s,ad in AD.items():
     a_,pill,L=M[s]; n=len(L)
     P[ad]=dict(s=s,ad=a_,pill=pill,tek=5,son=3,bes=int(s!=1),U=[(f'{s}:{i+1}',[0],tr,nl) for i,(tr,nl) in enumerate(L)],et=[f'{i+1}. âyet / {n}' for i in range(n)],B=birlesim(n))
+# Fâtiha: besmele yalnız başta bir kere, ezber 2. âyetten (Mecit, 29 Ara 2026)
+f_=P['fatiha']; f_['U']=f_['U'][1:]; f_['et']=f_['et'][1:]; f_['bes']=1; f_['of']=1; f_['B']=birlesim(6)
 from veri2 import M2,B98
 AD2={102:'tekasur',101:'karia',100:'adiyat',99:'zilzal',98:'beyyine',97:'kadir',96:'alak',95:'tin',94:'insirah',93:'duha'}
 for s,ad in AD2.items():
