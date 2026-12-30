@@ -1,6 +1,6 @@
 {
- "no": 30,
- "not": "Fatma & Gülseren telefon skeci (iki kadın sesi)",
+ "no": 31,
+ "not": "Hakan ve Rıza ses denemesi (Dilini Tut)",
  "deneme": 3,
  "bekle": 8,
  "stil_yeri": "onek",
@@ -10,69 +10,33 @@
   "gemini-2.5-pro-preview-tts"
  ],
  "sesler": {
-  "fatma_1": "Laomedeia",
-  "gul_2": "Sulafat",
-  "gul_3": "Sulafat",
-  "fatma_4": "Laomedeia",
-  "gul_5": "Sulafat",
-  "fatma_6": "Laomedeia",
-  "fatma2_7": "Aoede",
-  "gul2_8": "Gacrux",
-  "fatma2_9": "Aoede",
-  "gul2_10": "Gacrux"
+  "hakan_A": "Algenib",
+  "hakan_B": "Algieba",
+  "riza_A": "Charon",
+  "riza_B": "Enceladus"
  },
  "stiller": {
-  "fatma_1": "Read this in Turkish as a lively, warm Turkish woman talking on the phone with her older sister, natural and expressive, casual tempo:",
-  "gul_2": "Read this in Turkish as a calm, kind Turkish woman around fifty talking on the phone with her younger sister, warm and reassuring:",
-  "gul_3": "Read this in Turkish as a calm, kind Turkish woman around fifty talking on the phone with her younger sister, warm and reassuring:",
-  "fatma_4": "Read this in Turkish as a Turkish woman on the phone, genuinely shocked and amazed, very surprised and a little naive, funny comic timing, drawn-out 'Aaaa':",
-  "gul_5": "Read this in Turkish as a Turkish woman around fifty who bursts out laughing helplessly on the phone, real laughter, then says the words while still laughing:",
-  "fatma_6": "Read this in Turkish as a Turkish woman who just realized she said something silly, laughing embarrassed and giggling:",
-  "fatma2_7": "Read this in Turkish as a lively, warm Turkish woman talking on the phone with her older sister, natural and expressive, casual tempo:",
-  "gul2_8": "Read this in Turkish as a calm, kind Turkish woman around fifty talking on the phone with her younger sister, warm and reassuring:",
-  "fatma2_9": "Read this in Turkish as a Turkish woman on the phone, genuinely shocked and amazed, very surprised and a little naive, funny comic timing, drawn-out 'Aaaa':",
-  "gul2_10": "Read this in Turkish as a Turkish woman around fifty who bursts out laughing helplessly on the phone, real laughter, then says the words while still laughing:"
+  "hakan_A": "Read this in Turkish as a big, jolly Turkish man in his early forties with a deep, thick, full chest voice, cheerful and chatty among friends, natural conversational tempo:",
+  "hakan_B": "Read this in Turkish as a big, jolly Turkish man in his early forties with a deep, thick, full chest voice, cheerful and chatty among friends, natural conversational tempo:",
+  "riza_A": "Read this in Turkish as a kind Turkish man around sixty with a slightly raspy, mature voice, not frail and not very old, calm and dignified with a warm smile, gently warning a friend, natural tempo:",
+  "riza_B": "Read this in Turkish as a kind Turkish man around sixty with a slightly raspy, mature voice, not frail and not very old, calm and dignified with a warm smile, gently warning a friend, natural tempo:"
  },
  "satirlar": [
   {
-   "kim": "fatma_1",
-   "metin": "Abla, eee? Nasıl geçti? Annem nasıl?"
+   "kim": "hakan_A",
+   "metin": "Durun durun! Dünkü maçı gördünüz mü? Bir de hava nasıl soğudu!"
   },
   {
-   "kim": "gul_2",
-   "metin": "Çok şükür, çok iyi geçti. Doktor da memnun, şimdi dinleniyor."
+   "kim": "hakan_B",
+   "metin": "Durun durun! Dünkü maçı gördünüz mü? Bir de hava nasıl soğudu!"
   },
   {
-   "kim": "gul_3",
-   "metin": "Dur, telefonu anneme vereyim."
+   "kim": "riza_A",
+   "metin": "Hakan abi, biz buraya Kur'an, Risale okumaya geldik. Dilini tut!"
   },
   {
-   "kim": "fatma_4",
-   "metin": "Aaaa! Konuşabiliyor mu abla?!"
-  },
-  {
-   "kim": "gul_5",
-   "metin": "Ahahahaha! Fatmaaa! Kolay bir ameliyattı kızım!"
-  },
-  {
-   "kim": "fatma_6",
-   "metin": "Hihihi… Ay, ben ne dedim?!"
-  },
-  {
-   "kim": "fatma2_7",
-   "metin": "Abla, eee? Nasıl geçti? Annem nasıl?"
-  },
-  {
-   "kim": "gul2_8",
-   "metin": "Çok şükür, çok iyi geçti. Doktor da memnun, şimdi dinleniyor."
-  },
-  {
-   "kim": "fatma2_9",
-   "metin": "Aaaa! Konuşabiliyor mu abla?!"
-  },
-  {
-   "kim": "gul2_10",
-   "metin": "Ahahahaha! Fatmaaa! Kolay bir ameliyattı kızım!"
+   "kim": "riza_B",
+   "metin": "Hakan abi, biz buraya Kur'an, Risale okumaya geldik. Dilini tut!"
   }
  ]
 }
