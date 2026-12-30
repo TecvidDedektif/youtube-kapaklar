@@ -21,7 +21,7 @@ Serinin yeni bir videosu bu dosyalarla aynı düzende üretilir.
 | `kod/abone.py` | Logonun altında beliren küçük "Abone ol" rozeti: el işareti basar, tık sesi çıkar, "Abone olundu" olur |
 | `kod/ortak.py` | Ortak yardımcılar (geçiş eğrileri, renk, yuvarlak kutu, logo) |
 | `marka/` | Hazır `acilis.mp4`, `kapanis.mp4`, `abone.mov` (saydam rozet) |
-| `sesler/` | `acilis.wav`, `kapanis.wav` (açılış/kapanış sesi), `whoosh.mp3` (geçiş sesi, ElevenLabs ile üretildi) |
+| `sesler/` | `acilis.wav`, `kapanis.wav` (açılış sesi; kapanış = ElevenLabs ile üretilen 9 sn veda müziği: ney, yaylılar, piyano — `marka.py kapanis` bunu ezmesin), `whoosh.mp3` (geçiş sesi, ElevenLabs ile üretildi) |
 | `logo/logo.png` | Kanal logosu (Hikmetin Dönüşü) |
 | `yazi-tipleri/` | Poppins ve Lora (SIL Open Font License 1.1, `OFL.txt`) |
 | `ornek-veri/` | Rahmân için âyet başlangıç zamanları, kelime zamanları ve Pixabay stok sorguları (örnek) |
