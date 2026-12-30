@@ -1,6 +1,6 @@
 {
- "no": 31,
- "not": "Hakan ve Rıza ses denemesi (Dilini Tut)",
+ "no": 32,
+ "not": "Karakter sesleri: Mecit, Ortanca Bacanak, İbrahim, Büyük Bacanak",
  "deneme": 3,
  "bekle": 8,
  "stil_yeri": "onek",
@@ -10,33 +10,33 @@
   "gemini-2.5-pro-preview-tts"
  ],
  "sesler": {
-  "hakan_A": "Algenib",
-  "hakan_B": "Algieba",
-  "riza_A": "Charon",
-  "riza_B": "Enceladus"
+  "mecit": "Schedar",
+  "ortanca": "Achird",
+  "ibrahim": "Sadaltager",
+  "buyuk": "Zubenelgenubi"
  },
  "stiller": {
-  "hakan_A": "Read this in Turkish as a big, jolly Turkish man in his early forties with a deep, thick, full chest voice, cheerful and chatty among friends, natural conversational tempo:",
-  "hakan_B": "Read this in Turkish as a big, jolly Turkish man in his early forties with a deep, thick, full chest voice, cheerful and chatty among friends, natural conversational tempo:",
-  "riza_A": "Read this in Turkish as a kind Turkish man around sixty with a slightly raspy, mature voice, not frail and not very old, calm and dignified with a warm smile, gently warning a friend, natural tempo:",
-  "riza_B": "Read this in Turkish as a kind Turkish man around sixty with a slightly raspy, mature voice, not frail and not very old, calm and dignified with a warm smile, gently warning a friend, natural tempo:"
+  "mecit": "Read this in Turkish as a warm, sincere Turkish man in his early forties, calm and friendly with a gentle smile, natural conversational tempo:",
+  "ortanca": "Read this in Turkish as a good-humoured Turkish shopkeeper in his forties, playfully jealous and teasing, lively and warm, natural tempo:",
+  "ibrahim": "Read this in Turkish as a gentle, soft-spoken Turkish man in his fifties, kind, humble and peaceful, natural tempo:",
+  "buyuk": "Read this in Turkish as a relaxed, cheerful Turkish man in his mid fifties, casual and warm like at a tea house, natural tempo:"
  },
  "satirlar": [
   {
-   "kim": "hakan_A",
-   "metin": "Durun durun! Dünkü maçı gördünüz mü? Bir de hava nasıl soğudu!"
+   "kim": "mecit",
+   "metin": "Olur mu ortanca bacanak! Sen çok yoğunsun, sohbette bir türlü denk gelemiyoruz ki!"
   },
   {
-   "kim": "hakan_B",
-   "metin": "Durun durun! Dünkü maçı gördünüz mü? Bir de hava nasıl soğudu!"
+   "kim": "ortanca",
+   "metin": "Mecit! Onu yaptın, beni niye yapmadın? Ortanca hep unutulur zaten!"
   },
   {
-   "kim": "riza_A",
-   "metin": "Hakan abi, biz buraya Kur'an, Risale okumaya geldik. Dilini tut!"
+   "kim": "ibrahim",
+   "metin": "Beş dakikan var mı kardeşim? Gel, beraber bir sayfa okuyalım."
   },
   {
-   "kim": "riza_B",
-   "metin": "Hakan abi, biz buraya Kur'an, Risale okumaya geldik. Dilini tut!"
+   "kim": "buyuk",
+   "metin": "Bacanak, senin videonda çay var mıydı? Benimkinde vardı!"
   }
  ]
 }
